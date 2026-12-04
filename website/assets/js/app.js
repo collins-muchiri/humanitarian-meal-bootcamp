@@ -551,7 +551,7 @@
     $("#module-filter").addEventListener("click",event => {
       const button = event.target.closest("[data-level]");
       if (!button) return;
-      $("#module-filter .segment").forEach(b => b.classList.toggle("active",b === button));
+      $$("#module-filter .segment").forEach(b => b.classList.toggle("active",b === button));
       renderModules(button.dataset.level,$("#module-search").value);
     });
     $("#module-search").addEventListener("input",() => renderModules($("#module-filter .segment.active")?.dataset.level || "all",$("#module-search").value));
