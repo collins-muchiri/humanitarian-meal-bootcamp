@@ -1,121 +1,121 @@
 submission_id,household_id,community,interview_date,household_size,received_assistance,assistance_received_on_time,assistance_adequacy,overall_satisfaction,knows_feedback_channel,preferred_feedback_channel,felt_safe_accessing_assistance
-TUM-PDM-0001,TUM-BL-0042,Maji A,2026-11-17,5,Yes,Not applicable,Not at all,Dissatisfied,Yes,None,Yes
-TUM-PDM-0002,TUM-BL-0147,Kijani B,2026-11-21,6,Yes,Yes,Not at all,Satisfied,No,Partner staff,Not sure
-TUM-PDM-0003,TUM-BL-0058,Riverbend C,2026-11-26,3,Yes,Not applicable,Fully,Satisfied,Yes,Community focal point,Yes
-TUM-PDM-0004,TUM-BL-0141,Maji A,2026-11-10,4,Yes,Yes,Not at all,Satisfied,Yes,Partner staff,No
-TUM-PDM-0005,TUM-BL-0102,Kijani B,2026-11-13,6,Yes,Yes,Partly,Satisfied,No,Help desk,Not sure
-TUM-PDM-0006,TUM-BL-0086,Riverbend C,2026-11-21,5,Yes,Not applicable,Fully,Neither,No,Suggestion box,Not sure
-TUM-PDM-0007,TUM-BL-0153,Maji A,2026-11-06,2,Yes,No,Fully,Neither,No,None,No
-TUM-PDM-0008,TUM-BL-0104,Kijani B,2026-11-05,7,Yes,No,Not applicable,Neither,No,Help desk,Yes
-TUM-PDM-0009,TUM-BL-0019,Riverbend C,2026-11-18,4,Yes,Yes,Not at all,Very satisfied,Yes,Partner staff,No
-TUM-PDM-0010,TUM-BL-0054,Maji A,2026-11-08,5,Yes,Yes,Fully,Satisfied,No,Telephone,Not sure
-TUM-PDM-0011,TUM-BL-0129,Kijani B,2026-11-24,5,Yes,Not applicable,Partly,Dissatisfied,No,Partner staff,Not sure
-TUM-PDM-0012,TUM-BL-0055,Riverbend C,2026-11-02,3,Yes,Yes,Partly,Satisfied,No,None,Yes
-TUM-PDM-0013,TUM-BL-0034,Maji A,2026-11-13,4,Yes,Yes,Partly,Neither,No,Community focal point,Not sure
-TUM-PDM-0014,TUM-BL-0150,Kijani B,2026-11-07,3,Yes,Yes,Partly,Satisfied,No,None,No
-TUM-PDM-0015,TUM-BL-0122,Riverbend C,2026-11-20,2,Yes,Yes,Not applicable,Very dissatisfied,Yes,Partner staff,No
-TUM-PDM-0016,TUM-BL-0173,Maji A,2026-11-19,6,Yes,Yes,Not at all,Very satisfied,Yes,Community focal point,Not sure
-TUM-PDM-0017,TUM-BL-0075,Kijani B,2026-11-14,5,No,Not applicable,Not applicable,Not applicable,Yes,Help desk,Yes
-TUM-PDM-0018,TUM-BL-0099,Riverbend C,2026-11-19,3,No,Not applicable,Not applicable,Not applicable,Not sure,Community focal point,Not sure
-TUM-PDM-0019,TUM-BL-0159,Maji A,2026-11-18,2,No,Not applicable,Not applicable,Not applicable,Yes,Telephone,Yes
-TUM-PDM-0020,TUM-BL-0168,Kijani B,2026-11-07,6,Yes,Yes,Not at all,Neither,No,None,No
-TUM-PDM-0021,TUM-BL-0025,Riverbend C,2026-11-11,7,Yes,Not applicable,Not applicable,Neither,Yes,Partner staff,No
-TUM-PDM-0022,TUM-BL-0089,Maji A,2026-11-14,3,Yes,No,Fully,Satisfied,Not sure,None,No
-TUM-PDM-0023,TUM-BL-0032,Kijani B,2026-11-16,3,Yes,Not applicable,Not at all,Very satisfied,Yes,Community focal point,Yes
-TUM-PDM-0024,TUM-BL-0012,Riverbend C,2026-11-26,2,Yes,Yes,Not at all,Satisfied,No,Community focal point,Yes
-TUM-PDM-0025,TUM-BL-0104,Maji A,2026-11-01,5,Yes,Yes,Not applicable,Satisfied,Yes,None,Yes
-TUM-PDM-0026,TUM-BL-0084,Kijani B,2026-11-22,5,Yes,Yes,Not applicable,Satisfied,No,Partner staff,Yes
-TUM-PDM-0027,TUM-BL-0120,Riverbend C,2026-11-12,1,Yes,No,Not applicable,Neither,No,None,No
-TUM-PDM-0028,TUM-BL-0069,Maji A,2026-11-08,5,Yes,Not applicable,Not at all,Very satisfied,No,Telephone,Yes
-TUM-PDM-0029,TUM-BL-0166,Kijani B,2026-11-12,3,Yes,No,Not applicable,Very satisfied,Yes,Partner staff,Yes
-TUM-PDM-0030,TUM-BL-0124,Riverbend C,2026-11-18,6,Yes,No,Not at all,Very dissatisfied,Yes,Community focal point,Yes
+TUM-PDM-0098,TUM-BL-0083,Kijani B,2026-11-09,2,No,Not applicable,Not applicable,Not applicable,Yes,Community focal point,Not sure
 TUM-PDM-0031,TUM-BL-0164,Maji A,2026-11-18,4,Yes,Not applicable,Fully,Dissatisfied,Yes,Help desk,Yes
-TUM-PDM-0032,TUM-BL-0133,Kijani B,2026-11-13,3,Yes,Not applicable,Partly,Satisfied,Yes,Community focal point,No
-TUM-PDM-0033,TUM-BL-0015,Riverbend C,2026-11-01,1,Yes,Not applicable,Not at all,Neither,Yes,Help desk,No
 TUM-PDM-0034,TUM-BL-0076,Maji A,2026-11-15,3,Yes,Not applicable,Partly,Very satisfied,Yes,Community focal point,No
-TUM-PDM-0035,TUM-BL-0050,Kijani B,2026-11-16,1,Yes,No,Not at all,Very dissatisfied,Yes,Suggestion box,Not sure
+TUM-PDM-0067,TUM-BL-0120,Maji A,2026-11-16,3,Yes,No,Partly,Satisfied,No,Telephone,No
+TUM-PDM-0091,TUM-BL-0030,Maji A,2026-11-11,3,Yes,Yes,Not at all,Satisfied,No,Suggestion box,Not sure
+TUM-PDM-0104,TUM-BL-0103,Kijani B,2026-11-10,6,Yes,Not applicable,Fully,Satisfied,Yes,None,Not sure
+TUM-PDM-0063,TUM-BL-0120,Riverbend C,2026-11-25,6,Yes,Not applicable,Fully,Satisfied,Yes,Telephone,No
+TUM-PDM-0025,TUM-BL-0104,Maji A,2026-11-01,5,Yes,Yes,Not applicable,Satisfied,Yes,None,Yes
+TUM-PDM-0059,TUM-BL-0087,Kijani B,2026-11-01,2,Yes,No,Not applicable,Dissatisfied,Yes,Suggestion box,Yes
+TUM-PDM-0065,TUM-BL-0104,Kijani B,2026-11-20,3,Yes,Yes,Partly,Satisfied,Not sure,Telephone,No
+TUM-PDM-0089,TUM-BL-0039,Kijani B,2026-11-15,6,Yes,No,Not applicable,Neither,Not sure,None,Yes
+TUM-PDM-0016,TUM-BL-0173,Maji A,2026-11-19,6,Yes,Yes,Not at all,Very satisfied,Yes,Community focal point,Not sure
+TUM-PDM-0075,TUM-BL-0081,Riverbend C,2026-11-06,3,Yes,No,Partly,Neither,Yes,Community focal point,No
+TUM-PDM-0081,TUM-BL-0019,Riverbend C,2026-11-17,1,Yes,No,Fully,Satisfied,Yes,None,Yes
+TUM-PDM-0072,TUM-BL-0119,Riverbend C,2026-11-22,4,Yes,No,Fully,Satisfied,Yes,Community focal point,No
+TUM-PDM-0066,TUM-BL-0131,Riverbend C,2026-11-24,7,Yes,Yes,Fully,Satisfied,No,Telephone,No
+TUM-PDM-0043,TUM-BL-0002,Maji A,2026-11-12,6,Yes,No,Not at all,Satisfied,No,None,No
+TUM-PDM-0108,TUM-BL-0077,Riverbend C,2026-11-14,6,Yes,No,Not at all,Satisfied,No,Telephone,Yes
+TUM-PDM-0021,TUM-BL-0025,Riverbend C,2026-11-11,7,Yes,Not applicable,Not applicable,Neither,Yes,Partner staff,No
+TUM-PDM-0015,TUM-BL-0122,Riverbend C,2026-11-20,2,Yes,Yes,Not applicable,Very dissatisfied,Yes,Partner staff,No
+TUM-PDM-0076,TUM-BL-0058,Maji A,2026-11-18,2,Yes,No,Fully,Very satisfied,Not sure,Community focal point,Not sure
+TUM-PDM-0028,TUM-BL-0069,Maji A,2026-11-08,5,Yes,Not applicable,Not at all,Very satisfied,No,Telephone,Yes
+TUM-PDM-0077,TUM-BL-0124,Kijani B,2026-11-04,4,Yes,Yes,Fully,Neither,Yes,Telephone,Yes
+TUM-PDM-0024,TUM-BL-0012,Riverbend C,2026-11-26,2,Yes,Yes,Not at all,Satisfied,No,Community focal point,Yes
+TUM-PDM-0004,TUM-BL-0141,Maji A,2026-11-10,4,Yes,Yes,Not at all,Satisfied,Yes,Partner staff,No
 TUM-PDM-0036,TUM-BL-0156,Riverbend C,2026-11-01,2,Yes,Yes,Not applicable,Very dissatisfied,Yes,Telephone,No
+TUM-PDM-0080,TUM-BL-0166,Kijani B,2026-11-08,2,Yes,No,Partly,Neither,No,Help desk,Yes
+TUM-PDM-0032,TUM-BL-0133,Kijani B,2026-11-13,3,Yes,Not applicable,Partly,Satisfied,Yes,Community focal point,No
+TUM-PDM-0010,TUM-BL-0054,Maji A,2026-11-08,5,Yes,Yes,Fully,Satisfied,No,Telephone,Not sure
+TUM-PDM-0012,TUM-BL-0055,Riverbend C,2026-11-02,3,Yes,Yes,Partly,Satisfied,No,None,Yes
+TUM-PDM-0026,TUM-BL-0084,Riverbend C,2026-11-22,5,Yes,Yes,Not applicable,Satisfied,No,Partner staff,Yes
+TUM-PDM-0115,TUM-BL-0113,Maji A,2026-11-14,3,Yes,Not applicable,Partly,Satisfied,No,Partner staff,No
+TUM-PDM-0005,TUM-BL-0102,Kijani B,2026-11-13,6,Yes,Yes,Partly,Satisfied,No,Help desk,Not sure
+TUM-PDM-0007,TUM-BL-0153,Maji A,2026-11-06,2,Yes,No,Fully,Neither,No,None,No
+TUM-PDM-0094,TUM-BL-0083,Maji A,2026-11-22,5,Yes,No,Fully,Very satisfied,No,None,Yes
+TUM-PDM-0113,TUM-BL-0173,Kijani B,2026-11-09,1,Yes,No,Not applicable,Neither,No,Telephone,No
+TUM-PDM-0107,TUM-BL-0136,Kijani B,2026-11-20,5,Yes,Not applicable,Fully,Satisfied,Yes,Partner staff,No
+TUM-PDM-0061,TUM-BL-0135,Maji A,2026-11-16,2,Yes,Yes,Partly,Satisfied,No,Help desk,No
+TUM-PDM-0100,TUM-BL-0145,Maji A,2026-11-25,7,Yes,No,Not applicable,Neither,Yes,Partner staff,Not sure
+TUM-PDM-0055,TUM-BL-0108,Maji A,2026-11-14,5,Yes,Yes,Partly,Satisfied,Yes,Telephone,Not sure
+TUM-PDM-0018,TUM-BL-0099,Riverbend C,2026-11-19,3,No,Not applicable,Not applicable,Not applicable,Not sure,Community focal point,Not sure
+TUM-PDM-0083,TUM-BL-0057,Kijani B,2026-11-06,1,Yes,Not applicable,Partly,Very dissatisfied,No,Partner staff,Not sure
+TUM-PDM-0060,TUM-BL-0133,Riverbend C,2026-11-16,6,Yes,No,Fully,Very satisfied,No,Help desk,Yes
+TUM-PDM-0054,TUM-BL-0157,Riverbend C,2026-11-05,5,Yes,No,Not applicable,Neither,No,Suggestion box,Yes
+TUM-PDM-0009,TUM-BL-0019,Riverbend C,2026-11-18,4,Yes,Yes,Not at all,Very satisfied,Yes,Partner staff,No
+TUM-PDM-0008,TUM-BL-0104,Kijani B,2026-11-05,7,Yes,No,Not applicable,Neither,No,Help desk,Yes
+TUM-PDM-0117,TUM-BL-0048,Riverbend C,2026-11-11,6,Yes,Yes,Not at all,Satisfied,No,Community focal point,Not sure
+TUM-PDM-0011,TUM-BL-0129,Kijani B,2026-11-24,5,Yes,Not applicable,Partly,Dissatisfied,No,Partner staff,Not sure
+TUM-PDM-0086,TUM-BL-0058,Kijani B,2026-11-03,7,Yes,Yes,Fully,Satisfied,Yes,Telephone,Yes
+TUM-PDM-0027,TUM-BL-0120,Riverbend C,2026-11-12,1,Yes,No,Not applicable,Neither,No,None,No
+TUM-PDM-0046,TUM-BL-0100,Maji A,2026-11-26,3,Yes,No,Not applicable,Satisfied,No,Suggestion box,No
+TUM-PDM-0071,TUM-BL-0145,Kijani B,2026-11-03,4,Yes,No,Not at all,Dissatisfied,No,Telephone,Yes
+TUM-PDM-0002,TUM-BL-0147,Kijani B,2026-11-21,6,Yes,Yes,Not at all,Satisfied,No,Partner staff,Not sure
+TUM-PDM-0116,TUM-BL-0165,Kijani B,2026-11-14,6,Yes,Yes,Not at all,Neither,Not sure,Suggestion box,Yes
+TUM-PDM-0090,TUM-BL-0091,Riverbend C,2026-11-09,6,Yes,No,Fully,Dissatisfied,No,Partner staff,No
+TUM-PDM-0109,TUM-BL-0090,Maji A,2026-11-23,4,Yes,Yes,Not applicable,Satisfied,Yes,Community focal point,Yes
+TUM-PDM-0017,TUM-BL-0075,Kijani B,2026-11-14,5,No,Not applicable,Not applicable,Not applicable,Yes,Help desk,Yes
+TUM-PDM-0096,TUM-BL-0119,Riverbend C,2026-11-18,2,Yes,Yes,Fully,Very satisfied,Yes,Community focal point,Yes
+TUM-PDM-0045,TUM-BL-0174,Riverbend C,,6,Yes,Yes,Not at all,Satisfied,No,Telephone,Not sure
+TUM-PDM-0052,TUM-BL-0174,Maji A,2026-11-02,6,Yes,Not applicable,Not at all,Very satisfied,Not sure,Help desk,Yes
+TUM-PDM-0022,TUM-BL-0089,Maji A,2026-11-14,3,Yes,No,Fully,Satisfied,Not sure,None,No
+TUM-PDM-0068,TUM-BL-0001,Kijani B,2026-11-20,4,Yes,Not applicable,Not applicable,Very satisfied,No,Help desk,Not sure
+TUM-PDM-0087,TUM-BL-0134,Riverbend C,2026-11-21,6,Yes,Not applicable,Not applicable,Neither,Yes,None,Not sure
+TUM-PDM-0064,TUM-BL-0058,Maji A,2026-11-24,1,Yes,Not applicable,Not at all,Neither,Yes,Telephone,Yes
+TUM-PDM-0074,TUM-BL-0091,Kijani B,2026-11-12,5,No,Not applicable,Not applicable,Not applicable,,Help desk,No
+TUM-PDM-0088,TUM-BL-0167,Maji A,2026-11-06,4,Yes,Not applicable,Fully,Dissatisfied,No,Suggestion box,Not sure
+TUM-PDM-0092,TUM-BL-0023,Kijani B,2026-11-19,2,Yes,Yes,Partly,Satisfied,Yes,None,No
+TUM-PDM-0013,TUM-BL-0034,Maji A,2026-11-13,4,Yes,Yes,Partly,,No,Community focal point,Not sure
+TUM-PDM-0085,TUM-BL-0032,Maji A,2026-11-23,5,Yes,Yes,Not applicable,Neither,No,Help desk,Not sure
+TUM-PDM-0030,TUM-BL-0124,Riverbend C,2026-11-18,6,Yes,No,Not at all,Very dissatisfied,Yes,Community focal point,Yes
+TUM-PDM-0042,TUM-BL-0099,Riverbend C,2026-11-18,6,Yes,Yes,Fully,Neither,Not sure,Community focal point,Yes
+TUM-PDM-0097,TUM-BL-0028,Maji A,2026-11-19,6,Yes,Not applicable,Fully,Satisfied,Yes,Help desk,No
+TUM-PDM-0093,TUM-BL-0100,Riverbend C,2026-11-18,3,Yes,Yes,Fully,Very dissatisfied,No,Partner staff,Not sure
+TUM-PDM-0033,TUM-BL-0015,Riverbend C,2026-11-01,1,Yes,Not applicable,Not at all,Neither,Yes,Help desk,No
+TUM-PDM-0099,TUM-BL-0068,Riverbend C,2026-11-04,1,Yes,Not applicable,Not at all,Dissatisfied,No,Telephone,Not sure
+TUM-PDM-0062,TUM-BL-0001,Kijani B,2026-11-09,1,Yes,Yes,Not applicable,Very dissatisfied,No,Help desk,No
+TUM-PDM-0105,TUM-BL-0081,Riverbend C,2026-11-09,1,No,Not applicable,Not applicable,Not applicable,No,Community focal point,No
+TUM-PDM-0050,TUM-BL-0134,Kijani B,2026-11-26,6,Yes,Yes,Fully,Satisfied,No,Help desk,Not sure
+TUM-PDM-0073,TUM-BL-0137,Maji A,2026-11-23,1,Yes,No,Fully,Dissatisfied,Yes,Partner staff,Not sure
+TUM-PDM-0058,TUM-BL-0144,Maji A,2026-11-19,2,Yes,No,Partly,Very dissatisfied,Not sure,None,Not sure
+TUM-PDM-0078,TUM-BL-0009,Riverbend C,2026-11-21,5,Yes,Not applicable,Fully,Dissatisfied,Yes,Partner staff,No
+TUM-PDM-0029,TUM-BL-0166,Kijani B,2026-11-12,3,Yes,No,Not applicable,Very satisfied,Yes,Partner staff,Yes
+TUM-PDM-0102,TUM-BL-0107,Riverbend C,2026-11-12,6,Yes,No,Not at all,Satisfied,Yes,Partner staff,Yes
+TUM-PDM-0001,TUM-BL-0042,Maji A,2026-11-17,5,Yes,Not applicable,Not at all,Dissatisfied,Yes,None,Yes
+TUM-PDM-0101,TUM-BL-0027,Kijani B,2026-11-05,7,Yes,Not applicable,Partly,Dissatisfied,No,Help desk,Yes
+TUM-PDM-0120,TUM-BL-0139,Riverbend C,2026-11-15,2,Yes,No,Not at all,Neither,Yes,Suggestion box,No
+TUM-PDM-0047,TUM-BL-0108,Kijani B,2026-11-01,4,Yes,Yes,Not at all,Satisfied,Yes,Community focal point,Yes
+TUM-PDM-0014,TUM-BL-0150,Kijani B,2026-11-07,3,Yes,Yes,Partly,Satisfied,No,None,No
+TUM-PDM-0111,TUM-BL-0159,Riverbend C,2026-11-22,5,Yes,Yes,Partly,Satisfied,No,Telephone,Not sure
+TUM-PDM-0069,TUM-BL-0022,Riverbend C,2026-11-06,1,Yes,Not applicable,Fully,Satisfied,Yes,Community focal point,Not sure
+TUM-PDM-0003,TUM-BL-0058,Riverbend C,2026-11-26,3,Yes,Not applicable,Fully,Satisfied,Yes,Community focal point,Yes
+TUM-PDM-0110,TUM-BL-0126,Kijani B,2026-11-08,6,No,Not applicable,Not applicable,Not applicable,Not sure,Telephone,Not sure
+TUM-PDM-0070,TUM-BL-0007,Maji A,2026-11-02,7,No,Not applicable,Not applicable,Not applicable,No,Community focal point,Not sure
+TUM-PDM-0084,TUM-BL-0009,Riverbend C,2026-11-15,5,Yes,No,Not applicable,Satisfied,Not sure,Help desk,Not sure
+TUM-PDM-0118,TUM-BL-0098,Maji A,2026-11-01,1,Yes,No,Partly,Neither,No,Telephone,Yes
+TUM-PDM-0053,TUM-BL-0100,Kijani B,2026-11-01,3,Yes,No,Partly,Satisfied,No,None,Not sure
+TUM-PDM-0095,TUM-BL-0152,Kijani B,2026-11-13,1,Yes,Yes,Fully,Very satisfied,No,Help desk,No
 TUM-PDM-0037,TUM-BL-0016,Maji A,2026-11-21,6,Yes,Yes,Not at all,Very satisfied,No,Help desk,Yes
 TUM-PDM-0038,TUM-BL-0043,Kijani B,2026-11-25,2,Yes,Yes,Partly,Neither,Yes,Help desk,Not sure
-TUM-PDM-0039,TUM-BL-0147,Riverbend C,2026-11-14,6,Yes,Not applicable,Partly,Dissatisfied,No,None,Yes
-TUM-PDM-0040,TUM-BL-0157,Maji A,2026-11-12,4,Yes,No,Not applicable,Satisfied,Yes,Help desk,No
-TUM-PDM-0041,TUM-BL-0174,Kijani B,2026-11-24,2,Yes,Yes,Fully,Satisfied,Yes,Telephone,No
-TUM-PDM-0042,TUM-BL-0099,Riverbend C,2026-11-18,6,Yes,Yes,Fully,Neither,Not sure,Community focal point,Yes
-TUM-PDM-0043,TUM-BL-0002,Maji A,2026-11-12,6,Yes,No,Not at all,Satisfied,No,None,No
-TUM-PDM-0044,TUM-BL-0019,Kijani B,2026-11-26,2,Yes,No,Not at all,Neither,Yes,Help desk,Yes
-TUM-PDM-0045,TUM-BL-0174,Riverbend C,2026-11-24,6,Yes,Yes,Not at all,Satisfied,No,Telephone,Not sure
-TUM-PDM-0046,TUM-BL-0100,Maji A,2026-11-26,3,Yes,No,Not applicable,Satisfied,No,Suggestion box,No
-TUM-PDM-0047,TUM-BL-0108,Kijani B,2026-11-01,4,Yes,Yes,Not at all,Satisfied,Yes,Community focal point,Yes
-TUM-PDM-0048,TUM-BL-0075,Riverbend C,2026-11-21,4,Yes,No,Partly,Satisfied,Yes,Partner staff,Not sure
-TUM-PDM-0049,TUM-BL-0084,Maji A,2026-11-13,6,Yes,Yes,Fully,Neither,No,Suggestion box,Yes
-TUM-PDM-0050,TUM-BL-0134,Kijani B,2026-11-26,6,Yes,Yes,Fully,Satisfied,No,Help desk,Not sure
-TUM-PDM-0051,TUM-BL-0171,Riverbend C,2026-11-24,6,Yes,Not applicable,Not applicable,Dissatisfied,No,Telephone,Not sure
-TUM-PDM-0052,TUM-BL-0174,Maji A,2026-11-02,6,Yes,Not applicable,Not at all,Very satisfied,Not sure,Help desk,Yes
-TUM-PDM-0053,TUM-BL-0100,Kijani B,2026-11-01,3,Yes,No,Partly,Satisfied,No,None,Not sure
-TUM-PDM-0054,TUM-BL-0157,Riverbend C,2026-11-05,5,Yes,No,Not applicable,Neither,No,Suggestion box,Yes
-TUM-PDM-0055,TUM-BL-0108,Maji A,2026-11-14,5,Yes,Yes,Partly,Satisfied,Yes,Telephone,Not sure
-TUM-PDM-0056,TUM-BL-0140,Kijani B,2026-11-03,2,Yes,Yes,Not at all,Neither,No,Telephone,Not sure
-TUM-PDM-0057,TUM-BL-0094,Riverbend C,2026-11-12,2,Yes,Not applicable,Not applicable,Satisfied,Yes,Help desk,No
-TUM-PDM-0058,TUM-BL-0144,Maji A,2026-11-19,2,Yes,No,Partly,Very dissatisfied,Not sure,None,Not sure
-TUM-PDM-0059,TUM-BL-0087,Kijani B,2026-11-01,2,Yes,No,Not applicable,Dissatisfied,Yes,Suggestion box,Yes
-TUM-PDM-0060,TUM-BL-0133,Riverbend C,2026-11-16,6,Yes,No,Fully,Very satisfied,No,Help desk,Yes
-TUM-PDM-0061,TUM-BL-0135,Maji A,2026-11-16,2,Yes,Yes,Partly,Satisfied,No,Help desk,No
-TUM-PDM-0062,TUM-BL-0001,Kijani B,2026-11-09,1,Yes,Yes,Not applicable,Very dissatisfied,No,Help desk,No
-TUM-PDM-0063,TUM-BL-0120,Riverbend C,2026-11-25,6,Yes,Not applicable,Fully,Satisfied,Yes,Telephone,No
-TUM-PDM-0064,TUM-BL-0058,Maji A,2026-11-24,1,Yes,Not applicable,Not at all,Neither,Yes,Telephone,Yes
-TUM-PDM-0065,TUM-BL-0104,Kijani B,2026-11-20,3,Yes,Yes,Partly,Satisfied,Not sure,Telephone,No
-TUM-PDM-0066,TUM-BL-0131,Riverbend C,2026-11-24,7,Yes,Yes,Fully,Satisfied,No,Telephone,No
-TUM-PDM-0067,TUM-BL-0120,Maji A,2026-11-16,3,Yes,No,Partly,Satisfied,No,Telephone,No
-TUM-PDM-0068,TUM-BL-0001,Kijani B,2026-11-20,4,Yes,Not applicable,Not applicable,Very satisfied,No,Help desk,Not sure
-TUM-PDM-0069,TUM-BL-0022,Riverbend C,2026-11-06,1,Yes,Not applicable,Fully,Satisfied,Yes,Community focal point,Not sure
-TUM-PDM-0070,TUM-BL-0007,Maji A,2026-11-02,7,No,Not applicable,Not applicable,Not applicable,No,Community focal point,Not sure
-TUM-PDM-0071,TUM-BL-0145,Kijani B,2026-11-03,4,Yes,No,Not at all,Dissatisfied,No,Telephone,Yes
-TUM-PDM-0072,TUM-BL-0119,Riverbend C,2026-11-22,4,Yes,No,Fully,Satisfied,Yes,Community focal point,No
-TUM-PDM-0073,TUM-BL-0137,Maji A,2026-11-23,1,Yes,No,Fully,Dissatisfied,Yes,Partner staff,Not sure
-TUM-PDM-0074,TUM-BL-0091,Kijani B,2026-11-12,5,No,Not applicable,Not applicable,Not applicable,No,Help desk,No
-TUM-PDM-0075,TUM-BL-0081,Riverbend C,2026-11-06,3,Yes,No,Partly,Neither,Yes,Community focal point,No
-TUM-PDM-0076,TUM-BL-0058,Maji A,2026-11-18,2,Yes,No,Fully,Very satisfied,Not sure,Community focal point,Not sure
-TUM-PDM-0077,TUM-BL-0124,Kijani B,2026-11-04,4,Yes,Yes,Fully,Neither,Yes,Telephone,Yes
-TUM-PDM-0078,TUM-BL-0009,Riverbend C,2026-11-21,5,Yes,Not applicable,Fully,Dissatisfied,Yes,Partner staff,No
-TUM-PDM-0079,TUM-BL-0064,Maji A,2026-11-11,3,Yes,Yes,Not at all,Very satisfied,No,None,Yes
-TUM-PDM-0080,TUM-BL-0166,Kijani B,2026-11-08,2,Yes,No,Partly,Neither,No,Help desk,Yes
-TUM-PDM-0081,TUM-BL-0019,Riverbend C,2026-11-17,1,Yes,No,Fully,Satisfied,Yes,None,Yes
-TUM-PDM-0082,TUM-BL-0015,Maji A,2026-11-26,1,Yes,Not applicable,Partly,Dissatisfied,Not sure,Help desk,Yes
-TUM-PDM-0083,TUM-BL-0057,Kijani B,2026-11-06,1,Yes,Not applicable,Partly,Very dissatisfied,No,Partner staff,Not sure
-TUM-PDM-0084,TUM-BL-0009,Riverbend C,2026-11-15,5,Yes,No,Not applicable,Satisfied,Not sure,Help desk,Not sure
-TUM-PDM-0085,TUM-BL-0032,Maji A,2026-11-23,5,Yes,Yes,Not applicable,Neither,No,Help desk,Not sure
-TUM-PDM-0086,TUM-BL-0058,Kijani B,2026-11-03,7,Yes,Yes,Fully,Satisfied,Yes,Telephone,Yes
-TUM-PDM-0087,TUM-BL-0134,Riverbend C,2026-11-21,6,Yes,Not applicable,Not applicable,Neither,Yes,None,Not sure
-TUM-PDM-0088,TUM-BL-0167,Maji A,2026-11-06,4,Yes,Not applicable,Fully,Dissatisfied,No,Suggestion box,Not sure
-TUM-PDM-0089,TUM-BL-0039,Kijani B,2026-11-15,6,Yes,No,Not applicable,Neither,Not sure,None,Yes
-TUM-PDM-0090,TUM-BL-0091,Riverbend C,2026-11-09,6,Yes,No,Fully,Dissatisfied,No,Partner staff,No
-TUM-PDM-0091,TUM-BL-0030,Maji A,2026-11-11,3,Yes,Yes,Not at all,Satisfied,No,Suggestion box,Not sure
-TUM-PDM-0092,TUM-BL-0023,Kijani B,2026-11-19,2,Yes,Yes,Partly,Satisfied,Yes,None,No
-TUM-PDM-0093,TUM-BL-0100,Riverbend C,2026-11-18,3,Yes,Yes,Fully,Very dissatisfied,No,Partner staff,Not sure
-TUM-PDM-0094,TUM-BL-0083,Maji A,2026-11-22,5,Yes,No,Fully,Very satisfied,No,None,Yes
-TUM-PDM-0095,TUM-BL-0152,Kijani B,2026-11-13,1,Yes,Yes,Fully,Very satisfied,No,Help desk,No
-TUM-PDM-0096,TUM-BL-0119,Riverbend C,2026-11-18,2,Yes,Yes,Fully,Very satisfied,Yes,Community focal point,Yes
-TUM-PDM-0097,TUM-BL-0028,Maji A,2026-11-19,6,Yes,Not applicable,Fully,Satisfied,Yes,Help desk,No
-TUM-PDM-0098,TUM-BL-0083,Kijani B,2026-11-09,2,No,Not applicable,Not applicable,Not applicable,Yes,Community focal point,Not sure
-TUM-PDM-0099,TUM-BL-0068,Riverbend C,2026-11-04,1,Yes,Not applicable,Not at all,Dissatisfied,No,Telephone,Not sure
-TUM-PDM-0100,TUM-BL-0145,Maji A,2026-11-25,7,Yes,No,Not applicable,Neither,Yes,Partner staff,Not sure
-TUM-PDM-0101,TUM-BL-0027,Kijani B,2026-11-05,7,Yes,Not applicable,Partly,Dissatisfied,No,Help desk,Yes
-TUM-PDM-0102,TUM-BL-0107,Riverbend C,2026-11-12,6,Yes,No,Not at all,Satisfied,Yes,Partner staff,Yes
-TUM-PDM-0103,TUM-BL-0129,Maji A,2026-11-17,7,Yes,Yes,Not applicable,Satisfied,No,Community focal point,Not sure
-TUM-PDM-0104,TUM-BL-0103,Kijani B,2026-11-10,6,Yes,Not applicable,Fully,Satisfied,Yes,None,Not sure
-TUM-PDM-0105,TUM-BL-0081,Riverbend C,2026-11-09,1,No,Not applicable,Not applicable,Not applicable,No,Community focal point,No
 TUM-PDM-0106,TUM-BL-0008,Maji A,2026-11-23,3,Yes,No,Not applicable,Very satisfied,Yes,Suggestion box,Yes
-TUM-PDM-0107,TUM-BL-0136,Kijani B,2026-11-20,5,Yes,Not applicable,Fully,Satisfied,Yes,Partner staff,No
-TUM-PDM-0108,TUM-BL-0077,Riverbend C,2026-11-14,6,Yes,No,Not at all,Satisfied,No,Telephone,Yes
-TUM-PDM-0109,TUM-BL-0090,Maji A,2026-11-23,4,Yes,Yes,Not applicable,Satisfied,Yes,Community focal point,Yes
-TUM-PDM-0110,TUM-BL-0126,Kijani B,2026-11-08,6,No,Not applicable,Not applicable,Not applicable,Not sure,Telephone,Not sure
-TUM-PDM-0111,TUM-BL-0159,Riverbend C,2026-11-22,5,Yes,Yes,Partly,Satisfied,No,Telephone,Not sure
-TUM-PDM-0112,TUM-BL-0131,Maji A,2026-11-01,2,Yes,No,Fully,Satisfied,No,None,Yes
-TUM-PDM-0113,TUM-BL-0173,Kijani B,2026-11-09,1,Yes,No,Not applicable,Neither,No,Telephone,No
+TUM-PDM-0019,TUM-BL-0159,Maji A,2026-11-18,2,No,Not applicable,Not applicable,Not applicable,Yes,Telephone,Yes
 TUM-PDM-0114,TUM-BL-0081,Riverbend C,2026-11-24,6,No,Not applicable,Not applicable,Not applicable,Yes,None,Not sure
-TUM-PDM-0115,TUM-BL-0113,Maji A,2026-11-14,3,Yes,Not applicable,Partly,Satisfied,No,Partner staff,No
-TUM-PDM-0116,TUM-BL-0165,Kijani B,2026-11-14,6,Yes,Yes,Not at all,Neither,Not sure,Suggestion box,Yes
-TUM-PDM-0117,TUM-BL-0048,Riverbend C,2026-11-11,6,Yes,Yes,Not at all,Satisfied,No,Community focal point,Not sure
-TUM-PDM-0118,TUM-BL-0098,Maji A,2026-11-01,1,Yes,No,Partly,Neither,No,Telephone,Yes
+TUM-PDM-0023,TUM-BL-0032,Kijani B,2026-11-16,3,Yes,Not applicable,Not at all,Very satisfied,Yes,Community focal point,Yes
+TUM-PDM-0006,TUM-BL-0086,Riverbend C,2026-11-21,5,Yes,Not applicable,Fully,Neither,No,Suggestion box,Not sure
+TUM-PDM-0041,TUM-BL-0174,Kijani B,2026-11-24,2,Yes,Yes,Fully,Satisfied,Yes,Telephone,No
+TUM-PDM-0112,TUM-BL-0131,Maji A,2026-11-01,2,Yes,No,Fully,Satisfied,No,None,Yes
+TUM-PDM-0020,TUM-BL-0168,Kijani B,2026-11-07,6,Yes,Yes,Not at all,Neither,No,None,No
+TUM-PDM-0048,TUM-BL-0075,Riverbend C,2026-11-21,4,Yes,No,Partly,Satisfied,Yes,Partner staff,Not sure
+TUM-PDM-0103,TUM-BL-0129,Maji A,2026-11-17,7,Yes,Yes,Not applicable,Satisfied,No,Community focal point,Not sure
+TUM-PDM-0040,TUM-BL-0157,Maji A,2026-11-12,4,Yes,No,Not applicable,Satisfied,Yes,Help desk,No
+TUM-PDM-0035,TUM-BL-0050,Kijani B,2026-11-16,1,Yes,No,Not at all,Very dissatisfied,Yes,Suggestion box,Not sure
+TUM-PDM-0049,TUM-BL-0084,Maji A,2026-11-13,6,Yes,Yes,Fully,Neither,No,Suggestion box,Yes
 TUM-PDM-0119,TUM-BL-0177,Kijani B,2026-11-03,4,Yes,Yes,Not at all,Very satisfied,Yes,Telephone,Yes
-TUM-PDM-0120,TUM-BL-0139,Riverbend C,2026-11-15,2,Yes,No,Not at all,Neither,Yes,Suggestion box,No
+TUM-PDM-0056,TUM-BL-0140,Kijani B,2026-11-03,2,Yes,Yes,Not at all,Neither,No,Telephone,Not sure
+TUM-PDM-0051,TUM-BL-0171,Riverbend C,2026-11-24,6,Yes,Not applicable,Not applicable,Dissatisfied,No,Telephone,Not sure
+TUM-PDM-0079,TUM-BL-0064,Maji A,2026-11-11,3,Yes,Yes,Not at all,Very satisfied,No,None,Yes
+TUM-PDM-0044,TUM-BL-0019,Kijani B,2026-11-26,2,Yes,No,Not at all,Neither,Yes,Help desk,Yes
+TUM-PDM-0082,TUM-BL-0015,Maji A,2026-11-26,1,Yes,Not applicable,Partly,Dissatisfied,Not sure,Help desk,Yes
+TUM-PDM-0039,TUM-BL-0147,Riverbend C,2026-11-14,6,Yes,Not applicable,Partly,Dissatisfied,No,None,Yes
+TUM-PDM-0057,TUM-BL-0094,Riverbend C,2026-11-12,2,Yes,Not applicable,Not applicable,Satisfied,Yes,Help desk,No
