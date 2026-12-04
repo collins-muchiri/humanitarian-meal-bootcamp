@@ -83,16 +83,27 @@
       "level": "L0",
       "hours": 5,
       "prerequisites": [],
-      "outcomes": [],
-      "verified_on": "",
-      "sources": [],
+      "outcomes": [
+        "Distinguish monitoring, evaluation, accountability and learning by the decisions each supports.",
+        "Compare M&E, MEL, MEAL, DMEAL and results-based management without treating the labels as interchangeable.",
+        "Explain how aid-effectiveness commitments and evaluation institutions shaped contemporary MEAL practice.",
+        "Draft a one-page MMT MEAL charter that identifies users, decisions, responsibilities and downward accountability."
+      ],
+      "verified_on": "2026-12-04",
+      "sources": [
+        "https://handbook.corehumanitarianstandard.org/en/chs/2024",
+        "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html",
+        "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html",
+        "https://www.unevaluation.org/2016-Norms-and-Standards",
+        "https://afrea.org/made-in-africa-evaluation-mae/"
+      ],
       "datasets_used": [],
       "gate": null,
       "page": "mastery/c01.html",
       "source": "mastery/source/c01.md",
       "quiz": "mastery/quizzes/c01.json",
-      "reading_minutes": null,
-      "available": false
+      "reading_minutes": 9,
+      "available": true
     },
     {
       "id": "c02",
@@ -100,50 +111,83 @@
       "level": "L0",
       "hours": 5,
       "prerequisites": [],
-      "outcomes": [],
-      "verified_on": "",
-      "sources": [],
+      "outcomes": [
+        "Map MEAL responsibilities across the programme cycle and humanitarian programme cycle.",
+        "Distinguish internal management needs from contractual reporting obligations.",
+        "Build a three-grant obligation calendar with owners, evidence requirements and dependencies.",
+        "Identify coordination and localisation risks created by fragmented donor systems."
+      ],
+      "verified_on": "2026-12-04",
+      "sources": [
+        "https://handbook.corehumanitarianstandard.org/en/chs/2024",
+        "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html",
+        "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html",
+        "https://www.oecd.org/dac/effectiveness/45827300.pdf"
+      ],
       "datasets_used": [],
       "gate": null,
       "page": "mastery/c02.html",
       "source": "mastery/source/c02.md",
       "quiz": "mastery/quizzes/c02.json",
-      "reading_minutes": null,
-      "available": false
+      "reading_minutes": 8,
+      "available": true
     },
     {
       "id": "c03",
       "title": "Results Chains and Logframes",
       "level": "L0",
       "hours": 6,
-      "prerequisites": [],
-      "outcomes": [],
-      "verified_on": "",
-      "sources": [],
+      "prerequisites": [
+        "c01",
+        "c02"
+      ],
+      "outcomes": [
+        "Classify inputs, activities, outputs, outcomes and impacts using OECD results-chain definitions.",
+        "Construct vertical causal logic and horizontal indicator, source, target and assumption logic.",
+        "Write outcome indicators with a defined unit, numerator, denominator, baseline and target.",
+        "Identify activity-as-outcome errors, weak assumptions and risks of Goodhart effects."
+      ],
+      "verified_on": "2026-12-04",
+      "sources": [
+        "https://handbook.corehumanitarianstandard.org/en/chs/2024",
+        "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+      ],
       "datasets_used": [],
-      "gate": null,
+      "gate": "G1",
       "page": "mastery/c03.html",
       "source": "mastery/source/c03.md",
       "quiz": "mastery/quizzes/c03.json",
-      "reading_minutes": null,
-      "available": false
+      "reading_minutes": 10,
+      "available": true
     },
     {
       "id": "c04",
       "title": "Theory of Change",
       "level": "L0",
       "hours": 6,
-      "prerequisites": [],
-      "outcomes": [],
-      "verified_on": "",
-      "sources": [],
+      "prerequisites": [
+        "c01",
+        "c02",
+        "c03"
+      ],
+      "outcomes": [
+        "Explain how a Theory of Change differs from a logframe and when each is useful.",
+        "Construct at least two causal pathways with actors, mechanisms and feedback.",
+        "Translate broad assumptions into testable propositions with evidence sources.",
+        "Identify unintended effects and specify how the G1 results architecture will be tested and revised."
+      ],
+      "verified_on": "2026-12-04",
+      "sources": [
+        "https://handbook.corehumanitarianstandard.org/en/chs/2024",
+        "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+      ],
       "datasets_used": [],
       "gate": "G1",
       "page": "mastery/c04.html",
       "source": "mastery/source/c04.md",
       "quiz": "mastery/quizzes/c04.json",
-      "reading_minutes": null,
-      "available": false
+      "reading_minutes": 9,
+      "available": true
     },
     {
       "id": "c05",

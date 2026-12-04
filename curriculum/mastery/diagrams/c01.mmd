@@ -1,0 +1,11 @@
+flowchart LR
+  Q[Questions and decisions] --> M[Monitoring]
+  Q --> E[Evaluation]
+  Q --> A[Accountability]
+  M --> L[Learning and adaptation]
+  E --> L
+  A --> L
+  L --> D[Changed decisions]
+  D --> Q
+  P[People and communities] <--> A
+  P <--> D

@@ -1,0 +1,11 @@
+flowchart TD
+  I[Inputs: staff, grant, equipment] --> A[Activities: train scouts, co-design plans]
+  A --> O[Outputs: plans approved, scouts competent]
+  O --> R[Outcomes: practice and plot condition change]
+  R --> IMP[Impact: household resilience improves]
+  X[External assumptions and context] -. influence .-> O
+  X -. influence .-> R
+  X -. influence .-> IMP
+  V[Indicators and verification] --- O
+  V --- R
+  V --- IMP
