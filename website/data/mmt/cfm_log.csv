@@ -1,0 +1,341 @@
+record_id,channel,category,opened,closed,status,sex,age_band,message_text
+CFM0001,staff_referral,5,2026-06-04,,referred,Female,35-49,Restricted record. Narrative withheld from the routine tracker.
+CFM0002,community_meeting,5,2026-07-27,,referred,Female,Not stated,Restricted record. Narrative withheld from the routine tracker.
+CFM0003,helpdesk,5,2026-11-18,,referred,Male,18-24,Restricted record. Narrative withheld from the routine tracker.
+CFM0004,community_meeting,2,2026-11-14,2026-11-22,closed,Male,Not stated,The water point opening hours were not displayed clearly.
+CFM0005,staff_referral,4,2026-11-01,2026-11-04,closed,Female,25-34,A committee decision was not explained to community members.
+CFM0006,helpdesk,3,2026-05-18,2026-05-31,closed,Female,35-49,The household list appears to omit an eligible location.
+CFM0007,suggestion_box,4,2026-05-23,2026-05-27,closed,Male,25-34,A committee decision was not explained to community members.
+CFM0008,community_meeting,2,2026-08-05,,in_progress,Male,50+,The water point opening hours were not displayed clearly.
+CFM0009,phone,4,2026-11-25,,in_progress,Male,50+,A committee decision was not explained to community members.
+CFM0010,suggestion_box,1,2026-01-04,,in_progress,Male,18-24,The meeting notice arrived after the scheduled discussion.
+CFM0011,suggestion_box,2,2026-05-14,2026-05-30,closed,Female,35-49,The water point opening hours were not displayed clearly.
+CFM0012,helpdesk,2,2026-04-28,2026-05-06,closed,Female,35-49,The water point opening hours were not displayed clearly.
+CFM0013,phone,1,2026-10-30,2026-11-13,closed,Male,35-49,The meeting notice arrived after the scheduled discussion.
+CFM0014,suggestion_box,2,2026-02-06,2026-02-16,closed,Female,35-49,The water point opening hours were not displayed clearly.
+CFM0015,helpdesk,4,2026-03-17,2026-04-02,closed,Female,35-49,A committee decision was not explained to community members.
+CFM0016,suggestion_box,4,2026-03-25,2026-03-28,closed,Male,50+,A committee decision was not explained to community members.
+CFM0017,helpdesk,4,2026-02-08,2026-02-22,closed,Female,35-49,A committee decision was not explained to community members.
+CFM0018,helpdesk,5,2026-01-09,,referred,Female,35-49,Restricted record. Narrative withheld from the routine tracker.
+CFM0019,helpdesk,2,2026-06-04,2026-06-09,closed,Male,18-24,The water point opening hours were not displayed clearly.
+CFM0020,phone,4,2026-06-12,2026-06-23,closed,Female,25-34,A committee decision was not explained to community members.
+CFM0021,helpdesk,1,2026-01-07,2026-01-20,closed,Female,25-34,The meeting notice arrived after the scheduled discussion.
+CFM0022,helpdesk,3,2026-09-14,2026-10-01,closed,Male,25-34,The household list appears to omit an eligible location.
+CFM0023,helpdesk,1,2026-04-10,,in_progress,Male,25-34,The meeting notice arrived after the scheduled discussion.
+CFM0024,phone,1,2026-08-30,2026-09-15,closed,Female,25-34,The meeting notice arrived after the scheduled discussion.
+CFM0025,helpdesk,4,2026-10-24,,in_progress,Male,35-49,A committee decision was not explained to community members.
+CFM0026,phone,4,2026-11-21,2026-11-30,closed,Male,35-49,A committee decision was not explained to community members.
+CFM0027,phone,2,2026-08-20,2026-08-28,closed,Female,Not stated,The water point opening hours were not displayed clearly.
+CFM0028,phone,4,2026-10-25,2026-10-31,closed,Female,25-34,A committee decision was not explained to community members.
+CFM0029,community_meeting,2,2026-06-05,2026-06-06,closed,Male,25-34,The water point opening hours were not displayed clearly.
+CFM0030,phone,3,2026-08-22,2026-08-28,closed,Female,35-49,The household list appears to omit an eligible location.
+CFM0031,staff_referral,4,2026-09-23,2026-10-01,closed,Female,25-34,A committee decision was not explained to community members.
+CFM0032,community_meeting,1,2026-09-08,2026-09-16,closed,Not stated,35-49,The meeting notice arrived after the scheduled discussion.
+CFM0033,community_meeting,2,2026-06-27,2026-07-08,closed,Female,50+,The water point opening hours were not displayed clearly.
+CFM0034,helpdesk,2,2026-07-12,2026-07-17,closed,Not stated,35-49,The water point opening hours were not displayed clearly.
+CFM0035,staff_referral,3,2026-09-05,2026-09-13,closed,Female,35-49,The household list appears to omit an eligible location.
+CFM0036,helpdesk,2,2026-01-06,2026-01-16,closed,Female,35-49,The water point opening hours were not displayed clearly.
+CFM0037,phone,3,2026-11-26,,in_progress,Male,25-34,The household list appears to omit an eligible location.
+CFM0038,community_meeting,4,2026-09-10,2026-09-15,closed,Female,35-49,A committee decision was not explained to community members.
+CFM0039,suggestion_box,2,2026-11-07,2026-11-17,closed,Male,35-49,The water point opening hours were not displayed clearly.
+CFM0040,helpdesk,2,2026-07-22,2026-07-23,closed,Female,18-24,The water point opening hours were not displayed clearly.
+CFM0041,helpdesk,1,2026-07-24,2026-08-08,closed,Female,Not stated,The meeting notice arrived after the scheduled discussion.
+CFM0042,helpdesk,3,2026-11-04,2026-11-20,closed,Female,35-49,The household list appears to omit an eligible location.
+CFM0043,community_meeting,3,2026-05-25,2026-06-01,closed,Female,Not stated,The household list appears to omit an eligible location.
+CFM0044,phone,3,2026-03-03,2026-03-11,closed,Male,50+,The household list appears to omit an eligible location.
+CFM0045,phone,3,2026-05-31,2026-06-16,closed,Female,50+,The household list appears to omit an eligible location.
+CFM0046,suggestion_box,4,2026-11-04,2026-11-09,closed,Not stated,35-49,A committee decision was not explained to community members.
+CFM0047,helpdesk,4,2026-03-22,2026-04-07,closed,Female,25-34,A committee decision was not explained to community members.
+CFM0048,staff_referral,1,2026-02-23,2026-03-05,closed,Male,35-49,The meeting notice arrived after the scheduled discussion.
+CFM0049,suggestion_box,3,2026-07-07,2026-07-08,closed,Male,18-24,The household list appears to omit an eligible location.
+CFM0050,staff_referral,3,2026-01-22,,open,Female,35-49,The household list appears to omit an eligible location.
+CFM0051,phone,3,2026-07-24,2026-07-28,closed,Male,25-34,The household list appears to omit an eligible location.
+CFM0052,suggestion_box,2,2026-07-28,2026-08-04,closed,Female,25-34,The water point opening hours were not displayed clearly.
+CFM0053,community_meeting,1,2026-04-28,,open,Female,50+,The meeting notice arrived after the scheduled discussion.
+CFM0054,phone,4,2026-04-17,,open,Female,18-24,A committee decision was not explained to community members.
+CFM0055,suggestion_box,1,2026-03-07,2026-03-24,closed,Male,50+,The meeting notice arrived after the scheduled discussion.
+CFM0056,staff_referral,3,2026-06-25,2026-07-06,closed,Male,35-49,The household list appears to omit an eligible location.
+CFM0057,community_meeting,5,2026-01-06,,referred,Female,25-34,Restricted record. Narrative withheld from the routine tracker.
+CFM0058,phone,4,2026-05-05,2026-05-11,closed,Female,50+,A committee decision was not explained to community members.
+CFM0059,staff_referral,1,2026-02-01,2026-02-11,closed,Female,25-34,The meeting notice arrived after the scheduled discussion.
+CFM0060,helpdesk,4,2026-03-01,2026-03-04,closed,Male,35-49,A committee decision was not explained to community members.
+CFM0061,suggestion_box,3,2026-03-22,,open,Female,35-49,The household list appears to omit an eligible location.
+CFM0062,suggestion_box,4,2026-10-10,2026-10-21,closed,Male,35-49,A committee decision was not explained to community members.
+CFM0063,phone,2,2026-05-26,2026-06-07,closed,Male,35-49,The water point opening hours were not displayed clearly.
+CFM0064,staff_referral,5,2026-09-22,,referred,Female,25-34,Restricted record. Narrative withheld from the routine tracker.
+CFM0065,community_meeting,3,2026-10-05,2026-10-08,closed,Female,25-34,The household list appears to omit an eligible location.
+CFM0066,staff_referral,2,2026-04-05,2026-04-07,closed,Male,35-49,The water point opening hours were not displayed clearly.
+CFM0067,community_meeting,2,2026-02-17,2026-02-21,closed,Male,25-34,The water point opening hours were not displayed clearly.
+CFM0068,helpdesk,1,2026-04-21,2026-05-06,closed,Female,Not stated,The meeting notice arrived after the scheduled discussion.
+CFM0069,community_meeting,1,2026-08-06,,open,Male,25-34,The meeting notice arrived after the scheduled discussion.
+CFM0070,phone,1,2026-09-10,,in_progress,Male,35-49,The meeting notice arrived after the scheduled discussion.
+CFM0071,phone,1,2026-09-22,2026-09-26,closed,Male,50+,The meeting notice arrived after the scheduled discussion.
+CFM0072,staff_referral,4,2026-05-31,2026-06-01,closed,Female,25-34,A committee decision was not explained to community members.
+CFM0073,suggestion_box,3,2026-05-18,,open,Female,25-34,The household list appears to omit an eligible location.
+CFM0074,phone,3,2026-08-20,2026-08-26,closed,Male,35-49,The household list appears to omit an eligible location.
+CFM0075,staff_referral,3,2026-08-24,2026-09-01,closed,Male,50+,The household list appears to omit an eligible location.
+CFM0076,helpdesk,5,2026-10-30,,referred,Female,50+,Restricted record. Narrative withheld from the routine tracker.
+CFM0077,helpdesk,2,2026-08-28,,in_progress,Male,25-34,The water point opening hours were not displayed clearly.
+CFM0078,community_meeting,2,2026-10-04,2026-10-10,closed,Male,35-49,The water point opening hours were not displayed clearly.
+CFM0079,helpdesk,1,2026-06-10,,open,Male,18-24,The meeting notice arrived after the scheduled discussion.
+CFM0080,helpdesk,1,2026-07-17,,in_progress,Female,25-34,The meeting notice arrived after the scheduled discussion.
+CFM0081,helpdesk,1,2026-03-15,2026-03-17,closed,Female,25-34,The meeting notice arrived after the scheduled discussion.
+CFM0082,staff_referral,3,2026-09-18,2026-10-03,closed,Female,50+,The household list appears to omit an eligible location.
+CFM0083,staff_referral,3,2026-08-05,,in_progress,Female,35-49,The household list appears to omit an eligible location.
+CFM0084,suggestion_box,3,2026-03-03,2026-03-12,closed,Female,35-49,The household list appears to omit an eligible location.
+CFM0085,helpdesk,4,2026-05-21,2026-05-28,closed,Not stated,35-49,A committee decision was not explained to community members.
+CFM0086,helpdesk,1,2026-10-06,2026-10-09,closed,Male,25-34,The meeting notice arrived after the scheduled discussion.
+CFM0087,staff_referral,3,2026-08-20,2026-09-05,closed,Male,35-49,The household list appears to omit an eligible location.
+CFM0088,helpdesk,5,2026-03-24,,referred,Female,35-49,Restricted record. Narrative withheld from the routine tracker.
+CFM0089,phone,3,2026-10-02,2026-10-12,closed,Not stated,35-49,The household list appears to omit an eligible location.
+CFM0090,staff_referral,4,2026-05-20,2026-06-04,closed,Female,25-34,A committee decision was not explained to community members.
+CFM0091,community_meeting,3,2026-08-02,2026-08-10,closed,Female,25-34,The household list appears to omit an eligible location.
+CFM0092,suggestion_box,1,2026-07-20,,open,Female,Not stated,The meeting notice arrived after the scheduled discussion.
+CFM0093,community_meeting,5,2026-02-28,,referred,Female,35-49,Restricted record. Narrative withheld from the routine tracker.
+CFM0094,phone,2,2026-04-18,,in_progress,Male,25-34,The water point opening hours were not displayed clearly.
+CFM0095,helpdesk,1,2026-10-29,,in_progress,Female,25-34,The meeting notice arrived after the scheduled discussion.
+CFM0096,phone,3,2026-09-30,2026-10-01,closed,Female,35-49,The household list appears to omit an eligible location.
+CFM0097,suggestion_box,1,2026-02-02,2026-02-09,closed,Female,Not stated,The meeting notice arrived after the scheduled discussion.
+CFM0098,community_meeting,2,2026-07-16,2026-07-23,closed,Female,35-49,The water point opening hours were not displayed clearly.
+CFM0099,staff_referral,3,2026-09-07,2026-09-08,closed,Male,25-34,The household list appears to omit an eligible location.
+CFM0100,community_meeting,1,2026-11-10,,in_progress,Not stated,25-34,The meeting notice arrived after the scheduled discussion.
+CFM0101,community_meeting,4,2026-06-23,2026-06-30,closed,Female,50+,A committee decision was not explained to community members.
+CFM0102,staff_referral,2,2026-04-03,,open,Male,18-24,The water point opening hours were not displayed clearly.
+CFM0103,community_meeting,3,2026-10-06,,in_progress,Female,25-34,The household list appears to omit an eligible location.
+CFM0104,staff_referral,3,2026-08-20,,open,Male,18-24,The household list appears to omit an eligible location.
+CFM0105,phone,2,2026-11-02,,in_progress,Female,18-24,The water point opening hours were not displayed clearly.
+CFM0106,phone,5,2026-02-20,,referred,Male,25-34,Restricted record. Narrative withheld from the routine tracker.
+CFM0107,staff_referral,4,2026-05-30,2026-06-01,closed,Male,18-24,A committee decision was not explained to community members.
+CFM0108,community_meeting,3,2026-02-26,2026-03-11,closed,Male,50+,The household list appears to omit an eligible location.
+CFM0109,helpdesk,3,2026-01-23,2026-01-31,closed,Female,25-34,The household list appears to omit an eligible location.
+CFM0110,community_meeting,4,2026-06-20,,in_progress,Male,18-24,A committee decision was not explained to community members.
+CFM0111,suggestion_box,1,2026-08-15,,in_progress,Female,25-34,The meeting notice arrived after the scheduled discussion.
+CFM0112,staff_referral,4,2026-10-25,2026-11-10,closed,Female,50+,A committee decision was not explained to community members.
+CFM0113,helpdesk,2,2026-06-03,2026-06-17,closed,Not stated,50+,The water point opening hours were not displayed clearly.
+CFM0114,community_meeting,1,2026-06-05,2026-06-09,closed,Male,35-49,The meeting notice arrived after the scheduled discussion.
+CFM0115,helpdesk,2,2026-07-01,,in_progress,Male,25-34,The water point opening hours were not displayed clearly.
+CFM0116,helpdesk,2,2026-07-04,2026-07-09,closed,Female,25-34,The water point opening hours were not displayed clearly.
+CFM0117,suggestion_box,5,2026-04-13,,referred,Not stated,50+,Restricted record. Narrative withheld from the routine tracker.
+CFM0118,phone,2,2026-11-10,2026-11-22,closed,Female,50+,The water point opening hours were not displayed clearly.
+CFM0119,phone,2,2026-09-30,2026-10-14,closed,Female,35-49,The water point opening hours were not displayed clearly.
+CFM0120,community_meeting,4,2026-03-09,,open,Male,25-34,A committee decision was not explained to community members.
+CFM0121,suggestion_box,4,2026-11-15,2026-12-01,closed,Male,50+,A committee decision was not explained to community members.
+CFM0122,phone,3,2026-10-05,,in_progress,Male,25-34,The household list appears to omit an eligible location.
+CFM0123,staff_referral,4,2026-08-02,,open,Female,35-49,A committee decision was not explained to community members.
+CFM0124,suggestion_box,1,2026-09-10,2026-09-25,closed,Male,35-49,The meeting notice arrived after the scheduled discussion.
+CFM0125,staff_referral,4,2026-08-24,2026-09-01,closed,Male,18-24,A committee decision was not explained to community members.
+CFM0126,helpdesk,1,2026-08-08,2026-08-21,closed,Male,35-49,The meeting notice arrived after the scheduled discussion.
+CFM0127,community_meeting,1,2026-06-30,2026-07-14,closed,Female,35-49,The meeting notice arrived after the scheduled discussion.
+CFM0128,staff_referral,5,2026-05-06,,referred,Female,18-24,Restricted record. Narrative withheld from the routine tracker.
+CFM0129,phone,5,2026-01-26,,referred,Male,50+,Restricted record. Narrative withheld from the routine tracker.
+CFM0130,staff_referral,3,2026-10-13,2026-10-29,closed,Male,50+,The household list appears to omit an eligible location.
+CFM0131,staff_referral,3,2026-05-15,2026-05-26,closed,Female,35-49,The household list appears to omit an eligible location.
+CFM0132,helpdesk,4,2026-11-17,2026-11-19,closed,Male,18-24,A committee decision was not explained to community members.
+CFM0133,community_meeting,2,2026-11-05,,open,Female,25-34,The water point opening hours were not displayed clearly.
+CFM0134,staff_referral,3,2026-05-08,2026-05-14,closed,Female,25-34,The household list appears to omit an eligible location.
+CFM0135,staff_referral,1,2026-09-24,2026-10-01,closed,Female,35-49,The meeting notice arrived after the scheduled discussion.
+CFM0136,helpdesk,3,2026-05-18,,in_progress,Male,25-34,The household list appears to omit an eligible location.
+CFM0137,helpdesk,1,2026-06-06,2026-06-14,closed,Not stated,18-24,The meeting notice arrived after the scheduled discussion.
+CFM0138,phone,2,2026-08-31,,in_progress,Male,50+,The water point opening hours were not displayed clearly.
+CFM0139,community_meeting,2,2026-11-03,2026-11-09,closed,Male,25-34,The water point opening hours were not displayed clearly.
+CFM0140,phone,4,2026-06-23,2026-07-08,closed,Male,50+,A committee decision was not explained to community members.
+CFM0141,suggestion_box,3,2026-10-08,2026-10-25,closed,Male,35-49,The household list appears to omit an eligible location.
+CFM0142,suggestion_box,4,2026-03-10,,open,Male,50+,A committee decision was not explained to community members.
+CFM0143,phone,4,2026-04-24,2026-05-07,closed,Female,18-24,A committee decision was not explained to community members.
+CFM0144,helpdesk,1,2026-10-21,2026-11-03,closed,Female,Not stated,The meeting notice arrived after the scheduled discussion.
+CFM0145,phone,5,2026-11-09,,referred,Male,35-49,Restricted record. Narrative withheld from the routine tracker.
+CFM0146,phone,4,2026-08-11,2026-08-19,closed,Male,25-34,A committee decision was not explained to community members.
+CFM0147,helpdesk,2,2026-03-25,,open,Male,35-49,The water point opening hours were not displayed clearly.
+CFM0148,staff_referral,3,2026-05-26,,in_progress,Male,35-49,The household list appears to omit an eligible location.
+CFM0149,community_meeting,1,2026-06-25,2026-06-29,closed,Not stated,35-49,The meeting notice arrived after the scheduled discussion.
+CFM0150,community_meeting,2,2026-05-16,2026-05-23,closed,Female,18-24,The water point opening hours were not displayed clearly.
+CFM0151,helpdesk,2,2026-07-02,,open,Female,35-49,The water point opening hours were not displayed clearly.
+CFM0152,helpdesk,3,2026-07-28,2026-08-04,closed,Female,18-24,The household list appears to omit an eligible location.
+CFM0153,staff_referral,1,2026-02-26,2026-03-12,closed,Female,35-49,The meeting notice arrived after the scheduled discussion.
+CFM0154,phone,5,2026-04-12,,referred,Male,50+,Restricted record. Narrative withheld from the routine tracker.
+CFM0155,community_meeting,5,2026-09-09,,referred,Female,35-49,Restricted record. Narrative withheld from the routine tracker.
+CFM0156,community_meeting,2,2026-07-24,,open,Female,18-24,The water point opening hours were not displayed clearly.
+CFM0157,helpdesk,4,2026-02-04,2026-02-15,closed,Female,25-34,A committee decision was not explained to community members.
+CFM0158,helpdesk,3,2026-02-08,2026-02-17,closed,Male,Not stated,The household list appears to omit an eligible location.
+CFM0159,helpdesk,2,2026-06-25,,in_progress,Female,50+,The water point opening hours were not displayed clearly.
+CFM0160,helpdesk,3,2026-05-10,2026-05-18,closed,Male,25-34,The household list appears to omit an eligible location.
+CFM0161,staff_referral,1,2026-04-20,2026-05-05,closed,Male,Not stated,The meeting notice arrived after the scheduled discussion.
+CFM0162,staff_referral,3,2026-09-24,2026-10-03,closed,Male,35-49,The household list appears to omit an eligible location.
+CFM0163,phone,4,2026-08-13,,open,Female,25-34,A committee decision was not explained to community members.
+CFM0164,staff_referral,1,2026-02-15,,in_progress,Male,18-24,The meeting notice arrived after the scheduled discussion.
+CFM0165,helpdesk,1,2026-01-10,,open,Female,35-49,The meeting notice arrived after the scheduled discussion.
+CFM0166,community_meeting,2,2026-08-20,,in_progress,Female,35-49,The water point opening hours were not displayed clearly.
+CFM0167,suggestion_box,1,2026-09-23,2026-10-06,closed,Male,25-34,The meeting notice arrived after the scheduled discussion.
+CFM0168,helpdesk,1,2026-08-24,2026-09-10,closed,Female,25-34,The meeting notice arrived after the scheduled discussion.
+CFM0169,suggestion_box,4,2026-09-02,2026-09-13,closed,Female,35-49,A committee decision was not explained to community members.
+CFM0170,suggestion_box,2,2026-09-02,2026-09-09,closed,Male,35-49,The water point opening hours were not displayed clearly.
+CFM0171,helpdesk,4,2026-06-15,2026-06-24,closed,Male,50+,A committee decision was not explained to community members.
+CFM0172,suggestion_box,2,2026-01-11,2026-01-16,closed,Female,35-49,The water point opening hours were not displayed clearly.
+CFM0173,phone,3,2026-04-24,,open,Male,25-34,The household list appears to omit an eligible location.
+CFM0174,suggestion_box,4,2026-09-30,,open,Female,25-34,A committee decision was not explained to community members.
+CFM0175,suggestion_box,5,2026-05-30,,referred,Male,18-24,Restricted record. Narrative withheld from the routine tracker.
+CFM0176,community_meeting,3,2026-03-27,2026-04-05,closed,Female,35-49,The household list appears to omit an eligible location.
+CFM0177,community_meeting,2,2026-08-01,2026-08-11,closed,Female,35-49,The water point opening hours were not displayed clearly.
+CFM0178,phone,3,2026-02-27,2026-03-04,closed,Male,35-49,The household list appears to omit an eligible location.
+CFM0179,suggestion_box,2,2026-02-19,2026-02-26,closed,Male,35-49,The water point opening hours were not displayed clearly.
+CFM0180,staff_referral,2,2026-02-04,2026-02-08,closed,Female,50+,The water point opening hours were not displayed clearly.
+CFM0181,phone,1,2026-10-16,,in_progress,Male,35-49,The meeting notice arrived after the scheduled discussion.
+CFM0182,community_meeting,2,2026-07-16,,in_progress,Male,25-34,The water point opening hours were not displayed clearly.
+CFM0183,phone,3,2026-03-16,2026-04-02,closed,Not stated,25-34,The household list appears to omit an eligible location.
+CFM0184,phone,3,2026-08-25,2026-09-08,closed,Male,18-24,The household list appears to omit an eligible location.
+CFM0185,helpdesk,5,2026-01-25,,referred,Female,50+,Restricted record. Narrative withheld from the routine tracker.
+CFM0186,suggestion_box,2,2026-07-30,2026-08-13,closed,Female,50+,The water point opening hours were not displayed clearly.
+CFM0187,phone,4,2026-06-08,2026-06-09,closed,Female,18-24,A committee decision was not explained to community members.
+CFM0188,helpdesk,3,2026-11-01,,in_progress,Male,25-34,The household list appears to omit an eligible location.
+CFM0189,staff_referral,5,2026-06-25,,referred,Female,35-49,Restricted record. Narrative withheld from the routine tracker.
+CFM0190,suggestion_box,5,2026-05-08,,referred,Male,25-34,Restricted record. Narrative withheld from the routine tracker.
+CFM0191,phone,3,2026-07-22,,in_progress,Male,35-49,The household list appears to omit an eligible location.
+CFM0192,community_meeting,2,2026-02-04,2026-02-10,closed,Male,18-24,The water point opening hours were not displayed clearly.
+CFM0193,suggestion_box,4,2026-06-23,2026-06-24,closed,Female,35-49,A committee decision was not explained to community members.
+CFM0194,suggestion_box,1,2026-04-07,2026-04-20,closed,Male,25-34,The meeting notice arrived after the scheduled discussion.
+CFM0195,helpdesk,4,2026-03-26,,open,Male,18-24,A committee decision was not explained to community members.
+CFM0196,staff_referral,4,2026-03-07,,in_progress,Male,25-34,A committee decision was not explained to community members.
+CFM0197,helpdesk,4,2026-06-02,2026-06-16,closed,Female,35-49,A committee decision was not explained to community members.
+CFM0198,suggestion_box,1,2026-08-26,2026-09-12,closed,Male,25-34,The meeting notice arrived after the scheduled discussion.
+CFM0199,phone,3,2026-03-07,2026-03-18,closed,Female,25-34,The household list appears to omit an eligible location.
+CFM0200,community_meeting,2,2026-09-13,2026-09-17,closed,Male,35-49,The water point opening hours were not displayed clearly.
+CFM0201,staff_referral,1,2026-07-19,2026-08-01,closed,Not stated,18-24,The meeting notice arrived after the scheduled discussion.
+CFM0202,phone,4,2026-06-08,2026-06-09,closed,Male,25-34,A committee decision was not explained to community members.
+CFM0203,staff_referral,2,2026-10-20,2026-10-29,closed,Female,35-49,The water point opening hours were not displayed clearly.
+CFM0204,community_meeting,3,2026-03-28,,in_progress,Male,18-24,The household list appears to omit an eligible location.
+CFM0205,phone,2,2026-01-24,2026-02-04,closed,Male,35-49,The water point opening hours were not displayed clearly.
+CFM0206,suggestion_box,2,2026-05-31,2026-06-04,closed,Male,50+,The water point opening hours were not displayed clearly.
+CFM0207,suggestion_box,4,2026-01-25,2026-01-26,closed,Male,50+,A committee decision was not explained to community members.
+CFM0208,helpdesk,4,2026-08-09,2026-08-17,closed,Female,35-49,A committee decision was not explained to community members.
+CFM0209,community_meeting,1,2026-02-21,2026-03-06,closed,Male,50+,The meeting notice arrived after the scheduled discussion.
+CFM0210,phone,3,2026-02-26,,open,Female,35-49,The household list appears to omit an eligible location.
+CFM0211,community_meeting,1,2026-11-03,,open,Male,25-34,The meeting notice arrived after the scheduled discussion.
+CFM0212,suggestion_box,1,2026-06-22,2026-07-08,closed,Female,18-24,The meeting notice arrived after the scheduled discussion.
+CFM0213,phone,1,2026-07-13,2026-07-19,closed,Female,35-49,The meeting notice arrived after the scheduled discussion.
+CFM0214,phone,4,2026-03-20,2026-03-28,closed,Female,25-34,A committee decision was not explained to community members.
+CFM0215,staff_referral,4,2026-07-13,,in_progress,Female,25-34,A committee decision was not explained to community members.
+CFM0216,staff_referral,3,2026-09-10,,in_progress,Female,50+,The household list appears to omit an eligible location.
+CFM0217,phone,1,2026-07-09,2026-07-25,closed,Male,25-34,The meeting notice arrived after the scheduled discussion.
+CFM0218,helpdesk,1,2026-06-23,2026-07-07,closed,Male,25-34,The meeting notice arrived after the scheduled discussion.
+CFM0219,suggestion_box,1,2026-04-17,2026-04-23,closed,Female,50+,The meeting notice arrived after the scheduled discussion.
+CFM0220,phone,5,2026-06-10,,referred,Female,25-34,Restricted record. Narrative withheld from the routine tracker.
+CFM0221,community_meeting,2,2026-02-24,2026-03-10,closed,Male,25-34,The water point opening hours were not displayed clearly.
+CFM0222,community_meeting,1,2026-06-20,2026-06-27,closed,Male,18-24,The meeting notice arrived after the scheduled discussion.
+CFM0223,staff_referral,5,2026-05-01,,referred,Male,25-34,Restricted record. Narrative withheld from the routine tracker.
+CFM0224,community_meeting,5,2026-04-24,,referred,Male,35-49,Restricted record. Narrative withheld from the routine tracker.
+CFM0225,community_meeting,3,2026-05-09,2026-05-18,closed,Male,25-34,The household list appears to omit an eligible location.
+CFM0226,community_meeting,2,2026-10-09,,in_progress,Female,35-49,The water point opening hours were not displayed clearly.
+CFM0227,community_meeting,2,2026-09-28,,in_progress,Male,50+,The water point opening hours were not displayed clearly.
+CFM0228,phone,3,2026-01-08,2026-01-20,closed,Male,35-49,The household list appears to omit an eligible location.
+CFM0229,staff_referral,2,2026-07-23,2026-07-31,closed,Male,35-49,The water point opening hours were not displayed clearly.
+CFM0230,phone,2,2026-03-30,2026-04-11,closed,Male,Not stated,The water point opening hours were not displayed clearly.
+CFM0231,suggestion_box,5,2026-03-24,,referred,Female,25-34,Restricted record. Narrative withheld from the routine tracker.
+CFM0232,suggestion_box,1,2026-04-14,2026-04-26,closed,Male,18-24,The meeting notice arrived after the scheduled discussion.
+CFM0233,suggestion_box,1,2026-04-29,2026-05-02,closed,Male,35-49,The meeting notice arrived after the scheduled discussion.
+CFM0234,suggestion_box,1,2026-03-01,2026-03-02,closed,Female,35-49,The meeting notice arrived after the scheduled discussion.
+CFM0235,helpdesk,1,2026-08-11,2026-08-17,closed,Male,25-34,The meeting notice arrived after the scheduled discussion.
+CFM0236,staff_referral,1,2026-08-15,,in_progress,Female,25-34,The meeting notice arrived after the scheduled discussion.
+CFM0237,community_meeting,5,2026-10-31,,referred,Male,18-24,Restricted record. Narrative withheld from the routine tracker.
+CFM0238,phone,5,2026-01-09,,referred,Male,35-49,Restricted record. Narrative withheld from the routine tracker.
+CFM0239,helpdesk,5,2026-02-01,,referred,Not stated,25-34,Restricted record. Narrative withheld from the routine tracker.
+CFM0240,staff_referral,2,2026-07-21,,in_progress,Male,25-34,The water point opening hours were not displayed clearly.
+CFM0241,phone,5,2026-05-30,,referred,Female,18-24,Restricted record. Narrative withheld from the routine tracker.
+CFM0242,community_meeting,5,2026-09-02,,referred,Male,35-49,Restricted record. Narrative withheld from the routine tracker.
+CFM0243,suggestion_box,2,2026-06-15,2026-06-20,closed,Female,35-49,The water point opening hours were not displayed clearly.
+CFM0244,phone,3,2026-04-02,2026-04-17,closed,Male,50+,The household list appears to omit an eligible location.
+CFM0245,helpdesk,3,2026-01-18,2026-01-30,closed,Female,35-49,The household list appears to omit an eligible location.
+CFM0246,phone,1,2026-04-01,,in_progress,Not stated,35-49,The meeting notice arrived after the scheduled discussion.
+CFM0247,helpdesk,4,2026-01-07,,open,Male,35-49,A committee decision was not explained to community members.
+CFM0248,suggestion_box,3,2026-05-31,2026-06-08,closed,Female,35-49,The household list appears to omit an eligible location.
+CFM0249,phone,2,2026-04-13,2026-04-14,closed,Female,18-24,The water point opening hours were not displayed clearly.
+CFM0250,community_meeting,4,2026-04-22,,open,Female,25-34,A committee decision was not explained to community members.
+CFM0251,helpdesk,3,2026-10-01,,in_progress,Not stated,25-34,The household list appears to omit an eligible location.
+CFM0252,phone,1,2026-03-30,2026-04-03,closed,Not stated,18-24,The meeting notice arrived after the scheduled discussion.
+CFM0253,phone,2,2026-10-17,2026-10-31,closed,Male,25-34,The water point opening hours were not displayed clearly.
+CFM0254,suggestion_box,1,2026-08-02,,in_progress,Male,25-34,The meeting notice arrived after the scheduled discussion.
+CFM0255,suggestion_box,2,2026-08-04,,in_progress,Not stated,50+,The water point opening hours were not displayed clearly.
+CFM0256,phone,2,2026-04-01,2026-04-18,closed,Male,25-34,The water point opening hours were not displayed clearly.
+CFM0257,phone,1,2026-10-20,2026-10-28,closed,Female,35-49,The meeting notice arrived after the scheduled discussion.
+CFM0258,helpdesk,1,2026-08-18,2026-08-31,closed,Female,50+,The meeting notice arrived after the scheduled discussion.
+CFM0259,phone,1,2026-09-16,2026-09-21,closed,Male,35-49,The meeting notice arrived after the scheduled discussion.
+CFM0260,helpdesk,4,2026-05-02,2026-05-04,closed,Not stated,25-34,A committee decision was not explained to community members.
+CFM0261,phone,4,2026-02-11,,in_progress,Male,25-34,A committee decision was not explained to community members.
+CFM0262,phone,2,2026-10-06,2026-10-15,closed,Male,Not stated,The water point opening hours were not displayed clearly.
+CFM0263,phone,2,2026-02-11,2026-02-14,closed,Male,35-49,The water point opening hours were not displayed clearly.
+CFM0264,helpdesk,5,2026-11-09,,referred,Male,18-24,Restricted record. Narrative withheld from the routine tracker.
+CFM0265,community_meeting,2,2026-10-01,,in_progress,Male,18-24,The water point opening hours were not displayed clearly.
+CFM0266,staff_referral,3,2026-09-01,2026-09-17,closed,Male,35-49,The household list appears to omit an eligible location.
+CFM0267,helpdesk,4,2026-05-28,2026-06-05,closed,Female,Not stated,A committee decision was not explained to community members.
+CFM0268,suggestion_box,3,2026-04-26,2026-05-05,closed,Male,25-34,The household list appears to omit an eligible location.
+CFM0269,suggestion_box,5,2026-06-24,,referred,Male,25-34,Restricted record. Narrative withheld from the routine tracker.
+CFM0270,community_meeting,1,2026-07-18,2026-07-28,closed,Male,35-49,The meeting notice arrived after the scheduled discussion.
+CFM0271,phone,1,2026-03-15,,open,Male,25-34,The meeting notice arrived after the scheduled discussion.
+CFM0272,helpdesk,5,2026-09-14,,referred,Male,35-49,Restricted record. Narrative withheld from the routine tracker.
+CFM0273,community_meeting,3,2026-09-07,2026-09-20,closed,Female,35-49,The household list appears to omit an eligible location.
+CFM0274,staff_referral,2,2026-04-30,,in_progress,Female,35-49,The water point opening hours were not displayed clearly.
+CFM0275,helpdesk,5,2026-10-03,,referred,Female,35-49,Restricted record. Narrative withheld from the routine tracker.
+CFM0276,phone,5,2026-06-30,,referred,Male,50+,Restricted record. Narrative withheld from the routine tracker.
+CFM0277,staff_referral,4,2026-03-18,2026-04-04,closed,Male,35-49,A committee decision was not explained to community members.
+CFM0278,helpdesk,1,2026-02-11,2026-02-23,closed,Male,18-24,The meeting notice arrived after the scheduled discussion.
+CFM0279,suggestion_box,2,2026-05-29,2026-06-03,closed,Not stated,Not stated,The water point opening hours were not displayed clearly.
+CFM0280,phone,4,2026-06-10,2026-06-20,closed,Male,35-49,A committee decision was not explained to community members.
+CFM0281,helpdesk,2,2026-09-27,2026-10-13,closed,Female,25-34,The water point opening hours were not displayed clearly.
+CFM0282,staff_referral,3,2026-05-16,2026-05-30,closed,Female,Not stated,The household list appears to omit an eligible location.
+CFM0283,suggestion_box,4,2026-06-22,,in_progress,Female,35-49,A committee decision was not explained to community members.
+CFM0284,suggestion_box,3,2026-04-02,2026-04-11,closed,Female,25-34,The household list appears to omit an eligible location.
+CFM0285,community_meeting,2,2026-10-14,2026-10-25,closed,Male,25-34,The water point opening hours were not displayed clearly.
+CFM0286,helpdesk,4,2026-03-16,,in_progress,Female,35-49,A committee decision was not explained to community members.
+CFM0287,community_meeting,5,2026-06-02,,referred,Male,Not stated,Restricted record. Narrative withheld from the routine tracker.
+CFM0288,staff_referral,2,2026-02-09,2026-02-12,closed,Female,18-24,The water point opening hours were not displayed clearly.
+CFM0289,phone,2,2026-09-08,,in_progress,Male,35-49,The water point opening hours were not displayed clearly.
+CFM0290,helpdesk,3,2026-01-30,,open,Male,35-49,The household list appears to omit an eligible location.
+CFM0291,phone,2,2026-03-23,,in_progress,Male,50+,The water point opening hours were not displayed clearly.
+CFM0292,helpdesk,2,2026-01-08,2026-01-09,closed,Female,35-49,The water point opening hours were not displayed clearly.
+CFM0293,community_meeting,2,2026-03-11,,in_progress,Male,18-24,The water point opening hours were not displayed clearly.
+CFM0294,helpdesk,4,2026-02-07,2026-02-15,closed,Female,Not stated,A committee decision was not explained to community members.
+CFM0295,suggestion_box,4,2026-06-21,,in_progress,Male,25-34,A committee decision was not explained to community members.
+CFM0296,suggestion_box,4,2026-11-18,2026-11-23,closed,Female,35-49,A committee decision was not explained to community members.
+CFM0297,suggestion_box,1,2026-07-08,2026-07-19,closed,Female,35-49,The meeting notice arrived after the scheduled discussion.
+CFM0298,phone,1,2026-02-27,2026-03-02,closed,Female,50+,The meeting notice arrived after the scheduled discussion.
+CFM0299,staff_referral,5,2026-03-20,,referred,Female,35-49,Restricted record. Narrative withheld from the routine tracker.
+CFM0300,staff_referral,3,2026-05-09,2026-05-17,closed,Female,18-24,The household list appears to omit an eligible location.
+CFM0301,suggestion_box,5,2026-05-14,,referred,Male,50+,Restricted record. Narrative withheld from the routine tracker.
+CFM0302,community_meeting,2,2026-11-23,,open,Male,Not stated,The water point opening hours were not displayed clearly.
+CFM0303,helpdesk,2,2026-05-11,2026-05-18,closed,Female,35-49,The water point opening hours were not displayed clearly.
+CFM0304,community_meeting,3,2026-05-13,2026-05-18,closed,Female,50+,The household list appears to omit an eligible location.
+CFM0305,phone,2,2026-08-11,2026-08-25,closed,Female,35-49,The water point opening hours were not displayed clearly.
+CFM0306,suggestion_box,2,2026-10-13,2026-10-26,closed,Female,18-24,The water point opening hours were not displayed clearly.
+CFM0307,phone,2,2026-01-20,2026-02-06,closed,Male,50+,The water point opening hours were not displayed clearly.
+CFM0308,phone,4,2026-03-29,2026-04-05,closed,Male,Not stated,A committee decision was not explained to community members.
+CFM0309,suggestion_box,3,2026-09-05,2026-09-08,closed,Female,35-49,The household list appears to omit an eligible location.
+CFM0310,suggestion_box,3,2026-11-12,2026-11-29,closed,Female,35-49,The household list appears to omit an eligible location.
+CFM0311,staff_referral,3,2026-04-05,2026-04-14,closed,Female,35-49,The household list appears to omit an eligible location.
+CFM0312,phone,5,2026-05-27,,referred,Female,35-49,Restricted record. Narrative withheld from the routine tracker.
+CFM0313,phone,5,2026-03-27,,referred,Female,35-49,Restricted record. Narrative withheld from the routine tracker.
+CFM0314,community_meeting,3,2026-08-08,,open,Male,18-24,The household list appears to omit an eligible location.
+CFM0315,community_meeting,3,2026-09-26,2026-09-28,closed,Not stated,50+,The household list appears to omit an eligible location.
+CFM0316,suggestion_box,1,2026-04-16,2026-04-21,closed,Female,35-49,The meeting notice arrived after the scheduled discussion.
+CFM0317,phone,4,2026-02-04,2026-02-17,closed,Male,35-49,A committee decision was not explained to community members.
+CFM0318,staff_referral,3,2026-03-10,,in_progress,Male,35-49,The household list appears to omit an eligible location.
+CFM0319,helpdesk,1,2026-06-06,2026-06-15,closed,Male,18-24,The meeting notice arrived after the scheduled discussion.
+CFM0320,suggestion_box,1,2026-03-07,,in_progress,Female,25-34,The meeting notice arrived after the scheduled discussion.
+CFM0321,suggestion_box,1,2026-09-27,2026-09-28,closed,Male,35-49,The meeting notice arrived after the scheduled discussion.
+CFM0322,staff_referral,2,2026-03-20,,open,Not stated,35-49,The water point opening hours were not displayed clearly.
+CFM0323,community_meeting,3,2026-10-13,2026-10-14,closed,Male,35-49,The household list appears to omit an eligible location.
+CFM0324,community_meeting,1,2026-07-01,2026-07-14,closed,Male,25-34,The meeting notice arrived after the scheduled discussion.
+CFM0325,phone,5,2026-09-16,,referred,Not stated,18-24,Restricted record. Narrative withheld from the routine tracker.
+CFM0326,community_meeting,1,2026-07-05,,in_progress,Male,35-49,The meeting notice arrived after the scheduled discussion.
+CFM0327,helpdesk,1,2026-04-27,2026-04-28,closed,Male,35-49,The meeting notice arrived after the scheduled discussion.
+CFM0328,community_meeting,4,2026-08-19,,in_progress,Male,50+,A committee decision was not explained to community members.
+CFM0329,phone,3,2026-09-06,2026-09-17,closed,Not stated,25-34,The household list appears to omit an eligible location.
+CFM0330,community_meeting,4,2026-05-12,,in_progress,Female,25-34,A committee decision was not explained to community members.
+CFM0331,community_meeting,5,2026-09-18,,referred,Male,35-49,Restricted record. Narrative withheld from the routine tracker.
+CFM0332,helpdesk,5,2026-02-14,,referred,Male,25-34,Restricted record. Narrative withheld from the routine tracker.
+CFM0333,phone,3,2026-01-18,2026-02-02,closed,Not stated,25-34,The household list appears to omit an eligible location.
+CFM0334,community_meeting,3,2026-07-24,,in_progress,Male,50+,The household list appears to omit an eligible location.
+CFM0335,suggestion_box,1,2026-02-03,2026-02-10,closed,Female,Not stated,The meeting notice arrived after the scheduled discussion.
+CFM0336,community_meeting,3,2026-02-06,,open,Female,25-34,The household list appears to omit an eligible location.
+CFM0337,staff_referral,2,2026-03-16,2026-03-27,closed,Male,50+,The water point opening hours were not displayed clearly.
+CFM0338,community_meeting,1,2026-11-08,,in_progress,Male,25-34,The meeting notice arrived after the scheduled discussion.
+CFM0339,community_meeting,3,2026-10-11,2026-10-14,closed,Not stated,50+,The household list appears to omit an eligible location.
+CFM0340,phone,1,2026-09-08,,open,Female,25-34,The meeting notice arrived after the scheduled discussion.
