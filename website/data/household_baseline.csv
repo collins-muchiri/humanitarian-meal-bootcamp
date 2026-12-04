@@ -1,0 +1,181 @@
+household_id,community,household_size,female_headed_household,displaced_household,member_with_disability,baseline_water_collection_time,knows_feedback_channel,priority_need
+TUM-BL-0001,Maji A,5,Yes,Yes,No,15 to 30 minutes,Not sure,Health services
+TUM-BL-0002,Kijani B,3,Yes,Yes,No,Under 15 minutes,No,Health services
+TUM-BL-0003,Riverbend C,8,Yes,No,No,31 to 60 minutes,No,Health services
+TUM-BL-0004,Maji A,7,Yes,Yes,No,15 to 30 minutes,Yes,Cash assistance
+TUM-BL-0005,Kijani B,5,Yes,Yes,Yes,Over 60 minutes,Not sure,Health services
+TUM-BL-0006,Riverbend C,5,No,Yes,No,31 to 60 minutes,Yes,Cash assistance
+TUM-BL-0007,Maji A,2,Yes,Yes,No,31 to 60 minutes,Yes,Cash assistance
+TUM-BL-0008,Kijani B,7,Yes,No,No,31 to 60 minutes,Not sure,Safe water
+TUM-BL-0009,Riverbend C,5,Yes,Yes,No,15 to 30 minutes,No,Health services
+TUM-BL-0010,Maji A,7,Yes,No,No,Over 60 minutes,Not sure,Health services
+TUM-BL-0011,Kijani B,5,Yes,Yes,No,Over 60 minutes,No,Health services
+TUM-BL-0012,Riverbend C,5,No,Yes,Yes,15 to 30 minutes,No,Health services
+TUM-BL-0013,Maji A,4,No,Yes,No,Over 60 minutes,No,Health services
+TUM-BL-0014,Kijani B,2,Yes,Yes,No,15 to 30 minutes,Yes,Livelihoods
+TUM-BL-0015,Riverbend C,5,No,No,No,Over 60 minutes,Yes,Health services
+TUM-BL-0016,Maji A,4,No,No,No,15 to 30 minutes,Yes,Shelter
+TUM-BL-0017,Kijani B,7,Yes,No,Yes,31 to 60 minutes,Yes,Safe water
+TUM-BL-0018,Riverbend C,4,No,Yes,No,15 to 30 minutes,Yes,Cash assistance
+TUM-BL-0019,Maji A,4,Yes,No,Yes,Under 15 minutes,Yes,Livelihoods
+TUM-BL-0020,Kijani B,3,No,Yes,Yes,31 to 60 minutes,No,Cash assistance
+TUM-BL-0021,Riverbend C,3,Yes,No,No,15 to 30 minutes,No,Livelihoods
+TUM-BL-0022,Maji A,3,Yes,No,No,15 to 30 minutes,Yes,Cash assistance
+TUM-BL-0023,Kijani B,6,Yes,No,No,31 to 60 minutes,Yes,Health services
+TUM-BL-0024,Riverbend C,5,No,Yes,No,15 to 30 minutes,Yes,Livelihoods
+TUM-BL-0025,Maji A,8,Yes,Yes,Yes,Under 15 minutes,Yes,Shelter
+TUM-BL-0026,Kijani B,2,Yes,No,No,15 to 30 minutes,Yes,Livelihoods
+TUM-BL-0027,Riverbend C,8,No,No,No,31 to 60 minutes,No,Shelter
+TUM-BL-0028,Maji A,2,Yes,Yes,No,Over 60 minutes,No,Shelter
+TUM-BL-0029,Kijani B,5,No,No,No,31 to 60 minutes,Not sure,Shelter
+TUM-BL-0030,Riverbend C,7,Yes,No,No,31 to 60 minutes,Yes,Health services
+TUM-BL-0031,Maji A,5,Yes,No,Yes,31 to 60 minutes,Yes,Shelter
+TUM-BL-0032,Kijani B,1,No,No,Yes,31 to 60 minutes,No,Cash assistance
+TUM-BL-0033,Riverbend C,6,Yes,Yes,Yes,15 to 30 minutes,No,Shelter
+TUM-BL-0034,Maji A,7,No,No,No,15 to 30 minutes,No,Cash assistance
+TUM-BL-0035,Kijani B,2,No,Yes,No,31 to 60 minutes,Yes,Cash assistance
+TUM-BL-0036,Riverbend C,2,Yes,Yes,No,31 to 60 minutes,No,Safe water
+TUM-BL-0037,Maji A,3,Yes,Yes,No,31 to 60 minutes,Not sure,Cash assistance
+TUM-BL-0038,Kijani B,3,Yes,Yes,No,15 to 30 minutes,Yes,Health services
+TUM-BL-0039,Riverbend C,2,Yes,Yes,No,31 to 60 minutes,No,Safe water
+TUM-BL-0040,Maji A,4,No,Yes,No,Under 15 minutes,Not sure,Safe water
+TUM-BL-0041,Kijani B,3,Yes,Yes,No,Over 60 minutes,Yes,Health services
+TUM-BL-0042,Riverbend C,2,No,No,No,15 to 30 minutes,Yes,Health services
+TUM-BL-0043,Maji A,5,No,No,No,15 to 30 minutes,No,Livelihoods
+TUM-BL-0044,Kijani B,3,Yes,Yes,No,31 to 60 minutes,Not sure,Cash assistance
+TUM-BL-0045,Riverbend C,5,Yes,Yes,Yes,31 to 60 minutes,No,Shelter
+TUM-BL-0046,Maji A,8,No,Yes,No,Under 15 minutes,No,Cash assistance
+TUM-BL-0047,Kijani B,2,Yes,Yes,No,31 to 60 minutes,Not sure,Livelihoods
+TUM-BL-0048,Riverbend C,4,No,No,No,15 to 30 minutes,Not sure,Cash assistance
+TUM-BL-0049,Maji A,2,No,Yes,No,15 to 30 minutes,Yes,Livelihoods
+TUM-BL-0050,Kijani B,4,Yes,Yes,Yes,31 to 60 minutes,Yes,Cash assistance
+TUM-BL-0051,Riverbend C,6,No,Yes,No,31 to 60 minutes,Not sure,Safe water
+TUM-BL-0052,Maji A,5,No,Yes,No,Over 60 minutes,Yes,Safe water
+TUM-BL-0053,Kijani B,6,No,Yes,No,15 to 30 minutes,Yes,Shelter
+TUM-BL-0054,Riverbend C,4,Yes,No,Yes,31 to 60 minutes,No,Health services
+TUM-BL-0055,Maji A,3,Yes,Yes,No,15 to 30 minutes,No,Cash assistance
+TUM-BL-0056,Kijani B,3,Yes,Yes,No,Under 15 minutes,Not sure,Shelter
+TUM-BL-0057,Riverbend C,4,Yes,Yes,Prefer not to say,15 to 30 minutes,No,Health services
+TUM-BL-0058,Maji A,5,Yes,No,No,Under 15 minutes,Yes,Cash assistance
+TUM-BL-0059,Kijani B,5,No,Yes,No,15 to 30 minutes,No,Livelihoods
+TUM-BL-0060,Riverbend C,4,No,No,No,31 to 60 minutes,Not sure,Safe water
+TUM-BL-0061,Maji A,4,Yes,No,No,15 to 30 minutes,No,Shelter
+TUM-BL-0062,Kijani B,2,Yes,Yes,No,31 to 60 minutes,Yes,Safe water
+TUM-BL-0063,Riverbend C,3,No,Yes,Yes,31 to 60 minutes,Yes,Health services
+TUM-BL-0064,Maji A,4,No,No,No,31 to 60 minutes,Yes,Safe water
+TUM-BL-0065,Kijani B,4,No,No,No,Under 15 minutes,Yes,Livelihoods
+TUM-BL-0066,Riverbend C,3,Yes,Yes,No,Over 60 minutes,Yes,Health services
+TUM-BL-0067,Maji A,5,No,No,Yes,31 to 60 minutes,No,Safe water
+TUM-BL-0068,Kijani B,3,No,Yes,No,31 to 60 minutes,Yes,Safe water
+TUM-BL-0069,Riverbend C,7,No,Yes,No,Over 60 minutes,Not sure,Cash assistance
+TUM-BL-0070,Maji A,3,Yes,No,No,31 to 60 minutes,Yes,Health services
+TUM-BL-0071,Kijani B,4,Yes,Yes,No,Over 60 minutes,No,Shelter
+TUM-BL-0072,Riverbend C,3,Yes,Yes,Prefer not to say,31 to 60 minutes,Yes,Shelter
+TUM-BL-0073,Maji A,3,Yes,Yes,No,15 to 30 minutes,Yes,Cash assistance
+TUM-BL-0074,Kijani B,5,Yes,Yes,No,15 to 30 minutes,Yes,Cash assistance
+TUM-BL-0075,Riverbend C,1,Yes,Yes,No,31 to 60 minutes,No,Shelter
+TUM-BL-0076,Maji A,2,No,Yes,Yes,31 to 60 minutes,Not sure,Shelter
+TUM-BL-0077,Kijani B,3,No,Yes,No,15 to 30 minutes,Yes,Cash assistance
+TUM-BL-0078,Riverbend C,6,No,Yes,No,Over 60 minutes,No,Health services
+TUM-BL-0079,Maji A,4,Yes,No,Yes,Over 60 minutes,Not sure,Cash assistance
+TUM-BL-0080,Kijani B,2,Yes,Yes,No,15 to 30 minutes,Yes,Safe water
+TUM-BL-0081,Riverbend C,3,Yes,No,No,15 to 30 minutes,Not sure,Health services
+TUM-BL-0082,Maji A,3,No,No,Yes,31 to 60 minutes,Yes,Health services
+TUM-BL-0083,Kijani B,4,Yes,No,No,Over 60 minutes,No,Cash assistance
+TUM-BL-0084,Riverbend C,5,No,No,No,15 to 30 minutes,Yes,Cash assistance
+TUM-BL-0085,Maji A,5,No,Yes,No,15 to 30 minutes,Yes,Health services
+TUM-BL-0086,Kijani B,5,No,No,No,31 to 60 minutes,Yes,Safe water
+TUM-BL-0087,Riverbend C,6,No,No,No,31 to 60 minutes,Not sure,Shelter
+TUM-BL-0088,Maji A,4,No,Yes,No,15 to 30 minutes,No,Livelihoods
+TUM-BL-0089,Kijani B,4,Yes,No,Yes,15 to 30 minutes,Not sure,Shelter
+TUM-BL-0090,Riverbend C,5,Yes,Yes,No,31 to 60 minutes,No,Shelter
+TUM-BL-0091,Maji A,4,Yes,No,Prefer not to say,Over 60 minutes,No,Safe water
+TUM-BL-0092,Kijani B,4,Yes,Yes,No,15 to 30 minutes,No,Shelter
+TUM-BL-0093,Riverbend C,3,Yes,No,No,Under 15 minutes,No,Cash assistance
+TUM-BL-0094,Maji A,4,Yes,Yes,No,31 to 60 minutes,No,Health services
+TUM-BL-0095,Kijani B,5,Yes,No,No,15 to 30 minutes,No,Shelter
+TUM-BL-0096,Riverbend C,1,Yes,Yes,No,15 to 30 minutes,Not sure,Livelihoods
+TUM-BL-0097,Maji A,8,Yes,No,No,15 to 30 minutes,No,Cash assistance
+TUM-BL-0098,Kijani B,7,Yes,Yes,No,Over 60 minutes,Not sure,Cash assistance
+TUM-BL-0099,Riverbend C,4,Yes,Yes,No,31 to 60 minutes,Yes,Shelter
+TUM-BL-0100,Maji A,5,No,Yes,No,Under 15 minutes,No,Shelter
+TUM-BL-0101,Kijani B,8,No,Yes,No,15 to 30 minutes,Not sure,Cash assistance
+TUM-BL-0102,Riverbend C,3,No,Yes,No,31 to 60 minutes,No,Livelihoods
+TUM-BL-0103,Maji A,2,Yes,Yes,Prefer not to say,31 to 60 minutes,Yes,Cash assistance
+TUM-BL-0104,Kijani B,6,No,Yes,Yes,Over 60 minutes,Not sure,Cash assistance
+TUM-BL-0105,Riverbend C,3,No,Yes,No,Over 60 minutes,Yes,Livelihoods
+TUM-BL-0106,Maji A,4,Yes,Yes,No,15 to 30 minutes,No,Livelihoods
+TUM-BL-0107,Kijani B,4,Yes,No,No,31 to 60 minutes,Yes,Shelter
+TUM-BL-0108,Riverbend C,8,Yes,Yes,Yes,15 to 30 minutes,Yes,Safe water
+TUM-BL-0109,Maji A,4,Yes,No,No,15 to 30 minutes,Yes,Livelihoods
+TUM-BL-0110,Kijani B,4,Yes,No,No,15 to 30 minutes,Yes,Livelihoods
+TUM-BL-0111,Riverbend C,3,No,Yes,No,Over 60 minutes,Yes,Safe water
+TUM-BL-0112,Maji A,5,Yes,Yes,No,15 to 30 minutes,Not sure,Health services
+TUM-BL-0113,Kijani B,5,Yes,Yes,No,31 to 60 minutes,No,Safe water
+TUM-BL-0114,Riverbend C,3,No,No,No,Over 60 minutes,No,Livelihoods
+TUM-BL-0115,Maji A,6,Yes,Yes,No,31 to 60 minutes,No,Health services
+TUM-BL-0116,Kijani B,3,No,Yes,No,31 to 60 minutes,No,Cash assistance
+TUM-BL-0117,Riverbend C,2,Yes,Yes,No,Over 60 minutes,No,Safe water
+TUM-BL-0118,Maji A,1,No,No,No,31 to 60 minutes,No,Shelter
+TUM-BL-0119,Kijani B,1,Yes,Yes,No,15 to 30 minutes,Yes,Cash assistance
+TUM-BL-0120,Riverbend C,4,No,Yes,No,Over 60 minutes,Yes,Health services
+TUM-BL-0121,Maji A,4,Yes,No,No,15 to 30 minutes,Not sure,Safe water
+TUM-BL-0122,Kijani B,6,Yes,No,No,15 to 30 minutes,No,Cash assistance
+TUM-BL-0123,Riverbend C,3,No,Yes,No,31 to 60 minutes,Yes,Safe water
+TUM-BL-0124,Maji A,6,No,No,Yes,15 to 30 minutes,Not sure,Shelter
+TUM-BL-0125,Kijani B,7,No,Yes,No,31 to 60 minutes,Not sure,Shelter
+TUM-BL-0126,Riverbend C,5,Yes,Yes,No,Over 60 minutes,Yes,Health services
+TUM-BL-0127,Maji A,4,Yes,Yes,No,31 to 60 minutes,No,Cash assistance
+TUM-BL-0128,Kijani B,3,Yes,Yes,Yes,31 to 60 minutes,Not sure,Cash assistance
+TUM-BL-0129,Riverbend C,7,No,Yes,No,15 to 30 minutes,Yes,Cash assistance
+TUM-BL-0130,Maji A,2,Yes,No,Yes,31 to 60 minutes,Not sure,Livelihoods
+TUM-BL-0131,Kijani B,4,Yes,Yes,No,31 to 60 minutes,Not sure,Livelihoods
+TUM-BL-0132,Riverbend C,4,Yes,No,No,15 to 30 minutes,No,Cash assistance
+TUM-BL-0133,Maji A,1,No,No,No,15 to 30 minutes,Yes,Health services
+TUM-BL-0134,Kijani B,4,Yes,Yes,No,15 to 30 minutes,No,Cash assistance
+TUM-BL-0135,Riverbend C,6,No,Yes,No,31 to 60 minutes,No,Health services
+TUM-BL-0136,Maji A,5,Yes,No,No,15 to 30 minutes,No,Shelter
+TUM-BL-0137,Kijani B,1,No,No,No,Over 60 minutes,Not sure,Safe water
+TUM-BL-0138,Riverbend C,6,No,Yes,No,Under 15 minutes,Yes,Shelter
+TUM-BL-0139,Maji A,4,Yes,No,No,15 to 30 minutes,Not sure,Safe water
+TUM-BL-0140,Kijani B,7,No,Yes,No,15 to 30 minutes,No,Livelihoods
+TUM-BL-0141,Riverbend C,4,Yes,No,No,Under 15 minutes,No,Health services
+TUM-BL-0142,Maji A,5,No,No,Prefer not to say,15 to 30 minutes,Not sure,Cash assistance
+TUM-BL-0143,Kijani B,4,Yes,No,Yes,Over 60 minutes,Yes,Livelihoods
+TUM-BL-0144,Riverbend C,4,Yes,Yes,No,Under 15 minutes,Yes,Safe water
+TUM-BL-0145,Maji A,5,No,Yes,No,15 to 30 minutes,Not sure,Safe water
+TUM-BL-0146,Kijani B,3,No,Yes,Prefer not to say,Over 60 minutes,Yes,Shelter
+TUM-BL-0147,Riverbend C,3,Yes,No,No,31 to 60 minutes,Yes,Cash assistance
+TUM-BL-0148,Maji A,6,Yes,Yes,No,31 to 60 minutes,Yes,Cash assistance
+TUM-BL-0149,Kijani B,5,No,Yes,No,31 to 60 minutes,No,Safe water
+TUM-BL-0150,Riverbend C,6,Yes,Yes,No,31 to 60 minutes,Yes,Livelihoods
+TUM-BL-0151,Maji A,5,No,No,No,Over 60 minutes,No,Livelihoods
+TUM-BL-0152,Kijani B,3,No,Yes,Yes,Over 60 minutes,No,Safe water
+TUM-BL-0153,Riverbend C,8,Yes,No,No,Under 15 minutes,No,Cash assistance
+TUM-BL-0154,Maji A,4,Yes,Yes,No,15 to 30 minutes,No,Health services
+TUM-BL-0155,Kijani B,7,Yes,No,No,Over 60 minutes,No,Health services
+TUM-BL-0156,Riverbend C,5,Yes,Yes,No,Under 15 minutes,No,Livelihoods
+TUM-BL-0157,Maji A,6,No,No,No,31 to 60 minutes,No,Safe water
+TUM-BL-0158,Kijani B,5,Yes,Yes,No,31 to 60 minutes,No,Safe water
+TUM-BL-0159,Riverbend C,5,No,Yes,Yes,Over 60 minutes,No,Cash assistance
+TUM-BL-0160,Maji A,5,Yes,Yes,Yes,15 to 30 minutes,Yes,Safe water
+TUM-BL-0161,Kijani B,5,No,Yes,No,15 to 30 minutes,Yes,Cash assistance
+TUM-BL-0162,Riverbend C,5,No,No,No,Under 15 minutes,Yes,Livelihoods
+TUM-BL-0163,Maji A,6,No,Yes,No,Over 60 minutes,No,Safe water
+TUM-BL-0164,Kijani B,7,No,Yes,No,Under 15 minutes,Yes,Shelter
+TUM-BL-0165,Riverbend C,3,No,Yes,No,31 to 60 minutes,No,Shelter
+TUM-BL-0166,Maji A,1,Yes,Yes,No,Over 60 minutes,No,Health services
+TUM-BL-0167,Kijani B,2,No,No,No,15 to 30 minutes,No,Shelter
+TUM-BL-0168,Riverbend C,6,Yes,Yes,No,31 to 60 minutes,Yes,Safe water
+TUM-BL-0169,Maji A,4,No,No,Prefer not to say,31 to 60 minutes,Yes,Health services
+TUM-BL-0170,Kijani B,3,Yes,Yes,No,Over 60 minutes,Yes,Cash assistance
+TUM-BL-0171,Riverbend C,4,No,Yes,No,Under 15 minutes,Yes,Shelter
+TUM-BL-0172,Maji A,3,No,No,No,Over 60 minutes,No,Livelihoods
+TUM-BL-0173,Kijani B,2,Yes,No,Prefer not to say,15 to 30 minutes,Not sure,Safe water
+TUM-BL-0174,Riverbend C,5,Yes,No,Yes,Under 15 minutes,Yes,Health services
+TUM-BL-0175,Maji A,6,No,Yes,No,31 to 60 minutes,No,Cash assistance
+TUM-BL-0176,Kijani B,4,No,Yes,No,Over 60 minutes,No,Shelter
+TUM-BL-0177,Riverbend C,1,No,No,No,31 to 60 minutes,Yes,Safe water
+TUM-BL-0178,Maji A,5,No,Yes,No,Over 60 minutes,No,Cash assistance
+TUM-BL-0179,Kijani B,1,No,Yes,Prefer not to say,15 to 30 minutes,Yes,Shelter
+TUM-BL-0180,Riverbend C,3,No,No,Yes,Under 15 minutes,No,Livelihoods
