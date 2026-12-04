@@ -1,0 +1,330 @@
+{
+  "chapter_id": "c03",
+  "title": "Results Chains and Logframes",
+  "pass_mark_percent": 70,
+  "questions": [
+    {
+      "id": "c03-q01",
+      "type": "single",
+      "prompt": "Which statement best describes Input?",
+      "options": [
+        {
+          "text": "Financial, human and material resources used for an intervention.",
+          "correct": true,
+          "why": "This option follows the chapter definition and the requirement to connect evidence with decisions.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "A donor report that lists completed activities.",
+          "correct": false,
+          "why": "This option confuses the concept with a narrower task or unsupported claim.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "A spreadsheet containing every field record.",
+          "correct": false,
+          "why": "This option confuses the concept with a narrower task or unsupported claim.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "A slogan used in programme documents.",
+          "correct": false,
+          "why": "This option confuses the concept with a narrower task or unsupported claim.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c03-q02",
+      "type": "single",
+      "prompt": "Which practice best protects the quality of the MMT result?",
+      "options": [
+        {
+          "text": "Define the result, indicator, source, decision owner and limitations before collecting data.",
+          "correct": true,
+          "why": "This option follows the chapter definition and the requirement to connect evidence with decisions.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Collect as many indicators as possible.",
+          "correct": false,
+          "why": "This option confuses the concept with a narrower task or unsupported claim.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Use a dashboard without agreeing definitions.",
+          "correct": false,
+          "why": "This option confuses the concept with a narrower task or unsupported claim.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Change targets after results are known.",
+          "correct": false,
+          "why": "This option confuses the concept with a narrower task or unsupported claim.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c03-q03",
+      "type": "single",
+      "prompt": "Which statement is a management task rather than an external assumption?",
+      "options": [
+        {
+          "text": "The MEAL Officer verifies the data before reporting.",
+          "correct": true,
+          "why": "This option follows the chapter definition and the requirement to connect evidence with decisions.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "County authorities recognise the grazing arrangement.",
+          "correct": false,
+          "why": "This option confuses the concept with a narrower task or unsupported claim.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Rainfall patterns remain within the stated scenario.",
+          "correct": false,
+          "why": "This option confuses the concept with a narrower task or unsupported claim.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Seasonal access negotiations remain possible.",
+          "correct": false,
+          "why": "This option confuses the concept with a narrower task or unsupported claim.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c03-q04",
+      "type": "single",
+      "prompt": "What is the strongest reason to maintain a decision log?",
+      "options": [
+        {
+          "text": "It connects evidence to an accountable action, owner and follow-up date.",
+          "correct": true,
+          "why": "This option follows the chapter definition and the requirement to connect evidence with decisions.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "It replaces the grant agreement.",
+          "correct": false,
+          "why": "This option confuses the concept with a narrower task or unsupported claim.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "It proves causality.",
+          "correct": false,
+          "why": "This option confuses the concept with a narrower task or unsupported claim.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "It removes the need for community feedback.",
+          "correct": false,
+          "why": "This option confuses the concept with a narrower task or unsupported claim.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c03-q05",
+      "type": "single",
+      "prompt": "What should MMT do when a contractual date has not been verified?",
+      "options": [
+        {
+          "text": "Mark it provisional and assign an owner to check the signed agreement.",
+          "correct": true,
+          "why": "This option follows the chapter definition and the requirement to connect evidence with decisions.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Publish it as a confirmed deadline.",
+          "correct": false,
+          "why": "This option confuses the concept with a narrower task or unsupported claim.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Ignore the obligation.",
+          "correct": false,
+          "why": "This option confuses the concept with a narrower task or unsupported claim.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Assume all grants use the same schedule.",
+          "correct": false,
+          "why": "This option confuses the concept with a narrower task or unsupported claim.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c03-q06",
+      "type": "multi",
+      "prompt": "Select every practice that improves downward accountability.",
+      "options": [
+        {
+          "text": "Share programme information in accessible formats.",
+          "correct": true,
+          "why": "This is consistent with the chapter framework and can be checked against evidence.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Provide safe channels for concerns and complaints.",
+          "correct": true,
+          "why": "This is consistent with the chapter framework and can be checked against evidence.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Explain what changed after feedback.",
+          "correct": true,
+          "why": "This is consistent with the chapter framework and can be checked against evidence.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Publish donor reports only.",
+          "correct": false,
+          "why": "This confuses levels of results or treats an untested assumption as evidence.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c03-q07",
+      "type": "single",
+      "prompt": "A team reports 12 trainings delivered and calls this an outcome. What is the problem?",
+      "options": [
+        {
+          "text": "The measure records an activity rather than a change.",
+          "correct": true,
+          "why": "This is consistent with the chapter framework and can be checked against evidence.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "The measure is automatically an impact.",
+          "correct": false,
+          "why": "This confuses levels of results or treats an untested assumption as evidence.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c03-q08",
+      "type": "single",
+      "prompt": "Predict the classification: 8 conservancies have approved and enforced seasonal grazing plans.",
+      "options": [
+        {
+          "text": "Output",
+          "correct": true,
+          "why": "This is consistent with the chapter framework and can be checked against evidence.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Input",
+          "correct": false,
+          "why": "This confuses levels of results or treats an untested assumption as evidence.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Activity",
+          "correct": false,
+          "why": "This confuses levels of results or treats an untested assumption as evidence.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Impact",
+          "correct": false,
+          "why": "This confuses levels of results or treats an untested assumption as evidence.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c03-q09",
+      "type": "single",
+      "prompt": "Predict the classification: the proportion of monitored plots meeting the defined recovery threshold rises over several seasons.",
+      "options": [
+        {
+          "text": "Outcome indicator",
+          "correct": true,
+          "why": "This is consistent with the chapter framework and can be checked against evidence.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Input indicator",
+          "correct": false,
+          "why": "This confuses levels of results or treats an untested assumption as evidence.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Activity indicator",
+          "correct": false,
+          "why": "This confuses levels of results or treats an untested assumption as evidence.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Staffing indicator",
+          "correct": false,
+          "why": "This confuses levels of results or treats an untested assumption as evidence.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c03-q10",
+      "type": "multi",
+      "prompt": "Select all features of a testable assumption.",
+      "options": [
+        {
+          "text": "It identifies a condition outside full programme control.",
+          "correct": true,
+          "why": "This is consistent with the chapter framework and can be checked against evidence.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "It names evidence that could challenge it.",
+          "correct": true,
+          "why": "This is consistent with the chapter framework and can be checked against evidence.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "It identifies a causal link it affects.",
+          "correct": true,
+          "why": "This is consistent with the chapter framework and can be checked against evidence.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "It is simply a task assigned to a staff member.",
+          "correct": false,
+          "why": "This confuses levels of results or treats an untested assumption as evidence.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c03-q11",
+      "type": "predict-output",
+      "prompt": "A programme records 30 workshops delivered. Which result level does this measure most directly?",
+      "options": [
+        {
+          "text": "Activity",
+          "correct": true,
+          "why": "A workshop is an action performed by the programme.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Outcome",
+          "correct": false,
+          "why": "An outcome is a short- or medium-term effect, not the delivery event itself.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Impact",
+          "correct": false,
+          "why": "Impact refers to higher-level effects of outcomes.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    }
+  ]
+}

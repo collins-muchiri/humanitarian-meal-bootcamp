@@ -1,0 +1,38 @@
+{
+  "gate": "G1",
+  "title": "Results Architecture",
+  "pass_mark_percent": 70,
+  "critical_failures": [
+    "activity_as_outcome",
+    "percentage_without_denominator",
+    "management_task_as_assumption",
+    "no_downward_accountability",
+    "causal_overclaim"
+  ],
+  "criteria": [
+    {
+      "name": "Internal consistency",
+      "weight": 25
+    },
+    {
+      "name": "Results-level accuracy",
+      "weight": 20
+    },
+    {
+      "name": "Indicator and verification quality",
+      "weight": 20
+    },
+    {
+      "name": "Assumption quality",
+      "weight": 15
+    },
+    {
+      "name": "Accountability and inclusion",
+      "weight": 10
+    },
+    {
+      "name": "Communication and auditability",
+      "weight": 10
+    }
+  ]
+}
