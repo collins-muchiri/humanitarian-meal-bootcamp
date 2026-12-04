@@ -42,7 +42,7 @@ Escalate: if the funder demands precision the budget cannot buy, put the trade-o
 
 Evidence to file: sampling plan with the formula, inputs and resulting n; stratification table.
 
-Worked example: WE-02.
+Worked example: WE-01 for indicator unit and denominator discipline. Use the sampling worksheet for the sample-size calculation.
 
 ## DG-03: Choosing collection modality
 
@@ -122,7 +122,7 @@ Escalate: five or more similar cases in one week is a systemic issue; open an ac
 
 Evidence to file: feedback register entries with case reference only; referral record per the authorised procedure.
 
-Worked example: WE-09.
+Worked example: WE-05.
 
 ## DG-07: PDM scheduling after a distribution
 
@@ -197,7 +197,7 @@ Escalate: if a number would trigger a management decision and the data behind it
 
 Evidence to file: dashboard; one-page management note; DQA status line.
 
-Worked example: WE-10.
+Worked example: WE-04.
 
 ## Cross-guide dependencies
 
