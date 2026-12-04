@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
+import { spawnSync } from "node:child_process";
 
 const root = process.cwd();
 const read = (path) => readFileSync(join(root, path), "utf8");
@@ -83,6 +84,9 @@ assert.equal(feedbackCounts["Closed"], 37);
 assert.equal(feedbackCounts["Referred through approved pathway"], 14);
 assert.equal(feedbackCounts["In progress"], 8);
 assert.equal(feedbackCounts["Pending response"], 6);
+
+const syntaxCheck = spawnSync(process.execPath, ["--check", "website/assets/js/app.js"], { encoding: "utf8" });
+assert.equal(syntaxCheck.status, 0, "Application JavaScript syntax is valid: " + syntaxCheck.stderr);
 
 assert.match(js, /localStorage/, "Progress is stored locally in the browser");
 assert.match(js, /new Blob/, "Data export is implemented");
