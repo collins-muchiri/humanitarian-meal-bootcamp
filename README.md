@@ -38,8 +38,9 @@ Team roles rotate across MEAL coordination, field monitoring, data management, a
 3. Facilitators should use the [facilitator handbook](facilitators/FACILITATOR_HANDBOOK.md), [20-day session plans](facilitators/20_DAY_DETAILED_SESSION_PLANS.md) and [implementation checklist](facilitators/IMPLEMENTATION_CHECKLIST.md).
 4. Participants should use the [participant handbook](participants/PARTICIPANT_HANDBOOK.md), [reflection journal](participants/DAILY_REFLECTION_JOURNAL.md) and [portfolio guide](participants/PORTFOLIO_GUIDE.md).
 5. Run the [20 daily mission cards](facilitators/20_DAILY_MISSION_CARDS.md) in sequence.
-6. Complete the [KoboToolbox exercise](tools/kobo/KOBO_EXERCISE_GUIDE.md) using synthetic submissions only.
-7. Work through the data tasks in [DATA_EXERCISES.md](tools/data/DATA_EXERCISES.md).
+6. Complete the [KoboToolbox exercise](tools/kobo/KOBO_EXERCISE_GUIDE.md) using synthetic submissions only. The [survey](tools/kobo/xlsform_source/survey.csv), [choices](tools/kobo/xlsform_source/choices.csv) and [settings](tools/kobo/xlsform_source/settings.csv) sheets are provided as portable CSV source files.
+7. Use the [MEAL workbook blueprint](tools/templates/MEAL_WORKBOOK_BLUEPRINT.md) to review the toolkit structure.
+8. Work through the data tasks in [DATA_EXERCISES.md](tools/data/DATA_EXERCISES.md).
 8. Use the [assessment rubrics](assessments/ASSESSMENT_RUBRICS.md), [pre and post test](assessments/PRE_POST_TEST.md) and [capstone assessment](assessments/CAPSTONE_ASSESSMENT.md).
 
 ## Repository contents
