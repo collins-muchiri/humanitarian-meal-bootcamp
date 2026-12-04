@@ -1,0 +1,25 @@
+list_name,name,label
+yes_no,yes,Yes
+yes_no,no,No
+yes_no_unsure,yes,Yes
+yes_no_unsure,no,No
+yes_no_unsure,not_sure,Not sure
+community,maji_a,Maji A
+community,kijani_b,Kijani B
+community,riverbend_c,Riverbend C
+timing,yes,Yes
+timing,no,No
+adequacy,fully,Fully
+adequacy,partly,Partly
+adequacy,not_at_all,Not at all
+satisfaction,very_satisfied,Very satisfied
+satisfaction,satisfied,Satisfied
+satisfaction,neither,Neither satisfied nor dissatisfied
+satisfaction,dissatisfied,Dissatisfied
+satisfaction,very_dissatisfied,Very dissatisfied
+channel,community_focal_point,Community focal point
+channel,help_desk,Help desk
+channel,telephone,Telephone
+channel,suggestion_box,Suggestion box
+channel,partner_staff,Partner staff
+channel,none,None
