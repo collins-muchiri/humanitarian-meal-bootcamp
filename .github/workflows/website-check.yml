@@ -1,0 +1,63 @@
+name: Website quality checks
+
+on:
+  pull_request:
+    branches: ["main"]
+    paths:
+      - "website/**"
+      - ".github/workflows/website-check.yml"
+  push:
+    branches: ["feat/interactive-course-website"]
+    paths:
+      - "website/**"
+      - ".github/workflows/website-check.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  website:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Validate content, datasets and JavaScript
+        run: node website/scripts/smoke-test.mjs
+
+      - name: Install Playwright
+        run: npm install --no-save playwright
+
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+
+      - name: Start local static server
+        run: |
+          python3 -m http.server 8000 --directory website > /tmp/meal-site-server.log 2>&1 &
+          echo $! > /tmp/meal-site-server.pid
+          for attempt in $(seq 1 20); do
+            if curl --fail --silent http://127.0.0.1:8000/ > /dev/null; then
+              exit 0
+            fi
+            sleep 1
+          done
+          cat /tmp/meal-site-server.log
+          exit 1
+
+      - name: Test website in Chromium
+        run: node website/scripts/browser-test.mjs
+
+      - name: Upload browser screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: meal-course-browser-check
+          path: |
+            meal-course-desktop.png
+            meal-course-mobile.png
+          if-no-files-found: ignore

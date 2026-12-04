@@ -60,7 +60,12 @@ The raw PDM export contains 123 rows and 120 unique submission IDs. Three exact 
 
 ## Interactive course website
 
-The interactive course website is being developed in a separate branch. The planned site will provide daily lessons, decision guide practice, a browser-based data lab, worked examples, knowledge checks and local progress tracking. It must not collect beneficiary data or transmit learner progress.
+The interactive course website is in `website/`. It provides daily lessons, searchable decision guides, a browser-based data laboratory, worked examples, knowledge checks and local progress tracking.
+
+- Run locally with `python -m http.server 8000 --directory website` and open `http://localhost:8000`.
+- Read the [website guide](website/README.md) for local setup and maintenance.
+- The site is deployed through the single GitHub Pages workflow after the website pull request is merged.
+- Progress and quiz answers remain in local browser storage. The site does not collect beneficiary data or transmit learner progress.
 
 ## Professional safeguards
 

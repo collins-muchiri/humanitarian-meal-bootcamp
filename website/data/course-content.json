@@ -1,0 +1,755 @@
+{
+  "meta": {
+    "title": "Humanitarian MEAL Field Practitioners Boot Camp",
+    "duration": "4 weeks",
+    "days": 20,
+    "hours": 110,
+    "simulation": "Project TUMAINI",
+    "notice": "Fictional training scenario and synthetic records only."
+  },
+  "weeks": [
+    {
+      "number": 1,
+      "title": "Design the response",
+      "subtitle": "Understand the context and build the programme logic",
+      "days": "01 to 05",
+      "output": "Context analysis, needs assessment, stakeholder plan, theory of change and logframe",
+      "tone": "context"
+    },
+    {
+      "number": 2,
+      "title": "Build the system",
+      "subtitle": "Turn results into indicators, tools and field procedures",
+      "days": "06 to 10",
+      "output": "Indicator register, MEAL plan, tested Kobo form and fieldwork package",
+      "tone": "system"
+    },
+    {
+      "number": 3,
+      "title": "Operate the system",
+      "subtitle": "Check the data, listen to communities and adapt delivery",
+      "days": "11 to 15",
+      "output": "DQA-reviewed analysis copy, monitoring analysis, dashboard and feedback mechanism",
+      "tone": "operate"
+    },
+    {
+      "number": 4,
+      "title": "Evaluate and improve",
+      "subtitle": "Judge performance and convert evidence into learning",
+      "days": "16 to 20",
+      "output": "Evaluation pack, learning brief, management response and capstone",
+      "tone": "learn"
+    }
+  ],
+  "days": [
+    {
+      "day": 1,
+      "week": 1,
+      "title": "Enter the humanitarian operations room",
+      "focus": "Project induction and MEAL roles",
+      "purpose": "Map Project TUMAINI, identify decision needs and assign MEAL responsibilities.",
+      "tasks": [
+        "Review the project brief and identify known facts, unknowns and assumptions.",
+        "Map the decisions the response team must take and the evidence each decision requires.",
+        "Assign and rotate five MEAL team roles.",
+        "Build a responsibility matrix for collecting, checking, interpreting, approving and acting on information."
+      ],
+      "deliverable": "Project understanding brief and MEAL responsibility matrix",
+      "question": "Which programme decision would be weakened first without reliable MEAL evidence?"
+    },
+    {
+      "day": 2,
+      "week": 1,
+      "title": "Humanitarian standards and accountability",
+      "focus": "CHS 2024, Sphere, protection and Do No Harm",
+      "purpose": "Translate humanitarian commitments into practical controls and evidence.",
+      "tasks": [
+        "Review the CHS 2024 commitments and relevant Sphere standards.",
+        "Map the organisation's commitments to observable programme practices.",
+        "Analyse an unclear selection criteria scenario.",
+        "Identify accountability, inclusion, safeguarding and data responsibility risks."
+      ],
+      "deliverable": "Standards application and accountability risk checklist",
+      "question": "How can affected people influence decisions rather than simply attend consultations?"
+    },
+    {
+      "day": 3,
+      "week": 1,
+      "title": "Conduct a needs assessment",
+      "focus": "Assessment questions, sampling and mixed methods",
+      "purpose": "Choose fit-for-purpose methods that answer programme decisions.",
+      "tasks": [
+        "Create a decision question matrix.",
+        "Profile the 180-record synthetic baseline and identify the limits of the sample.",
+        "Draft an assessment plan, sampling approach and collection tools.",
+        "Practise a mock key informant interview or focus group discussion."
+      ],
+      "deliverable": "Needs assessment plan, draft tools and preliminary findings",
+      "question": "What can the proposed sample support you in saying, and what can it not support?"
+    },
+    {
+      "day": 4,
+      "week": 1,
+      "title": "Stakeholder mapping and participation",
+      "focus": "Power, access and inclusion",
+      "purpose": "Identify who influences the response and whose voice may be missing.",
+      "tasks": [
+        "Map stakeholder roles, interests and influence.",
+        "Run a role-based community consultation.",
+        "Identify access and representation barriers.",
+        "Revise the engagement plan and assign follow-up actions."
+      ],
+      "deliverable": "Stakeholder register, engagement plan and inclusion risk register",
+      "question": "Whose influence remains limited and how will the team address it?"
+    },
+    {
+      "day": 5,
+      "week": 1,
+      "title": "Build the theory of change and logframe",
+      "focus": "Results chain, assumptions and risks",
+      "purpose": "Develop a coherent explanation of how activities are expected to lead to outcomes.",
+      "tasks": [
+        "Develop a problem tree and objective tree.",
+        "Map inputs, activities, outputs, outcomes and intended impact.",
+        "Test causal links and assumptions.",
+        "Document risks and present the draft results framework."
+      ],
+      "deliverable": "Theory of change and logical framework",
+      "question": "Which assumption would most weaken the theory of change if it proved false?"
+    },
+    {
+      "day": 6,
+      "week": 2,
+      "title": "Develop indicators",
+      "focus": "SMART indicators and reference sheets",
+      "purpose": "Define consistent measures for monitoring programme progress and results.",
+      "tasks": [
+        "Classify input, activity, output and outcome indicators.",
+        "Write clear indicator definitions and calculation rules.",
+        "Define numerators, denominators, units, baselines and targets.",
+        "Specify sources, collection frequency, responsibilities and safe disaggregation."
+      ],
+      "deliverable": "Indicator register and indicator reference sheets",
+      "question": "Could another MEAL officer calculate each indicator consistently?"
+    },
+    {
+      "day": 7,
+      "week": 2,
+      "title": "Design the MEAL plan",
+      "focus": "Monitoring, evaluation, accountability and learning activities",
+      "purpose": "Turn the results framework into a feasible operational schedule.",
+      "tasks": [
+        "Assign monitoring and evaluation activities to the relevant results and decisions.",
+        "Define method, source, frequency, owner and resource needs.",
+        "Build a 12-week monitoring calendar.",
+        "Prioritise activities under a limited resource scenario."
+      ],
+      "deliverable": "Operational MEAL plan and monitoring calendar",
+      "question": "What must be monitored more frequently because it is high risk?"
+    },
+    {
+      "day": 8,
+      "week": 2,
+      "title": "Design data collection instruments",
+      "focus": "Questionnaire and qualitative tool design",
+      "purpose": "Create clear, neutral and ethical data collection instruments.",
+      "tasks": [
+        "Translate research questions into survey questions.",
+        "Draft consent language and response options.",
+        "Add skip logic and validation rules.",
+        "Test the questionnaire with paired interviews and revise it."
+      ],
+      "deliverable": "Household monitoring questionnaire, KII guide and testing notes",
+      "question": "Which proposed question collects information that is not needed for a defined decision?"
+    },
+    {
+      "day": 9,
+      "week": 2,
+      "title": "Build Kobo digital forms",
+      "focus": "XLSForm, validation and offline workflow",
+      "purpose": "Create and test a mobile data collection form for low-connectivity fieldwork.",
+      "tasks": [
+        "Review the survey, choices and settings worksheets.",
+        "Configure required fields, relevance logic and constraints.",
+        "Upload and preview the form in a dedicated training project.",
+        "Run synthetic submissions, test offline collection and document results."
+      ],
+      "deliverable": "Tested XLSForm and form test log",
+      "question": "How will the team prevent loss or duplication during synchronisation?"
+    },
+    {
+      "day": 10,
+      "week": 2,
+      "title": "Prepare field deployment",
+      "focus": "Enumerator training and supervision",
+      "purpose": "Prepare field teams to collect data safely and consistently.",
+      "tasks": [
+        "Prepare an enumerator training agenda and field instructions.",
+        "Practise consent, neutral probing and refusal handling.",
+        "Run a mock deployment with device and language challenges.",
+        "Complete daily reporting and supervisor checks."
+      ],
+      "deliverable": "Enumerator guide, daily field report and supervision checklist",
+      "question": "What should an enumerator do when a respondent refuses or a sensitive concern arises?"
+    },
+    {
+      "day": 11,
+      "week": 3,
+      "title": "Data management and DQA",
+      "focus": "Completeness, validity, consistency, uniqueness and timeliness",
+      "purpose": "Find data quality issues and document defensible decisions.",
+      "tasks": [
+        "Profile the 123-row raw PDM export and identify 120 unique submission IDs.",
+        "Find the three exact duplicate pairs and compare all fields.",
+        "Inspect invalid dates, implausible values, blanks and community mismatches.",
+        "Create a separate analysis copy and record corrections or unresolved issues in the DQA log."
+      ],
+      "deliverable": "DQA-reviewed analysis copy, cleaning log, unresolved issue register and DQA report",
+      "question": "Can another analyst reproduce every material correction from the log alone?"
+    },
+    {
+      "day": 12,
+      "week": 3,
+      "title": "Analyse monitoring data",
+      "focus": "Quantitative, qualitative and triangulated evidence",
+      "purpose": "Turn quality-assured data into findings that support a programme decision.",
+      "tasks": [
+        "Calculate descriptive statistics and indicator values.",
+        "Use correct denominators and safe disaggregation.",
+        "Code qualitative evidence and identify themes.",
+        "Compare evidence sources, investigate contradictions and document limitations."
+      ],
+      "deliverable": "Monitoring analysis report with findings and limitations",
+      "question": "Why could outputs meet target while outcomes remain weak?"
+    },
+    {
+      "day": 13,
+      "week": 3,
+      "title": "Build the monitoring dashboard",
+      "focus": "Performance visualisation and management reporting",
+      "purpose": "Present the most important evidence in a clear and decision-useful form.",
+      "tasks": [
+        "Build actual-versus-target and trend views.",
+        "Show PDM sample sizes and DQA status.",
+        "Visualise field visit completion and action-required records.",
+        "Write a one-page interpretation note with limitations and next actions."
+      ],
+      "deliverable": "Monitoring dashboard and one-page management note",
+      "question": "Can a manager identify what requires action quickly?"
+    },
+    {
+      "day": 14,
+      "week": 3,
+      "title": "Establish community feedback mechanisms",
+      "focus": "Accessible feedback, complaints and safe referral",
+      "purpose": "Design a mechanism that communities can access and the organisation can safely manage.",
+      "tasks": [
+        "Map feedback channels and access barriers.",
+        "Classify routine feedback using approved broad categories.",
+        "Practise acknowledgement, escalation and referral boundaries.",
+        "Design a feedback mechanism SOP and reporting rules."
+      ],
+      "deliverable": "Feedback mechanism design, SOP and referral flow",
+      "question": "How will the organisation know whether the channels are trusted and accessible?"
+    },
+    {
+      "day": 15,
+      "week": 3,
+      "title": "Adaptive management review",
+      "focus": "Performance diagnosis and corrective action",
+      "purpose": "Translate monitoring findings into accountable programme adjustments.",
+      "tasks": [
+        "Review the dashboard and identify underperformance.",
+        "Test possible explanations, including access, implementation and data quality.",
+        "Facilitate a monthly MEAL review meeting.",
+        "Assign actions, owners, due dates and verification methods."
+      ],
+      "deliverable": "Performance review report and action tracker",
+      "question": "What new evidence could change the recommendation?"
+    },
+    {
+      "day": 16,
+      "week": 4,
+      "title": "Design a humanitarian evaluation",
+      "focus": "Evaluation purpose, users, criteria and questions",
+      "purpose": "Create an evaluation design that supports a specific decision or learning need.",
+      "tasks": [
+        "Identify the evaluation purpose and intended users.",
+        "Select relevant OECD DAC criteria and any humanitarian-specific questions.",
+        "Draft answerable evaluation questions.",
+        "Complete the evaluation matrix and Terms of Reference."
+      ],
+      "deliverable": "Evaluation ToR and matrix",
+      "question": "Who will use the evaluation and what decision will it inform?"
+    },
+    {
+      "day": 17,
+      "week": 4,
+      "title": "Develop evaluation methods",
+      "focus": "Sampling, mixed methods and limitations",
+      "purpose": "Select feasible methods and explain their limits honestly.",
+      "tasks": [
+        "Define the evaluation population and sample frame.",
+        "Choose quantitative and qualitative methods.",
+        "Identify bias, non-response and ethical risks.",
+        "Revise the design under a budget constraint and document trade-offs."
+      ],
+      "deliverable": "Evaluation methodology and sampling plan",
+      "question": "Which evaluation question became weaker after the budget reduction?"
+    },
+    {
+      "day": 18,
+      "week": 4,
+      "title": "Analyse evaluation evidence",
+      "focus": "Triangulation and evaluative judgement",
+      "purpose": "Develop defensible conclusions and recommendations from mixed evidence.",
+      "tasks": [
+        "Clean and validate the synthetic evaluation data.",
+        "Analyse quantitative results and qualitative themes.",
+        "Identify negative cases and alternative explanations.",
+        "Separate findings, conclusions and recommendations."
+      ],
+      "deliverable": "Evaluation report draft with evidence and limitations",
+      "question": "What is the strongest conclusion supported by the evidence?"
+    },
+    {
+      "day": 19,
+      "week": 4,
+      "title": "Facilitate learning and improvement",
+      "focus": "After-action review and management response",
+      "purpose": "Convert evaluation recommendations into tracked organisational learning.",
+      "tasks": [
+        "Facilitate the four after-action review questions.",
+        "Identify lessons to repeat, change or stop.",
+        "Prioritise recommendations with programme stakeholders.",
+        "Agree management responses, owners and review dates."
+      ],
+      "deliverable": "Learning brief and management response matrix",
+      "question": "Are the actions specific, feasible and trackable?"
+    },
+    {
+      "day": 20,
+      "week": 4,
+      "title": "MEAL professional challenge",
+      "focus": "Integrated system demonstration and portfolio defence",
+      "purpose": "Demonstrate the ability to design, operate and improve a humanitarian MEAL system.",
+      "tasks": [
+        "Present the integrated Project TUMAINI MEAL portfolio.",
+        "Defend methods, findings, assumptions and limitations to a simulated panel.",
+        "Explain individual contributions and demonstrate selected skills.",
+        "Complete the endline self-assessment and reflection."
+      ],
+      "deliverable": "Final group MEAL portfolio and individual evidence folder",
+      "question": "What can you now perform independently and what still requires supervision?"
+    }
+  ],
+  "guides": [
+    {
+      "id": "DG-01",
+      "title": "Choosing the assessment approach",
+      "area": "Assessment design",
+      "trigger": "A decision needs evidence this week, but the full assessment will not finish for a month.",
+      "default": "Run the rapid layer within 5 days. Flag the questions the full assessment must still answer and connect both evidence streams in one analysis plan.",
+      "escalate": "If the decision is irreversible, such as changing eligibility mid-distribution, require the full assessment layer before acting.",
+      "evidence": "Decision question matrix entry, rapid assessment note and unresolved questions for the full assessment.",
+      "tags": [
+        "needs assessment",
+        "rapid assessment",
+        "evidence"
+      ]
+    },
+    {
+      "id": "DG-02",
+      "title": "Setting the sample size",
+      "area": "Sampling",
+      "trigger": "Planning a baseline, PDM or endline when the budget will not cover a census.",
+      "default": "State the population, confidence level, margin of error, expected proportion, design effect and non-response assumption. Record the calculation and the limits on inference.",
+      "escalate": "If a funder demands precision the budget cannot buy, document the trade-off before fieldwork starts.",
+      "evidence": "Sampling plan with formula, inputs, resulting sample size and stratification table.",
+      "tags": [
+        "sample",
+        "sampling",
+        "precision"
+      ]
+    },
+    {
+      "id": "DG-03",
+      "title": "Choosing collection modality",
+      "area": "Fieldwork",
+      "trigger": "Fieldwork design or changing conditions after deployment.",
+      "default": "Use digital collection with an offline workflow, interviewer administered and tested before deployment.",
+      "escalate": "A modality change after deployment requires a change note in the MEAL plan and a limitation statement in affected analysis.",
+      "evidence": "Form test log and modality change note.",
+      "tags": [
+        "kobo",
+        "offline",
+        "survey"
+      ]
+    },
+    {
+      "id": "DG-04",
+      "title": "When to run a data quality assessment",
+      "area": "Data quality",
+      "trigger": "Before management or donor reporting, after imports or re-synchronisation, after unexplained indicator movement, and at least monthly for active datasets.",
+      "default": "Run checks on the raw file first, log every finding and clean a copy while preserving the raw file unchanged.",
+      "escalate": "A uniqueness or validity defect affecting a decision-critical indicator goes to the MEAL Coordinator the same day.",
+      "evidence": "DQA report and cleaning log entries for every material change.",
+      "tags": [
+        "dqa",
+        "validation",
+        "duplicates"
+      ]
+    },
+    {
+      "id": "DG-05",
+      "title": "Correcting defects without corrupting the record",
+      "area": "Data quality",
+      "trigger": "A defect is found during DQA and the team must decide what to do.",
+      "default": "Document each material correction with its rule, evidence, approver and date. If a trusted submission timestamp does not exist, do not claim a duplicate is the earliest record.",
+      "escalate": "If a correction changes a headline number, the MEAL Coordinator approves it in writing before reporting.",
+      "evidence": "Cleaning log and DQA report.",
+      "tags": [
+        "cleaning",
+        "audit trail",
+        "missing data"
+      ]
+    },
+    {
+      "id": "DG-06",
+      "title": "Feedback triage and escalation",
+      "area": "Accountability",
+      "trigger": "A case enters the feedback register or a disclosure surfaces during data collection.",
+      "default": "Referred cases retain the status referred through approved pathway and follow-up required. They are not counted as closed.",
+      "escalate": "Five or more similar cases in one week is a systemic issue. Open an action tracker entry. Sensitive concerns follow the authorised safeguarding pathway.",
+      "evidence": "Routine feedback register entries with case reference only and referral records in the authorised restricted system.",
+      "tags": [
+        "complaints",
+        "feedback",
+        "safeguarding"
+      ]
+    },
+    {
+      "id": "DG-07",
+      "title": "PDM scheduling after a distribution",
+      "area": "Monitoring",
+      "trigger": "A distribution event completes or fails to complete.",
+      "default": "Plan the first PDM round 2 to 4 weeks after the first distribution. Schedule light spot checks monthly between full rounds.",
+      "escalate": "Satisfaction or safety results below the approved threshold go to management within 48 hours of cleaning, with a limitation statement attached.",
+      "evidence": "PDM plan entry, per-round cleaning log and method change notes.",
+      "tags": [
+        "pdm",
+        "distribution",
+        "timing"
+      ]
+    },
+    {
+      "id": "DG-08",
+      "title": "Adapting monitoring when access fails",
+      "area": "Fieldwork",
+      "trigger": "A planned field visit cannot be completed because of access, safety or operational constraints.",
+      "default": "Adapt the plan without pretending remote-only coverage is field verified. Record the method and coverage limits.",
+      "escalate": "Three consecutive missed rounds for a community are a programme risk. Raise the issue to the project manager.",
+      "evidence": "Monitoring calendar changes and method change notes.",
+      "tags": [
+        "access",
+        "remote monitoring",
+        "coverage"
+      ]
+    },
+    {
+      "id": "DG-09",
+      "title": "When to adapt the programme response",
+      "area": "Adaptive management",
+      "trigger": "A red flag appears in the dashboard or field evidence.",
+      "default": "Triangulate the finding, test alternative explanations and agree a corrective action with an owner, due date and verification method.",
+      "escalate": "An action without an owner is not an action. Return it for completion.",
+      "evidence": "Performance review report and action tracker entries.",
+      "tags": [
+        "adaptation",
+        "action tracker",
+        "management"
+      ]
+    },
+    {
+      "id": "DG-10",
+      "title": "Deciding what goes in the management report",
+      "area": "Reporting",
+      "trigger": "Preparing a dashboard or management report for a reporting cycle.",
+      "default": "A manager should identify the action, owner and deadline from the dashboard in under two minutes.",
+      "escalate": "If a number would trigger a management decision and the underlying data fails DQA, hold the report until DQA closes.",
+      "evidence": "Dashboard, one-page management note and DQA status line.",
+      "tags": [
+        "reporting",
+        "dashboard",
+        "decision"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "WE-01",
+      "title": "From decision question to indicator",
+      "focus": "Define a defensible unit of analysis and denominator.",
+      "result": "43 of 81 unique PDM-sampled assisted households are recorded as displaced in baseline: 53.1 percent.",
+      "lesson": "This is a sample profile, not a population reach estimate."
+    },
+    {
+      "id": "WE-02",
+      "title": "Duplicate detection and cleaning rule",
+      "focus": "Identify exact duplicate submission IDs and document an audit trail.",
+      "result": "123 raw rows, 120 unique submission IDs and 3 additional exact duplicate rows.",
+      "lesson": "The source file has no creation timestamp, so retain one canonical row without claiming it is earliest."
+    },
+    {
+      "id": "WE-03",
+      "title": "One household, conflicting community values",
+      "focus": "Investigate consistency before geographic aggregation.",
+      "result": "80 of 120 unique PDM submissions differ from baseline community after normalising one label. 23 household IDs appear in more than one PDM community.",
+      "lesson": "A mismatch is a signal to investigate, not permission to overwrite history."
+    },
+    {
+      "id": "WE-04",
+      "title": "PDM satisfaction analysis",
+      "focus": "Filter valid responses and show numerators and denominators.",
+      "result": "63 of 110 valid responses are satisfied or very satisfied: 57.3 percent.",
+      "lesson": "Report descriptive sample findings and limitations. Do not claim a cause."
+    },
+    {
+      "id": "WE-05",
+      "title": "Feedback triage and response status",
+      "focus": "Keep broad categories and referral statuses distinct.",
+      "result": "65 cases: 37 closed, 14 referred, 8 in progress and 6 pending response.",
+      "lesson": "Referred cases are not closed cases. Do not expose case narratives."
+    },
+    {
+      "id": "WE-06",
+      "title": "Field visit follow-up tracker",
+      "focus": "Separate completed visits, limited visits and missed visits.",
+      "result": "90 visits: 28 completed, 26 with limitations and 36 not completed. 44 require action.",
+      "lesson": "A missed visit is a monitoring coverage gap, not a completed observation."
+    },
+    {
+      "id": "WE-07",
+      "title": "A dashboard that passes the two-minute test",
+      "focus": "Present sample sizes, quality status and actions without false precision.",
+      "result": "Three panels: monitoring evidence, respondent experience, and field follow-up plus feedback status.",
+      "lesson": "Do not calculate full target coverage from the PDM sample."
+    },
+    {
+      "id": "WE-08",
+      "title": "An evaluation matrix row",
+      "focus": "Write an answerable question with sources, methods and limitations.",
+      "result": "An effectiveness question that reconciles approved distribution records with PDM and partner evidence.",
+      "lesson": "A PDM sample cannot prove full eligible caseload coverage."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "A project delivers 600 hygiene kits. What level of the results chain does this normally represent?",
+      "options": [
+        "Input",
+        "Activity",
+        "Output",
+        "Impact"
+      ],
+      "answer": 2,
+      "explanation": "The kits distributed are an immediate product of activities, so they are an output. A change in hygiene practice would be an outcome."
+    },
+    {
+      "question": "An indicator is reported as 43 out of 81 households. What must the report show?",
+      "options": [
+        "Only the percentage",
+        "The numerator, denominator, unit and definition",
+        "Only a chart",
+        "The donor target only"
+      ],
+      "answer": 1,
+      "explanation": "A defensible indicator states what is counted, the denominator, the unit, definition and relevant data source."
+    },
+    {
+      "question": "The raw PDM export contains two rows with the same submission ID and identical values. What should the analyst do first?",
+      "options": [
+        "Delete one row in the raw file",
+        "Keep both and double count",
+        "Compare all fields and document the duplicate in a separate analysis copy",
+        "Average the two rows"
+      ],
+      "answer": 2,
+      "explanation": "Preserve the raw export. Verify the rows are exact duplicates, then document the rule and action in a separate analysis copy."
+    },
+    {
+      "question": "A household size is recorded as 99. The baseline lists 5. What is the safest response?",
+      "options": [
+        "Replace it immediately and hide the change",
+        "Use 99 because it is the latest value",
+        "Cross-check source evidence, record any provisional correction and follow up",
+        "Delete the whole household"
+      ],
+      "answer": 2,
+      "explanation": "A baseline cross-check can support a provisional value, but household circumstances may change. Keep an audit trail and verify before final use."
+    },
+    {
+      "question": "A PDM respondent left satisfaction blank. What should happen?",
+      "options": [
+        "Fill in Neither",
+        "Copy the baseline satisfaction",
+        "Keep it missing and disclose the missingness",
+        "Remove every record from that household"
+      ],
+      "answer": 2,
+      "explanation": "Do not infer an answer. Retain the missing value and exclude it from the satisfaction denominator."
+    },
+    {
+      "question": "A complaint was referred through the approved safeguarding pathway. How should the routine MEAL dashboard show it?",
+      "options": [
+        "Show the complainant narrative",
+        "Count it as closed",
+        "Show only approved aggregate referral status, separate from closures",
+        "Include all details for transparency"
+      ],
+      "answer": 2,
+      "explanation": "Sensitive case details belong in the authorised restricted system. A referral is not closure."
+    },
+    {
+      "question": "A field visit could not be completed because a road was inaccessible. What is the correct reporting treatment?",
+      "options": [
+        "Record it as completed",
+        "Remove it from the visit plan",
+        "Record it as not completed and explain the coverage limitation",
+        "Invent a remote observation"
+      ],
+      "answer": 2,
+      "explanation": "A missed visit is a coverage gap. If a safe alternative is used, record the modality change and do not call it field verified."
+    },
+    {
+      "question": "What does triangulation mean in MEAL?",
+      "options": [
+        "Using three charts",
+        "Comparing evidence from different sources or methods",
+        "Collecting exactly three interviews",
+        "Removing conflicting results"
+      ],
+      "answer": 1,
+      "explanation": "Triangulation compares evidence from different sources or methods. Contradictions should be investigated, not hidden."
+    },
+    {
+      "question": "Which statement about OECD DAC criteria is correct?",
+      "options": [
+        "They prescribe one evaluation method",
+        "All six must be applied mechanically",
+        "They are evaluative lenses selected thoughtfully for purpose and context",
+        "They replace evaluation questions"
+      ],
+      "answer": 2,
+      "explanation": "The six criteria help structure evaluative judgement. They are not a methodology or a mandatory checklist."
+    },
+    {
+      "question": "What makes a management action trackable?",
+      "options": [
+        "A general recommendation",
+        "An action with an owner, due date and verification method",
+        "A colourful dashboard",
+        "A verbal agreement without a record"
+      ],
+      "answer": 1,
+      "explanation": "Actions need ownership, timing and evidence of completion to be followed up."
+    }
+  ],
+  "resources": [
+    {
+      "title": "Curriculum Master Index",
+      "type": "Curriculum",
+      "detail": "Navigation across the full guidebook layer.",
+      "url": "https://github.com/collins-muchiri/humanitarian-meal-bootcamp/blob/main/curriculum/00_CURRICULUM_INDEX.md"
+    },
+    {
+      "title": "Day Task Breakdowns",
+      "type": "Facilitator guide",
+      "detail": "Twenty detailed daily session flows, decision points and deliverables.",
+      "url": "https://github.com/collins-muchiri/humanitarian-meal-bootcamp/blob/main/curriculum/DAY_TASK_BREAKDOWNS.md"
+    },
+    {
+      "title": "Decision Guides",
+      "type": "Field reference",
+      "detail": "Ten operational guides with triggers, defaults and escalation rules.",
+      "url": "https://github.com/collins-muchiri/humanitarian-meal-bootcamp/blob/main/curriculum/DECISION_GUIDES.md"
+    },
+    {
+      "title": "Worked Examples",
+      "type": "Practice",
+      "detail": "Eight examples using the synthetic Project TUMAINI records.",
+      "url": "https://github.com/collins-muchiri/humanitarian-meal-bootcamp/blob/main/curriculum/WORKED_EXAMPLES.md"
+    },
+    {
+      "title": "Real World Context",
+      "type": "Reference",
+      "detail": "Humanitarian standards, public data sources and localisation prompts.",
+      "url": "https://github.com/collins-muchiri/humanitarian-meal-bootcamp/blob/main/curriculum/REAL_WORLD_CONTEXT.md"
+    },
+    {
+      "title": "Project TUMAINI case study",
+      "type": "Simulation",
+      "detail": "The fictional response scenario, roles and operating assumptions.",
+      "url": "https://github.com/collins-muchiri/humanitarian-meal-bootcamp/blob/main/case_study/PROJECT_TUMAINI_CASE_STUDY.md"
+    },
+    {
+      "title": "PDM DQA Notes and Log",
+      "type": "Data quality",
+      "detail": "Explains provisional corrections and unresolved fields in the training analysis copy.",
+      "url": "https://github.com/collins-muchiri/humanitarian-meal-bootcamp/tree/main/tools/data"
+    },
+    {
+      "title": "Facilitator Handbook",
+      "type": "Facilitator guide",
+      "detail": "Delivery principles, daily rhythm and assessment approach.",
+      "url": "https://github.com/collins-muchiri/humanitarian-meal-bootcamp/blob/main/facilitators/FACILITATOR_HANDBOOK.md"
+    }
+  ],
+  "references": [
+    {
+      "title": "Core Humanitarian Standard 2024",
+      "publisher": "CHS Alliance",
+      "url": "https://www.corehumanitarianstandard.org/the-standard"
+    },
+    {
+      "title": "Sphere Handbook",
+      "publisher": "Sphere Association",
+      "url": "https://spherestandards.org/handbook/"
+    },
+    {
+      "title": "OECD DAC Evaluation Criteria",
+      "publisher": "OECD",
+      "url": "https://www.oecd.org/en/topics/sub-issues/development-co-operation-evaluation-and-effectiveness/evaluation-criteria.html"
+    },
+    {
+      "title": "IPC Acute Food Insecurity Classification",
+      "publisher": "IPC",
+      "url": "https://www.ipcinfo.org/ipcinfo-website/ipc-overview-and-classification-system/ipc-acute-food-insecurity-classification/en/"
+    },
+    {
+      "title": "OCHA Data Responsibility",
+      "publisher": "OCHA Centre for Humanitarian Data",
+      "url": "https://centre.humdata.org/data-policy/"
+    },
+    {
+      "title": "KoboToolbox Support",
+      "publisher": "KoboToolbox",
+      "url": "https://support.kobotoolbox.org/"
+    },
+    {
+      "title": "ReliefWeb",
+      "publisher": "OCHA",
+      "url": "https://reliefweb.int/"
+    },
+    {
+      "title": "Humanitarian Data Exchange",
+      "publisher": "OCHA",
+      "url": "https://data.humdata.org/"
+    },
+    {
+      "title": "ALNAP",
+      "publisher": "ALNAP",
+      "url": "https://alnap.org/"
+    }
+  ]
+}

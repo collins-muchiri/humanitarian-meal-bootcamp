@@ -33,7 +33,7 @@ The datasets use Maji A, Kijani B and Riverbend C as canonical community labels.
 
 ## Using the curriculum with the interactive course website
 
-The interactive website is being developed as a companion for self-paced preparation and revision. The intended features are:
+The interactive website in the `website/` directory is a companion for self-paced preparation and revision. It provides:
 
 1. Course dashboard with the four-week journey and local progress.
 2. Daily lessons linked to the session plans, missions and deliverables.
@@ -43,10 +43,10 @@ The interactive website is being developed as a companion for self-paced prepara
 6. Knowledge checks and competency self-assessment.
 7. Resource library for handbooks, templates and official references.
 
-Any browser-only progress tracking should remain local to the participant's device. The site must not collect beneficiary data or transmit individual learner progress to an external service.
+Browser-only progress and quiz tracking remain local to the participant's device. The site does not collect beneficiary data or transmit individual learner progress to an external service. See [website setup and maintenance](../website/README.md).
 
 ## Version notes
 
 - v1.0: Original 20-day programme package.
 - v1.1: Added the curriculum guidebook layer: day task breakdowns, decision guides, real-world context, competency map, worked examples and glossary. Added synthetic dataset checks and direct links to official humanitarian standards and data sources.
-- v1.2: Interactive course website planned as a separate implementation branch.
+- v1.2: Added the interactive course website with daily lessons, decision tools, browser-based data lab, worked examples, quiz and local progress tracking.

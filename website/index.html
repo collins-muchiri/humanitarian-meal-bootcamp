@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102b2a">
+  <meta name="description" content="A practical humanitarian MEAL boot camp with daily missions, decision guides, worked examples and a browser-based data laboratory.">
+  <title>Humanitarian MEAL Boot Camp</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script defer src="assets/js/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Course navigation">
+      <a class="brand" href="#overview" data-page-link="overview" aria-label="Humanitarian MEAL Boot Camp home">
+        <span class="brand-mark" aria-hidden="true">M</span>
+        <span class="brand-copy">
+          <strong>MEAL Field Lab</strong>
+          <small>Humanitarian Boot Camp</small>
+        </span>
+      </a>
+
+      <div class="sidebar-label">LEARNING SPACE</div>
+      <nav class="primary-nav">
+        <button class="nav-item active" data-page="overview"><span class="nav-icon">01</span><span>Overview</span></button>
+        <button class="nav-item" data-page="curriculum"><span class="nav-icon">02</span><span>20 day curriculum</span></button>
+        <button class="nav-item" data-page="decisions"><span class="nav-icon">03</span><span>Decision centre</span></button>
+        <button class="nav-item" data-page="data-lab"><span class="nav-icon">04</span><span>Data laboratory</span></button>
+        <button class="nav-item" data-page="examples"><span class="nav-icon">05</span><span>Worked examples</span></button>
+        <button class="nav-item" data-page="assessment"><span class="nav-icon">06</span><span>Knowledge check</span></button>
+        <button class="nav-item" data-page="resources"><span class="nav-icon">07</span><span>Resource library</span></button>
+      </nav>
+
+      <div class="sidebar-progress">
+        <div class="progress-heading"><span>Your progress</span><strong id="sidebar-progress-value">0%</strong></div>
+        <div class="progress-track"><span id="sidebar-progress-bar"></span></div>
+        <small id="sidebar-progress-caption">0 of 20 learning days complete</small>
+      </div>
+
+      <div class="sidebar-footer">
+        <span class="status-dot"></span>
+        <span>Offline-friendly practice</span>
+      </div>
+    </aside>
+
+    <div class="main-column">
+      <header class="topbar">
+        <div class="mobile-brand">
+          <span class="brand-mark" aria-hidden="true">M</span>
+          <strong>MEAL Field Lab</strong>
+        </div>
+        <div class="topbar-context">
+          <span class="eyebrow">PROJECT TUMAINI</span>
+          <span class="context-separator">/</span>
+          <span id="topbar-page-title">Course overview</span>
+        </div>
+        <div class="topbar-actions">
+          <label class="search-control">
+            <span aria-hidden="true">⌕</span>
+            <input id="global-search" type="search" placeholder="Find a lesson or guide" aria-label="Search lessons and decision guides">
+            <kbd>/</kbd>
+          </label>
+          <button class="icon-button" id="reset-progress" title="Reset local course progress" aria-label="Reset local course progress">↺</button>
+        </div>
+      </header>
+
+      <main id="main-content">
+        <section class="page-section active" id="page-overview" aria-labelledby="overview-title">
+          <div class="hero">
+            <div class="hero-copy">
+              <span class="pill pill-light">20 DAY FIELD PRACTICE PROGRAMME</span>
+              <h1 id="overview-title">Measure what matters.<br><em>Improve the response.</em></h1>
+              <p>Build the habits and tools of a humanitarian MEAL practitioner through one continuous emergency response simulation.</p>
+              <div class="hero-actions">
+                <button class="button button-light" data-go="curriculum">Start learning <span aria-hidden="true">→</span></button>
+                <a class="hero-text-link" href="https://github.com/collins-muchiri/humanitarian-meal-bootcamp" target="_blank" rel="noopener">View source repository ↗</a>
+              </div>
+            </div>
+            <div class="hero-visual" aria-hidden="true">
+              <div class="orbit orbit-one"></div>
+              <div class="orbit orbit-two"></div>
+              <div class="orbit orbit-three"></div>
+              <div class="hero-center">
+                <span class="hero-center-top">FIELD EVIDENCE</span>
+                <strong>MEAL</strong>
+                <span class="hero-center-bottom">DECIDE · ACT · LEARN</span>
+              </div>
+              <span class="orbit-node node-one">DATA</span>
+              <span class="orbit-node node-two">VOICE</span>
+              <span class="orbit-node node-three">ACTION</span>
+            </div>
+          </div>
+
+          <div class="stat-grid">
+            <article class="stat-card"><span class="stat-label">PROGRAMME</span><strong>20 <small>days</small></strong><span class="stat-note">Four operational phases</span></article>
+            <article class="stat-card"><span class="stat-label">PRACTICE TIME</span><strong>110 <small>hours</small></strong><span class="stat-note">Guided learning and application</span></article>
+            <article class="stat-card"><span class="stat-label">SIMULATION</span><strong>600 <small>HH</small></strong><span class="stat-note">Fictional response target</span></article>
+            <article class="stat-card"><span class="stat-label">CAPSTONE</span><strong>01 <small>portfolio</small></strong><span class="stat-note">One integrated MEAL system</span></article>
+          </div>
+
+          <div class="section-heading">
+            <div><span class="eyebrow">YOUR LEARNING PATH</span><h2>Four weeks. One connected response.</h2></div>
+            <button class="text-button" data-go="curriculum">Explore all 20 days ↗</button>
+          </div>
+          <div class="week-grid" id="week-overview"></div>
+
+          <div class="lower-grid">
+            <article class="panel progress-panel">
+              <div class="panel-heading"><div><span class="eyebrow">PERSONAL TRACKER</span><h3>Your field progress</h3></div><span class="panel-icon">↗</span></div>
+              <div class="large-progress-row"><strong id="overview-progress-value">0%</strong><span id="overview-progress-count">0 of 20 days completed</span></div>
+              <div class="progress-track progress-track-large"><span id="overview-progress-bar"></span></div>
+              <p class="muted-copy">Your progress is saved in this browser only. It is not sent to a server.</p>
+              <button class="button button-primary" data-go="curriculum">Continue learning</button>
+            </article>
+            <article class="panel mission-panel">
+              <div class="panel-heading"><div><span class="eyebrow">THE SIMULATION</span><h3>Project TUMAINI</h3></div><span class="pill pill-green">Fictional case</span></div>
+              <p>A 12-week flood response supporting households across three fictional communities. Your team is responsible for designing, operating and improving the MEAL system.</p>
+              <div class="mission-facts">
+                <div><strong>3</strong><span>Communities</span></div>
+                <div><strong>12</strong><span>Field enumerators</span></div>
+                <div><strong>5</strong><span>Rotating MEAL roles</span></div>
+              </div>
+              <a class="inline-link" href="https://github.com/collins-muchiri/humanitarian-meal-bootcamp/blob/main/case_study/PROJECT_TUMAINI_CASE_STUDY.md" target="_blank" rel="noopener">Read the project case study ↗</a>
+            </article>
+          </div>
+        </section>
+
+        <section class="page-section" id="page-curriculum" aria-labelledby="curriculum-title">
+          <div class="page-intro">
+            <span class="eyebrow">THE DAILY MISSIONS</span>
+            <h1 id="curriculum-title">The 20 day curriculum</h1>
+            <p>Each day has an operational problem, a practical assignment and a deliverable. Mark a day complete after you have produced and reviewed its evidence.</p>
+          </div>
+          <div class="filter-row">
+            <div class="segmented-control" id="week-filter" role="group" aria-label="Filter curriculum by week">
+              <button class="segment active" data-week="all">All weeks</button>
+              <button class="segment" data-week="1">Week 1</button>
+              <button class="segment" data-week="2">Week 2</button>
+              <button class="segment" data-week="3">Week 3</button>
+              <button class="segment" data-week="4">Week 4</button>
+            </div>
+            <label class="field-search"><span>⌕</span><input id="lesson-search" type="search" placeholder="Search daily missions"></label>
+          </div>
+          <div class="curriculum-layout">
+            <div class="lesson-list" id="lesson-list"></div>
+            <aside class="curriculum-aside">
+              <div class="panel sticky-panel">
+                <span class="eyebrow">HOW TO USE EACH MISSION</span>
+                <h3>Work like a MEAL team</h3>
+                <ol class="instruction-list">
+                  <li><strong>Brief</strong><span>Understand the decision and the operational scenario.</span></li>
+                  <li><strong>Build</strong><span>Produce the tool, analysis or field process.</span></li>
+                  <li><strong>Review</strong><span>Use evidence and peer feedback to improve the output.</span></li>
+                  <li><strong>Reflect</strong><span>Record what you learned and what needs follow-up.</span></li>
+                </ol>
+                <a class="inline-link" href="https://github.com/collins-muchiri/humanitarian-meal-bootcamp/blob/main/curriculum/DAY_TASK_BREAKDOWNS.md" target="_blank" rel="noopener">Open detailed task breakdowns ↗</a>
+              </div>
+            </aside>
+          </div>
+        </section>
+
+        <section class="page-section" id="page-decisions" aria-labelledby="decisions-title">
+          <div class="page-intro">
+            <span class="eyebrow">FIELD JUDGEMENT</span>
+            <h1 id="decisions-title">Decision centre</h1>
+            <p>Use these guides when a field or programme decision needs a clear default, an escalation rule and evidence to file.</p>
+          </div>
+          <div class="decision-tools">
+            <label class="field-search"><span>⌕</span><input id="decision-search" type="search" placeholder="Search decision guides"></label>
+            <span class="muted-copy">10 operational guides</span>
+          </div>
+          <div class="decision-grid" id="decision-grid"></div>
+        </section>
+
+        <section class="page-section" id="page-data-lab" aria-labelledby="data-lab-title">
+          <div class="page-intro">
+            <span class="eyebrow">SYNTHETIC DATA ONLY</span>
+            <h1 id="data-lab-title">MEAL data laboratory</h1>
+            <p>Explore the Project TUMAINI training records. Run quality checks, reproduce worked calculations and practise writing honest findings.</p>
+          </div>
+          <div class="notice notice-amber"><strong>Training data notice</strong><span>All records are fictional. Do not upload or enter real beneficiary information. The raw PDM file is preserved for quality assurance practice.</span></div>
+          <div class="data-toolbar">
+            <label class="select-field"><span>DATASET</span><select id="dataset-select">
+              <option value="baseline">Household baseline</option>
+              <option value="pdm-raw">PDM raw export</option>
+              <option value="pdm-reference">PDM analysis copy</option>
+              <option value="visits">Field monitoring visits</option>
+              <option value="feedback">Community feedback</option>
+            </select></label>
+            <div class="table-search"><span>⌕</span><input id="table-search" type="search" placeholder="Filter visible records" aria-label="Filter visible records"></div>
+            <button class="button button-outline" id="export-current">Export current dataset</button>
+          </div>
+          <div class="data-stats" id="dataset-stats"></div>
+          <div class="panel table-panel">
+            <div class="panel-heading"><div><span class="eyebrow">RECORD PREVIEW</span><h3 id="table-title">Household baseline</h3></div><span class="muted-copy" id="table-count">Showing first records</span></div>
+            <div class="table-wrap"><table id="data-table"><thead></thead><tbody></tbody></table></div>
+          </div>
+
+          <div class="section-heading section-heading-tight"><div><span class="eyebrow">RUN A CHECK</span><h2>Data quality exercises</h2></div><span class="muted-copy">Computed in your browser</span></div>
+          <div class="exercise-grid">
+            <button class="exercise-card" data-check="duplicates"><span class="exercise-number">01</span><strong>Find exact duplicates</strong><small>Check submission IDs and repeated rows.</small><span class="exercise-action">Run check ↗</span></button>
+            <button class="exercise-card" data-check="dates"><span class="exercise-number">02</span><strong>Validate dates</strong><small>Find impossible or missing interview dates.</small><span class="exercise-action">Run check ↗</span></button>
+            <button class="exercise-card" data-check="sizes"><span class="exercise-number">03</span><strong>Check household size</strong><small>Identify values outside the exercise range.</small><span class="exercise-action">Run check ↗</span></button>
+            <button class="exercise-card" data-check="missing"><span class="exercise-number">04</span><strong>Review missing fields</strong><small>Count blanks without inventing responses.</small><span class="exercise-action">Run check ↗</span></button>
+            <button class="exercise-card" data-check="communities"><span class="exercise-number">05</span><strong>Compare community values</strong><small>Compare PDM with baseline registration.</small><span class="exercise-action">Run check ↗</span></button>
+            <button class="exercise-card" data-check="satisfaction"><span class="exercise-number">06</span><strong>Analyse satisfaction</strong><small>Use valid responses and show denominators.</small><span class="exercise-action">Run analysis ↗</span></button>
+            <button class="exercise-card" data-check="visits"><span class="exercise-number">07</span><strong>Review field visits</strong><small>Check completion and required follow-up.</small><span class="exercise-action">Run analysis ↗</span></button>
+            <button class="exercise-card" data-check="feedback"><span class="exercise-number">08</span><strong>Review feedback status</strong><small>Keep referred cases separate from closed.</small><span class="exercise-action">Run analysis ↗</span></button>
+          </div>
+          <div class="panel result-panel" id="data-result" aria-live="polite">
+            <div class="empty-state"><span class="empty-icon">◎</span><strong>Your analysis appears here</strong><p>Choose an exercise above to run a check against the synthetic training records.</p></div>
+          </div>
+        </section>
+
+        <section class="page-section" id="page-examples" aria-labelledby="examples-title">
+          <div class="page-intro">
+            <span class="eyebrow">MODEL YOUR PRACTICE</span>
+            <h1 id="examples-title">Worked examples</h1>
+            <p>Eight guided examples show how to define an indicator, clean records, analyse feedback and present evidence with limitations.</p>
+          </div>
+          <div class="example-grid" id="example-grid"></div>
+          <div class="notice notice-blue"><strong>Use the evidence carefully</strong><span>Every percentage must show its denominator. Every correction needs a reason and a log entry. The PDM analysis copy includes provisional and unresolved items documented in the DQA log.</span></div>
+        </section>
+
+        <section class="page-section" id="page-assessment" aria-labelledby="assessment-title">
+          <div class="page-intro">
+            <span class="eyebrow">CHECK YOUR UNDERSTANDING</span>
+            <h1 id="assessment-title">Knowledge check</h1>
+            <p>Test practical MEAL judgement. The questions are for learning and revision, not a formal certification decision.</p>
+          </div>
+          <div class="quiz-layout">
+            <div class="panel quiz-panel">
+              <div class="quiz-topline"><span class="eyebrow">SELF CHECK</span><span id="quiz-progress">Question 1 of 10</span></div>
+              <div class="quiz-progress-track"><span id="quiz-progress-bar"></span></div>
+              <div id="quiz-content"></div>
+              <div class="quiz-controls"><button class="button button-outline" id="quiz-back" disabled>Back</button><button class="button button-primary" id="quiz-next">Check answer</button></div>
+              <div id="quiz-feedback" class="quiz-feedback" aria-live="polite"></div>
+            </div>
+            <aside class="panel quiz-side">
+              <span class="eyebrow">ASSESSMENT PRINCIPLE</span>
+              <h3>Show the method, not just the answer.</h3>
+              <p class="muted-copy">In humanitarian MEAL, a defensible result needs a clear question, a correct denominator, reliable data and an honest limitation statement.</p>
+              <a class="inline-link" href="https://github.com/collins-muchiri/humanitarian-meal-bootcamp/blob/main/assessments/PRE_POST_TEST.md" target="_blank" rel="noopener">Open the full pre and post test ↗</a>
+              <div class="quiz-score" id="quiz-score" hidden><strong id="quiz-score-value">0/10</strong><span>Final self-check score</span><button class="text-button" id="quiz-restart">Try again</button></div>
+            </aside>
+          </div>
+        </section>
+
+        <section class="page-section" id="page-resources" aria-labelledby="resources-title">
+          <div class="page-intro">
+            <span class="eyebrow">REFERENCE AND DOWNLOADS</span>
+            <h1 id="resources-title">Resource library</h1>
+            <p>Open the source materials, templates and official standards used throughout the programme.</p>
+          </div>
+          <div class="resource-grid" id="resource-grid"></div>
+          <div class="section-heading"><div><span class="eyebrow">OFFICIAL REFERENCES</span><h2>Humanitarian standards and tools</h2></div></div>
+          <div class="reference-grid" id="reference-grid"></div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <span>Humanitarian MEAL Boot Camp</span>
+        <span>Project TUMAINI is fictional. Training records are synthetic.</span>
+        <a href="https://github.com/collins-muchiri/humanitarian-meal-bootcamp" target="_blank" rel="noopener">Open repository ↗</a>
+      </footer>
+    </div>
+  </div>
+
+  <dialog id="lesson-dialog" class="lesson-dialog">
+    <form method="dialog"><button class="dialog-close" aria-label="Close lesson">×</button></form>
+    <div id="lesson-dialog-content"></div>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
