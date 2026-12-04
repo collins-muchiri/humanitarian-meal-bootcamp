@@ -2,6 +2,8 @@
 
 A practical 20-day implementation programme for Monitoring, Evaluation, Accountability and Learning (MEAL) in humanitarian projects.
 
+**Open the live interactive course website:** [MEAL Field Lab](https://collins-muchiri.github.io/humanitarian-meal-bootcamp/)
+
 Participants work as a MEAL unit supporting the fictional Project TUMAINI flood response. Each daily mission produces a practical output that contributes to one integrated MEAL system.
 
 ## Programme at a glance
