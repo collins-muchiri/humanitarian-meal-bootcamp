@@ -1,11 +1,14 @@
 {
   "meta": {
-    "title": "Humanitarian MEAL Field Practitioners Boot Camp",
-    "duration": "4 weeks",
+    "title": "Comprehensive Humanitarian MEAL Curriculum",
+    "duration": "24 weeks part time",
     "days": 20,
-    "hours": 110,
+    "hours": 240,
     "simulation": "Project TUMAINI",
-    "notice": "Fictional training scenario and synthetic records only."
+    "notice": "Fictional training scenario and synthetic records only. The 20-day, 110-hour boot camp is the accelerated route, not the full 240-hour curriculum.",
+    "modules": 15,
+    "levels": 3,
+    "portfolioProjects": 7
   },
   "weeks": [
     {
@@ -750,6 +753,1237 @@
       "title": "ALNAP",
       "publisher": "ALNAP",
       "url": "https://alnap.org/"
+    },
+    {
+      "title": "Core Humanitarian Standard 2024",
+      "publisher": "CHS Alliance and partners",
+      "url": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+    },
+    {
+      "title": "Sphere Handbook",
+      "publisher": "Sphere Association",
+      "url": "https://spherestandards.org/handbook/"
+    },
+    {
+      "title": "OECD DAC Evaluation Criteria",
+      "publisher": "OECD",
+      "url": "https://www.oecd.org/en/topics/sub-issues/development-co-operation-evaluation-and-effectiveness/evaluation-criteria.html"
+    },
+    {
+      "title": "Better Criteria for Better Evaluation",
+      "publisher": "OECD, 2019",
+      "url": "https://doi.org/10.1787/15a9c26b-en"
+    },
+    {
+      "title": "Adapting Evaluation Criteria for Humanitarian Action",
+      "publisher": "ALNAP, 2025",
+      "url": "https://alnap.hacdn.io/media/documents/ALNAP_Evaluation_criteria_guide_-_quick_read_-_EN.pdf"
+    },
+    {
+      "title": "IASC Operational Guidance on Data Responsibility in Humanitarian Action",
+      "publisher": "IASC, 2023",
+      "url": "https://emergency.unhcr.org/sites/default/files/2023-11/IASC%20Operational%20Guidance%20on%20Data%20Responsibility%20in%20Humanitarian%20Action%2C%202023.pdf"
+    },
+    {
+      "title": "Accountability to Affected Populations",
+      "publisher": "WHO Health Cluster",
+      "url": "https://healthcluster.who.int/resources/accountability-to-affected-populations"
+    },
+    {
+      "title": "PSEAH",
+      "publisher": "CHS Alliance",
+      "url": "https://www.chsalliance.org/protection-from-sexual-exploitation-abuse-and-sexual-harassment/"
+    }
+  ],
+  "pathways": [
+    {
+      "id": "beginner",
+      "title": "Beginner pathway",
+      "audience": "New MEAL learners, programme assistants, field officers and career changers.",
+      "pace": "Approximately 24 weeks at 8 to 10 hours per week.",
+      "entry": "No prior MEAL experience. Complete the diagnostic and begin at Foundation.",
+      "sequence": "M01-M04, then M05-M11, followed by the seven portfolio projects and a selected capstone.",
+      "completion": "Demonstrate foundation and practitioner competencies, pass mandatory ethics and data responsibility gates and submit at least five assessed project artefacts."
+    },
+    {
+      "id": "practitioner",
+      "title": "Working practitioner pathway",
+      "audience": "MEAL assistants, officers, project managers and partner staff with field experience.",
+      "pace": "Approximately 16 to 20 weeks, depending on recognition of prior learning.",
+      "entry": "Complete the diagnostic and submit work samples. A job title alone does not prove competence.",
+      "sequence": "Validate M01-M04 through a challenge assessment, complete gaps, then M05-M13 and relevant M14-M15 electives.",
+      "completion": "Pass module assessments and submit a complete evidence portfolio with an individual explanation of methods and limitations."
+    },
+    {
+      "id": "advanced",
+      "title": "Advanced practitioner and MEAL lead pathway",
+      "audience": "Senior MEAL officers, coordinators, evaluation specialists and MEAL managers.",
+      "pace": "Approximately 10 to 14 weeks after competency validation.",
+      "entry": "Demonstrate foundation and practitioner competencies with prior work or challenge assessments.",
+      "sequence": "M12-M15, selected deep-dive lessons from M03-M11 and the advanced capstone.",
+      "completion": "Defend evaluation design, causal claims, MEAL strategy, local partnership approach and a responsible digital innovation."
+    },
+    {
+      "id": "intensive",
+      "title": "20-day accelerated field boot camp",
+      "audience": "Cohorts needing a structured, facilitated practical introduction or refresher.",
+      "pace": "Four weeks, 20 working days and approximately 110 guided learning hours.",
+      "entry": "Recommended after orientation; facilitators may adjust technical depth to cohort experience.",
+      "sequence": "Use the existing Project TUMAINI missions as a compressed route through the core of M01-M13.",
+      "completion": "Complete 20 daily deliverables, field simulations and an integrated group portfolio. This is not equivalent to every advanced module or the full 240-hour pathway."
+    }
+  ],
+  "modules": [
+    {
+      "id": "M01",
+      "level": "foundation",
+      "levelLabel": "Foundation",
+      "title": "Humanitarian Action and MEAL Foundations",
+      "summary": "Understand the humanitarian system, the purpose of MEAL and how evidence, participation and accountability support operational decisions.",
+      "hours": 10,
+      "prerequisites": "No prior MEAL experience required.",
+      "outcomes": [
+        "Explain humanitarian principles, response architecture and the purpose of MEAL.",
+        "Distinguish monitoring, evaluation, accountability and learning and explain how they connect.",
+        "Translate an operational decision into an evidence question, owner and usable output."
+      ],
+      "frameworks": [
+        "Humanitarian principles",
+        "Humanitarian programme cycle",
+        "Results-based management",
+        "Evidence-to-decision cycle"
+      ],
+      "tools": [
+        "Situation reports",
+        "MEAL responsibility matrix",
+        "Decision question log"
+      ],
+      "lessons": [
+        {
+          "title": "Humanitarian action, principles and coordination",
+          "focus": "Humanity, impartiality, neutrality and independence; humanitarian actors, clusters, response plans and national and local responders.",
+          "practice": "Map the actor landscape for a fictional flood response and identify coordination dependencies.",
+          "evidence": "Context and coordination map with dated source notes."
+        },
+        {
+          "title": "The MEAL function and its operating model",
+          "focus": "The distinct contributions of monitoring, evaluation, accountability and learning; differences from routine management information and research.",
+          "practice": "Classify 15 information requests by purpose, evidence source, owner and decision user.",
+          "evidence": "MEAL function map and information-use matrix."
+        },
+        {
+          "title": "From evidence to programme decisions",
+          "focus": "Decision questions, evidence standards, management cadence, responsibilities, escalation and limits of routine monitoring.",
+          "practice": "Build a decision calendar and run an evidence-to-action simulation.",
+          "evidence": "Decision register and responsibility assignment."
+        },
+        {
+          "title": "Humanitarian quality and standards orientation",
+          "focus": "How the CHS 2024, Sphere and sector standards inform programme quality and accountability; localisation of standards.",
+          "practice": "Review a response scenario against selected CHS commitments and relevant Sphere chapters.",
+          "evidence": "Standards crosswalk with context and localisation notes."
+        }
+      ],
+      "assessment": "Scenario analysis and an individual explanation of the MEAL cycle."
+    },
+    {
+      "id": "M02",
+      "level": "foundation",
+      "levelLabel": "Foundation",
+      "title": "Programme Design, Results-Based Management and Theory of Change",
+      "summary": "Explain how a humanitarian intervention is expected to produce results, test causal logic and make programme design measurable.",
+      "hours": 12,
+      "prerequisites": "M01 recommended.",
+      "outcomes": [
+        "Construct a problem analysis and results chain with explicit causal assumptions.",
+        "Develop a coherent theory of change and logical framework.",
+        "Identify risks, unintended effects and evidence needed to test programme logic."
+      ],
+      "frameworks": [
+        "Results-based management",
+        "Problem and objective tree",
+        "Theory of change",
+        "Logical framework",
+        "Assumption and risk analysis"
+      ],
+      "tools": [
+        "Logic model canvas",
+        "Stakeholder validation workshop",
+        "Programme documents"
+      ],
+      "lessons": [
+        {
+          "title": "Programme cycle and results-based management",
+          "focus": "Assessment, design, resourcing, implementation, monitoring, evaluation, adaptation and close-out as linked functions.",
+          "practice": "Trace a fictional response through the cycle and identify where evidence should alter a decision.",
+          "evidence": "Programme cycle map with evidence gates."
+        },
+        {
+          "title": "Problem analysis and stakeholder-defined priorities",
+          "focus": "Problem trees, root causes, capacities, power analysis and the difference between symptoms and causes.",
+          "practice": "Build a problem tree for unequal access to flood assistance and test it against community perspectives.",
+          "evidence": "Problem tree and evidence gaps register."
+        },
+        {
+          "title": "Theory of change and results chains",
+          "focus": "Inputs, activities, outputs, outcomes and impact; causal pathways, assumptions, contextual factors and unintended consequences.",
+          "practice": "Create and challenge a theory of change for a 12-week flood response.",
+          "evidence": "Theory of change diagram and narrative."
+        },
+        {
+          "title": "Logical frameworks, assumptions and risk",
+          "focus": "Results matrices, indicator hierarchy, external assumptions, risk registers and coherence between objectives and activities.",
+          "practice": "Translate the theory of change into a logframe and conduct a logic review.",
+          "evidence": "Logframe, assumptions register and design review."
+        }
+      ],
+      "assessment": "Theory of change and logframe peer review."
+    },
+    {
+      "id": "M03",
+      "level": "foundation",
+      "levelLabel": "Foundation",
+      "title": "Context Analysis, Needs Assessment and Sampling",
+      "summary": "Plan proportionate assessments that answer clear questions, use credible sources and explain the limits of resulting evidence.",
+      "hours": 14,
+      "prerequisites": "M01 recommended; basic numeracy useful.",
+      "outcomes": [
+        "Develop an assessment scope, information matrix and context analysis.",
+        "Select defensible sampling approaches and describe precision, bias and representativeness limits.",
+        "Combine primary and secondary information through safe, inclusive methods."
+      ],
+      "frameworks": [
+        "Humanitarian needs assessment",
+        "Secondary data review",
+        "Probability and non-probability sampling",
+        "Mixed-methods assessment",
+        "Do No Harm"
+      ],
+      "tools": [
+        "ReliefWeb",
+        "HDX",
+        "KoboToolbox",
+        "Excel or R/Python"
+      ],
+      "lessons": [
+        {
+          "title": "Context, risk and secondary data analysis",
+          "focus": "Hazard, exposure, vulnerability, capacity, access, conflict sensitivity, displacement and source appraisal; publication date versus event date.",
+          "practice": "Build a sourced event timeline and context profile using public information.",
+          "evidence": "Context analysis with source, date, geography and uncertainty fields."
+        },
+        {
+          "title": "Assessment questions and information needs",
+          "focus": "Decision question matrices, assessment scope, population, unit of analysis, indicators and ethical constraints.",
+          "practice": "Turn a broad management request into answerable assessment questions and a field plan.",
+          "evidence": "Assessment Terms of Reference and information matrix."
+        },
+        {
+          "title": "Sampling and survey design",
+          "focus": "Census versus sample; simple random, systematic, stratified and cluster sampling; purposive and quota approaches; sample size assumptions and non-response.",
+          "practice": "Calculate an illustrative sample using stated assumptions and explain clustering, access and non-response effects.",
+          "evidence": "Sampling plan, assumptions and limitations statement."
+        },
+        {
+          "title": "Qualitative inquiry and triangulation",
+          "focus": "Key informant interviews, focus groups, observation, community mapping, document review, triangulation and reflexivity.",
+          "practice": "Develop and pilot a KII guide and triangulate a synthetic evidence set.",
+          "evidence": "Assessment tools, field notes template and preliminary findings matrix."
+        }
+      ],
+      "assessment": "Assessment plan, sampling defence and findings brief."
+    },
+    {
+      "id": "M04",
+      "level": "foundation",
+      "levelLabel": "Foundation",
+      "title": "Participation, Accountability, Inclusion and Ethical Practice",
+      "summary": "Build participation and accountability into the programme cycle and manage information ethically, safely and inclusively.",
+      "hours": 14,
+      "prerequisites": "M01 recommended.",
+      "outcomes": [
+        "Design participation approaches that influence decisions rather than merely record attendance.",
+        "Apply inclusion, protection, consent and Do No Harm principles to MEAL activities.",
+        "Explain data responsibility controls and distinguish routine MEAL work from restricted safeguarding or protection case management."
+      ],
+      "frameworks": [
+        "Core Humanitarian Standard 2024",
+        "IASC accountability to affected people",
+        "Protection mainstreaming",
+        "PSEAH and safeguarding boundaries",
+        "Data responsibility"
+      ],
+      "tools": [
+        "Participation plans",
+        "Accessibility review",
+        "Data protection risk assessment",
+        "Referral pathway map"
+      ],
+      "lessons": [
+        {
+          "title": "Participation and accountability to affected people",
+          "focus": "Information sharing, consultation, participation, representation, feedback, response and closing the loop; power and trust.",
+          "practice": "Map how community priorities influence programme decisions at design, implementation and review stages.",
+          "evidence": "Participation plan and decision influence map."
+        },
+        {
+          "title": "Inclusion, equity and safe access",
+          "focus": "Age, gender, disability, language, displacement, socioeconomic status, intersectionality and safe disaggregation.",
+          "practice": "Audit an assessment tool and engagement plan for barriers, exclusions and unintended harm.",
+          "evidence": "Inclusion analysis and accessible engagement adaptations."
+        },
+        {
+          "title": "Protection, safeguarding and referral boundaries",
+          "focus": "Protection mainstreaming, Do No Harm, consent, voluntary participation, confidentiality limits, PSEAH awareness and safe referral principles.",
+          "practice": "Respond to fictional non-graphic disclosure scenarios by applying an approved pathway without investigating.",
+          "evidence": "Safe response decision tree and referral boundary checklist."
+        },
+        {
+          "title": "Humanitarian data responsibility and research ethics",
+          "focus": "Purpose limitation, data minimisation, access control, retention, secure sharing, risk assessment and ethical review.",
+          "practice": "Complete a data flow and risk assessment for a household monitoring exercise.",
+          "evidence": "Data management and protection plan."
+        }
+      ],
+      "assessment": "Mandatory ethics and safeguarding gate with scenario assessment."
+    },
+    {
+      "id": "M05",
+      "level": "practitioner",
+      "levelLabel": "Practitioner",
+      "title": "Indicator Architecture and MEAL Planning",
+      "summary": "Convert programme logic into feasible measures, indicator reference sheets, monitoring plans, budgets and management routines.",
+      "hours": 14,
+      "prerequisites": "M01-M04 or demonstrated equivalent.",
+      "outcomes": [
+        "Select indicators that measure relevant outputs, outcomes and quality dimensions.",
+        "Specify calculation rules, populations, sources, frequency, disaggregation and limitations.",
+        "Develop a cost-aware MEAL plan that links tasks to decisions and responsibilities."
+      ],
+      "frameworks": [
+        "SMART indicator design",
+        "Performance measurement framework",
+        "Indicator reference sheets",
+        "MEAL plan",
+        "Risk-based monitoring"
+      ],
+      "tools": [
+        "Excel or Google Sheets",
+        "Indicator registers",
+        "MEAL calendar and budget"
+      ],
+      "lessons": [
+        {
+          "title": "Measurement architecture and indicator selection",
+          "focus": "Indicator hierarchy, construct validity, relevance, feasibility, sensitivity, burden and unintended incentives.",
+          "practice": "Audit a results framework and revise measures that do not inform a decision.",
+          "evidence": "Indicator selection rationale."
+        },
+        {
+          "title": "Indicator reference sheets and calculation rules",
+          "focus": "Numerator, denominator, unit, population, inclusion and exclusion, source, disaggregation, frequency, baseline, target and caveats.",
+          "practice": "Write reference sheets for output, outcome, quality and accountability indicators.",
+          "evidence": "Indicator register and reference sheets."
+        },
+        {
+          "title": "Baselines, targets, thresholds and performance review",
+          "focus": "Baseline quality, target setting, contextual thresholds, trend interpretation and difference between target achievement and quality.",
+          "practice": "Set illustrative targets and define a response when performance falls below a threshold.",
+          "evidence": "Baseline and target note with trigger and escalation rules."
+        },
+        {
+          "title": "Operational MEAL planning and budgeting",
+          "focus": "Activity-to-indicator mapping, schedule, roles, resource estimates, data collection burden, partner capacity and contingency.",
+          "practice": "Cost a 12-week MEAL plan and prioritise essential activities under a budget reduction.",
+          "evidence": "Costed MEAL plan and monitoring calendar."
+        }
+      ],
+      "assessment": "Technical review of indicator definitions and a costed MEAL plan."
+    },
+    {
+      "id": "M06",
+      "level": "practitioner",
+      "levelLabel": "Practitioner",
+      "title": "Monitoring Design and Field Operations",
+      "summary": "Design and supervise monitoring that is proportionate to risk, feasible in field conditions and useful for management.",
+      "hours": 14,
+      "prerequisites": "M03-M05 recommended.",
+      "outcomes": [
+        "Select monitoring types and methods based on questions and operating context.",
+        "Prepare teams, tools, supervision and quality controls for field implementation.",
+        "Adapt monitoring safely when access, modality or implementation conditions change."
+      ],
+      "frameworks": [
+        "Process, output and outcome monitoring",
+        "Post-distribution monitoring",
+        "Direct observation",
+        "Field supervision",
+        "Remote monitoring limitations"
+      ],
+      "tools": [
+        "Field visit checklists",
+        "KII and FGD guides",
+        "Enumerator protocols",
+        "KoboToolbox or ODK"
+      ],
+      "lessons": [
+        {
+          "title": "Monitoring purposes and architectures",
+          "focus": "Process, output, outcome, context, quality, post-distribution and partner monitoring; routine versus event-triggered methods.",
+          "practice": "Build a monitoring matrix for a cash, WASH or shelter response and justify the methods.",
+          "evidence": "Monitoring framework and frequency rationale."
+        },
+        {
+          "title": "Field observation and service quality",
+          "focus": "Observation protocols, service standards, site selection, safety and limits of one-off visits.",
+          "practice": "Conduct a mock site observation and separate observed facts from interpretation.",
+          "evidence": "Field observation report with evidence and limitations."
+        },
+        {
+          "title": "Enumerator preparation, training and supervision",
+          "focus": "Recruitment, role clarity, standardisation, translation, consent, mock interviews, back-checks, spot checks and staff safety.",
+          "practice": "Design an enumerator training and supervisor quality checklist.",
+          "evidence": "Enumerator training package and field SOP."
+        },
+        {
+          "title": "Field adaptation and operational risk",
+          "focus": "Access restrictions, insecurity, non-response, disability access, language, referral triggers and modality change records.",
+          "practice": "Simulate an inaccessible site and revise the monitoring plan without concealing the gap.",
+          "evidence": "Monitoring change note and revised risk register."
+        }
+      ],
+      "assessment": "Field simulation, tool usability review and supervisor checklist."
+    },
+    {
+      "id": "M07",
+      "level": "practitioner",
+      "levelLabel": "Practitioner",
+      "title": "Digital Data Collection and Information Management",
+      "summary": "Build and govern fit-for-purpose digital workflows, including offline collection, validation, versioning and safe access.",
+      "hours": 12,
+      "prerequisites": "M04 and M06 recommended; basic spreadsheet skills.",
+      "outcomes": [
+        "Choose a digital platform based on field, security, interoperability and maintenance requirements.",
+        "Build and test a structured form with validation, relevance logic and documented versions.",
+        "Design an information workflow from collection through storage, analysis, sharing and retention."
+      ],
+      "frameworks": [
+        "XLSForm",
+        "KoboToolbox",
+        "ODK and CommCare selection",
+        "Data lifecycle",
+        "Interoperability and metadata"
+      ],
+      "tools": [
+        "KoboToolbox",
+        "XLSForm",
+        "CSV and JSON",
+        "SQL fundamentals"
+      ],
+      "lessons": [
+        {
+          "title": "Digital MEAL architecture and tool selection",
+          "focus": "Form platforms, case management boundaries, registries, dashboards, offline constraints, hosting, access and total cost of ownership.",
+          "practice": "Compare collection platforms against a field scenario and document the selection.",
+          "evidence": "Digital tool selection matrix."
+        },
+        {
+          "title": "Form design, validation and XLSForm",
+          "focus": "Question types, choice lists, relevance, constraints, calculations, repeat groups, translations and test cases.",
+          "practice": "Build a synthetic household monitoring form with skip logic and validation.",
+          "evidence": "Versioned XLSForm and form specification."
+        },
+        {
+          "title": "Offline deployment, synchronisation and troubleshooting",
+          "focus": "Device preparation, caching, queued submissions, duplicate risk, sync checks, form version control and incident response.",
+          "practice": "Test offline submissions and reconcile an intentional synchronisation problem.",
+          "evidence": "Test log, deployment checklist and troubleshooting guide."
+        },
+        {
+          "title": "Information architecture and interoperability",
+          "focus": "Data dictionaries, unique identifiers, metadata, naming conventions, exports, APIs at a conceptual level and handover.",
+          "practice": "Map a field-to-dashboard data flow and identify access points and failure risks.",
+          "evidence": "Data flow diagram, dictionary and system handover note."
+        }
+      ],
+      "assessment": "Working form demonstration with synthetic data and documented data flow."
+    },
+    {
+      "id": "M08",
+      "level": "practitioner",
+      "levelLabel": "Practitioner",
+      "title": "Data Quality, Governance and Analysis Readiness",
+      "summary": "Protect evidence integrity through systematic checks, reproducible transformations and transparent quality reporting.",
+      "hours": 14,
+      "prerequisites": "M07 recommended; spreadsheet proficiency.",
+      "outcomes": [
+        "Apply a structured DQA framework and distinguish validation rules from broader data quality assessment.",
+        "Preserve source records and document material transformations or unresolved issues.",
+        "Decide whether information is sufficiently reliable for a specified analysis or decision."
+      ],
+      "frameworks": [
+        "Data quality dimensions",
+        "Data management lifecycle",
+        "Audit trail",
+        "Data governance",
+        "Reproducible cleaning"
+      ],
+      "tools": [
+        "Excel or Power Query",
+        "SQL",
+        "Python pandas or R",
+        "Data dictionaries and DQA logs"
+      ],
+      "lessons": [
+        {
+          "title": "Data quality dimensions and risk-based DQA",
+          "focus": "Accuracy, completeness, validity, consistency, uniqueness, timeliness, integrity and fitness for purpose.",
+          "practice": "Create a DQA checklist and assess a synthetic dataset against decision-critical risks.",
+          "evidence": "DQA protocol and quality assessment."
+        },
+        {
+          "title": "Raw data, cleaning copies and transformation rules",
+          "focus": "Source preservation, immutable raw exports, reproducible cleaning, duplicate handling, missing data and correction approval.",
+          "practice": "Profile a raw export, identify duplicates and produce a separate cleaning copy.",
+          "evidence": "Raw-to-analysis lineage and cleaning rules."
+        },
+        {
+          "title": "Data governance, privacy and records management",
+          "focus": "Ownership, stewardship, access roles, retention, archival, version control, disclosure controls, secure deletion and incident logs.",
+          "practice": "Complete a data governance matrix for a fictional response dataset.",
+          "evidence": "Data governance register and access-control matrix."
+        },
+        {
+          "title": "DQA reporting and analysis readiness",
+          "focus": "Issue severity, root cause, correction versus unresolved issue, fitness for purpose and caveats in reporting.",
+          "practice": "Write a DQA report recommending which analysis is safe to proceed with.",
+          "evidence": "DQA report, issue log and release decision."
+        }
+      ],
+      "assessment": "Reproducible DQA practical with traceable cleaning log."
+    },
+    {
+      "id": "M09",
+      "level": "practitioner",
+      "levelLabel": "Practitioner",
+      "title": "Quantitative, Qualitative and Mixed-Methods Analysis",
+      "summary": "Analyse programme evidence responsibly, combine evidence types and develop findings with defensible denominators and limitations.",
+      "hours": 18,
+      "prerequisites": "M03 and M08 recommended; basic numeracy and spreadsheets.",
+      "outcomes": [
+        "Calculate descriptive indicators and conduct safe, purposeful disaggregation.",
+        "Code and synthesise qualitative material with transparent analytic steps.",
+        "Integrate evidence types while examining bias, contradictions and alternative explanations."
+      ],
+      "frameworks": [
+        "Descriptive statistics",
+        "Sampling and inference",
+        "Thematic analysis",
+        "Framework analysis",
+        "Mixed-methods integration",
+        "Triangulation"
+      ],
+      "tools": [
+        "Excel or Power Query",
+        "R or Python",
+        "Taguette or structured matrices",
+        "SQL"
+      ],
+      "lessons": [
+        {
+          "title": "Quantitative description and indicator analysis",
+          "focus": "Counts, proportions, rates, ratios, means, medians, variability, trends, cross-tabulation and correct denominators.",
+          "practice": "Analyse a synthetic dataset and reproduce indicator values with valid denominators.",
+          "evidence": "Reproducible analysis workbook or script."
+        },
+        {
+          "title": "Disaggregation, uncertainty and statistical inference",
+          "focus": "Sampling error, confidence intervals, weighting, non-response, subgroup sample size, missingness and inference boundaries.",
+          "practice": "Compare subgroup estimates and explain why apparent differences may be uncertain or biased.",
+          "evidence": "Disaggregation and uncertainty note."
+        },
+        {
+          "title": "Qualitative coding and thematic synthesis",
+          "focus": "Transcription, familiarisation, coding frameworks, inductive and deductive codes, negative cases, reflexivity and auditability.",
+          "practice": "Code synthetic interview excerpts and compare themes across stakeholder groups.",
+          "evidence": "Codebook, evidence matrix and thematic findings."
+        },
+        {
+          "title": "Mixed-methods integration and triangulation",
+          "focus": "Convergent, explanatory sequential and exploratory sequential designs; joint displays, corroboration, complementarity and contradiction.",
+          "practice": "Combine a quantitative table with synthetic interview findings and explain divergence.",
+          "evidence": "Mixed-methods joint display and integrated findings narrative."
+        }
+      ],
+      "assessment": "Analysis practical and evidence defence."
+    },
+    {
+      "id": "M10",
+      "level": "practitioner",
+      "levelLabel": "Practitioner",
+      "title": "Dashboards, Reporting and Evidence Communication",
+      "summary": "Translate analysis into accessible, accurate and decision-oriented products for communities, operational teams, managers and donors.",
+      "hours": 10,
+      "prerequisites": "M09 recommended.",
+      "outcomes": [
+        "Choose appropriate visualisations and explain the message each communicates.",
+        "Build a concise dashboard with definitions, denominators and data-quality status.",
+        "Write findings and recommendations that distinguish evidence, interpretation and uncertainty."
+      ],
+      "frameworks": [
+        "Data visualisation",
+        "Management information systems",
+        "Data storytelling",
+        "Evidence-based reporting"
+      ],
+      "tools": [
+        "Excel",
+        "Power BI or Tableau",
+        "R or Python",
+        "Accessible report templates"
+      ],
+      "lessons": [
+        {
+          "title": "Visualisation principles and chart selection",
+          "focus": "Comparisons, trends, distributions, composition, maps, scales, colour, accessibility and misleading visual encodings.",
+          "practice": "Redesign a misleading chart and justify the replacement.",
+          "evidence": "Chart critique and corrected visual."
+        },
+        {
+          "title": "Dashboard design for decisions",
+          "focus": "Audience, key questions, indicator metadata, filters, update cadence, data quality flags and action prompts.",
+          "practice": "Build a dashboard wireframe for a weekly response review.",
+          "evidence": "Dashboard prototype with indicator definitions."
+        },
+        {
+          "title": "Reporting findings, conclusions and recommendations",
+          "focus": "Evidence statements, denominator transparency, triangulation, limitations, recommendation ownership and concise reporting.",
+          "practice": "Convert analysis tables into a two-page management note.",
+          "evidence": "Management report with recommendations and limitations."
+        },
+        {
+          "title": "Communicating evidence to different audiences",
+          "focus": "Community feedback, accessible formats, plain language, briefings, donor reporting and communication of uncertainty.",
+          "practice": "Present one finding in an operational briefing and a community-facing update.",
+          "evidence": "Two audience-specific communication products."
+        }
+      ],
+      "assessment": "Dashboard demonstration and written evidence brief."
+    },
+    {
+      "id": "M11",
+      "level": "practitioner",
+      "levelLabel": "Practitioner",
+      "title": "Community Feedback and Response Mechanisms",
+      "summary": "Design safe and accessible feedback systems and use community voice to improve programme decisions and accountability.",
+      "hours": 12,
+      "prerequisites": "M04 and M06 recommended.",
+      "outcomes": [
+        "Map feedback channels against community preferences, accessibility and trust.",
+        "Design a workflow for receiving, classifying, responding and closing routine feedback.",
+        "Analyse patterns without exposing sensitive data or confusing referral with closure."
+      ],
+      "frameworks": [
+        "AAP operationalisation",
+        "Community feedback mechanisms",
+        "Complaints handling",
+        "PSEAH referral boundaries",
+        "Feedback loop"
+      ],
+      "tools": [
+        "Channel mapping",
+        "Routine feedback register",
+        "SOP and escalation matrix",
+        "Aggregate trend analysis"
+      ],
+      "lessons": [
+        {
+          "title": "Designing accessible feedback channels",
+          "focus": "Channel choice, language, disability access, literacy, confidentiality, safe access and channel awareness.",
+          "practice": "Map preferred channels and assess trade-offs between access and safety.",
+          "evidence": "Channel access and barrier analysis."
+        },
+        {
+          "title": "Feedback workflow and service standards",
+          "focus": "Receipt, acknowledgement, triage, referral, response, closure, follow-up, appeal and escalation; local timeframes must be approved.",
+          "practice": "Create a routine feedback SOP with roles, service standards and exception handling.",
+          "evidence": "Feedback mechanism SOP and workflow."
+        },
+        {
+          "title": "Safe complaint triage and restricted referrals",
+          "focus": "Distinguish routine feedback from sensitive safeguarding concerns; do not investigate or store sensitive narratives in routine systems.",
+          "practice": "Classify fictional non-graphic scenarios and route each through an approved pathway.",
+          "evidence": "Triage matrix and referral boundary checklist."
+        },
+        {
+          "title": "Feedback analysis and programme response",
+          "focus": "Category trends, channel performance, disaggregation risks, systemic issues, closing the loop and management actions.",
+          "practice": "Analyse a synthetic feedback log and formulate actions with owners and verification.",
+          "evidence": "Feedback analysis note and action tracker."
+        }
+      ],
+      "assessment": "Feedback mechanism simulation and mandatory safe escalation assessment."
+    },
+    {
+      "id": "M12",
+      "level": "advanced",
+      "levelLabel": "Advanced",
+      "title": "Evaluation Design, Methods and Reporting",
+      "summary": "Commission, design and manage useful evaluations, making context-sensitive judgements supported by appropriate evidence.",
+      "hours": 18,
+      "prerequisites": "M03, M08 and M09 or assessed equivalent.",
+      "outcomes": [
+        "Develop evaluation purpose, intended users, questions and an evaluation matrix.",
+        "Select appropriate criteria and mixed-methods designs with ethical safeguards.",
+        "Synthesize evidence into findings, conclusions, recommendations and management responses."
+      ],
+      "frameworks": [
+        "OECD DAC criteria",
+        "ALNAP humanitarian evaluation lenses",
+        "Evaluation matrix",
+        "Mixed-methods evaluation",
+        "Evaluation quality and ethics"
+      ],
+      "tools": [
+        "Evaluation ToR",
+        "Sampling plan",
+        "Interview and survey protocols",
+        "Evidence matrix"
+      ],
+      "lessons": [
+        {
+          "title": "Evaluation purpose, users and criteria",
+          "focus": "Formative, summative, process, outcome, impact and real-time evaluation; OECD DAC criteria and humanitarian adaptations.",
+          "practice": "Develop questions for different users and select relevant criteria.",
+          "evidence": "Evaluation purpose statement and criteria rationale."
+        },
+        {
+          "title": "Evaluation design and methods",
+          "focus": "Theory-based, process, outcome, impact, case study, mixed-methods and participatory designs; feasibility and independence.",
+          "practice": "Compare designs against questions, use, time, budget and risk.",
+          "evidence": "Evaluation design rationale."
+        },
+        {
+          "title": "Evaluation matrix, sampling and ethical fieldwork",
+          "focus": "Criteria, questions, indicators, sources, methods, sampling, limitations, consent, power and evaluator responsibilities.",
+          "practice": "Complete an evaluation matrix and practical sampling plan.",
+          "evidence": "Evaluation ToR, matrix, methodology and ethics protocol."
+        },
+        {
+          "title": "Synthesis, judgement and reporting",
+          "focus": "Evidence strength, triangulation, contribution, conclusions, recommendations, utility, quality assurance and management response.",
+          "practice": "Draft an evaluative judgement using a transparent evidence-to-conclusion chain.",
+          "evidence": "Evaluation report outline, judgement matrix and response plan."
+        }
+      ],
+      "assessment": "Evaluation design panel review and defence of an evaluative judgement."
+    },
+    {
+      "id": "M13",
+      "level": "advanced",
+      "levelLabel": "Advanced",
+      "title": "Learning, Adaptation and Causal Reasoning",
+      "summary": "Move beyond reporting to explain how and why change occurs, support adaptation and organise evidence for continuous learning.",
+      "hours": 14,
+      "prerequisites": "M09 and M12 recommended.",
+      "outcomes": [
+        "Apply learning approaches that convert evidence into programme adaptation.",
+        "Distinguish contribution claims from causal attribution and identify when causal designs are feasible.",
+        "Use complexity-aware and theory-based methods to test explanations and unintended outcomes."
+      ],
+      "frameworks": [
+        "Utilisation-focused evaluation",
+        "Contribution analysis",
+        "Outcome harvesting",
+        "Most Significant Change",
+        "Realist evaluation",
+        "Adaptive management"
+      ],
+      "tools": [
+        "After-action review",
+        "Learning agenda",
+        "Outcome harvesting protocol",
+        "Contribution evidence matrix"
+      ],
+      "lessons": [
+        {
+          "title": "Learning agendas and utilisation",
+          "focus": "Intended users, use-focused questions, after-action reviews, pause-and-reflect sessions and organisational learning.",
+          "practice": "Create a learning agenda and decision-linked review calendar.",
+          "evidence": "Learning agenda and review protocol."
+        },
+        {
+          "title": "Contribution analysis and outcome harvesting",
+          "focus": "Theory of change as a testable explanation, contribution claims, rival explanations, outcome statements and verification.",
+          "practice": "Develop a contribution story using a fictional outcome and competing explanations.",
+          "evidence": "Contribution analysis or outcome harvesting brief."
+        },
+        {
+          "title": "Causal inference and counterfactual reasoning",
+          "focus": "Attribution, selection bias, confounding, comparison groups, randomised trials, quasi-experimental designs and ethical feasibility.",
+          "practice": "Review an impact claim and identify what design could credibly support it.",
+          "evidence": "Causal claim appraisal and design options note."
+        },
+        {
+          "title": "Adaptive management in complex settings",
+          "focus": "Emergence, uncertainty, feedback loops, unintended effects, scenario planning and adaptation triggers.",
+          "practice": "Simulate new evidence that changes the response strategy.",
+          "evidence": "Adaptive management decision log and revised theory of change."
+        }
+      ],
+      "assessment": "Learning review simulation and causal reasoning defence."
+    },
+    {
+      "id": "M14",
+      "level": "advanced",
+      "levelLabel": "Advanced",
+      "title": "Advanced and Context-Specific Humanitarian MEAL",
+      "summary": "Adapt MEAL approaches for complex crises, sector standards, localisation, remote access and multi-actor response systems.",
+      "hours": 14,
+      "prerequisites": "M04, M06 and M12 recommended.",
+      "outcomes": [
+        "Tailor monitoring and evaluation to sector, modality, crisis and operational constraints.",
+        "Assess opportunities and limits of remote monitoring, third-party monitoring and geospatial information.",
+        "Build locally led and partnership-oriented approaches that recognise power and context."
+      ],
+      "frameworks": [
+        "Cash and market monitoring",
+        "Sector standards",
+        "Remote and third-party monitoring",
+        "Geospatial analysis",
+        "Localisation and nexus thinking"
+      ],
+      "tools": [
+        "Market monitoring tools",
+        "QGIS",
+        "Satellite and open geospatial data",
+        "Partner capacity assessments"
+      ],
+      "lessons": [
+        {
+          "title": "Sector and modality-specific MEAL",
+          "focus": "Cash and voucher assistance, food security, nutrition, WASH, shelter, health, protection-sensitive measurement and market monitoring.",
+          "practice": "Select sector indicators and identify standards and technical review requirements.",
+          "evidence": "Sector monitoring annex and reference list."
+        },
+        {
+          "title": "Remote, real-time and third-party monitoring",
+          "focus": "Access constraints, verification, enumerator safety, connectivity, proxy measures, triangulation, bias and vendor oversight.",
+          "practice": "Assess a remote monitoring plan and create a verification and risk matrix.",
+          "evidence": "Remote monitoring design and limitations register."
+        },
+        {
+          "title": "Geospatial and environmental evidence",
+          "focus": "GIS fundamentals, spatial joins, administrative boundaries, exposure, accessibility, population layers, remote sensing and uncertainty.",
+          "practice": "Build a simple map-based evidence question using synthetic or public data.",
+          "evidence": "Map, metadata and spatial interpretation note."
+        },
+        {
+          "title": "Localisation, partnerships and collective measurement",
+          "focus": "Local actor leadership, partnership power, data ownership, capacity strengthening, harmonisation and responsible sharing.",
+          "practice": "Review a partnership MEAL plan for equitable influence and feasible reporting requirements.",
+          "evidence": "Local partner MEAL capacity and ownership plan."
+        }
+      ],
+      "assessment": "Context adaptation case study."
+    },
+    {
+      "id": "M15",
+      "level": "advanced",
+      "levelLabel": "Advanced",
+      "title": "MEAL Strategy, Leadership and Digital Innovation",
+      "summary": "Lead MEAL functions, build organisational systems and responsibly use advanced digital tools to improve evidence workflows.",
+      "hours": 14,
+      "prerequisites": "M05-M14 or assessed professional experience.",
+      "outcomes": [
+        "Develop a MEAL strategy with governance, staffing, resources, quality assurance and learning responsibilities.",
+        "Lead teams and partners through capacity development and ethical oversight.",
+        "Evaluate digital and AI-enabled opportunities against privacy, bias, security and accountability risks."
+      ],
+      "frameworks": [
+        "MEAL strategy and governance",
+        "Capacity strengthening",
+        "Donor and organisational reporting",
+        "Digital transformation",
+        "Responsible AI"
+      ],
+      "tools": [
+        "SQL",
+        "Python or R",
+        "Power BI or Tableau",
+        "QGIS",
+        "Workflow automation"
+      ],
+      "lessons": [
+        {
+          "title": "MEAL strategy, structure and governance",
+          "focus": "Organisational theory of change, roles, decentralised responsibilities, quality assurance, staffing and system maturity.",
+          "practice": "Draft a MEAL strategy for a multi-partner country programme.",
+          "evidence": "MEAL strategy and governance model."
+        },
+        {
+          "title": "Leadership, capacity strengthening and partnership",
+          "focus": "Competency frameworks, coaching, supervision, peer learning, partner support, localisation and accountable leadership.",
+          "practice": "Build a capacity plan and facilitate a simulated evidence review.",
+          "evidence": "Capacity plan and facilitation reflection."
+        },
+        {
+          "title": "Donor compliance, reporting and evidence stewardship",
+          "focus": "Indicator alignment, reporting calendars, audit trail, data sharing agreements, evidence ownership and avoiding reporting burden.",
+          "practice": "Map donor requirements against programme indicators and design proportionate controls.",
+          "evidence": "Donor alignment matrix and reporting control plan."
+        },
+        {
+          "title": "Digital innovation, automation and responsible AI",
+          "focus": "SQL, reproducible scripts, geospatial tools, dashboards, automation, AI-assisted workflows, validation, bias, explainability, human review and privacy boundaries.",
+          "practice": "Prototype a low-risk workflow that validates synthetic data and document human approvals and failure modes.",
+          "evidence": "Digital MEAL prototype and risk assessment."
+        }
+      ],
+      "assessment": "Capstone strategy and digital innovation defence; safety gates apply."
+    }
+  ],
+  "portfolioProjects": [
+    {
+      "id": "P01",
+      "level": "Foundation",
+      "title": "Rapid Needs Assessment and Context Pack",
+      "hours": 6,
+      "question": "What do affected communities need, what is known and unknown, and what evidence should guide the first response decisions?",
+      "summary": "Produce a defensible, inclusive assessment package for a fictional flood response using secondary sources and synthetic primary evidence.",
+      "modules": [
+        "M01",
+        "M03",
+        "M04"
+      ],
+      "tasks": [
+        "Build a source-dated context timeline and stakeholder map.",
+        "Define assessment purpose, questions, population and unit of analysis.",
+        "Select sampling and mixed-methods approaches and record limitations.",
+        "Draft ethical tools, consent language, inclusion adaptations and a field plan.",
+        "Analyse a small synthetic dataset and produce a concise findings brief."
+      ],
+      "deliverables": [
+        "Assessment Terms of Reference and decision question matrix",
+        "Context and stakeholder analysis with source log",
+        "Sampling plan and limitations statement",
+        "Survey or KII tool with ethical safeguards",
+        "Findings brief and action recommendations"
+      ],
+      "assessment": "Score question relevance, source quality, sampling logic, inclusion, ethics and clarity of limitations."
+    },
+    {
+      "id": "P02",
+      "level": "Practitioner",
+      "title": "Integrated Programme Logic and MEAL Architecture",
+      "hours": 6,
+      "question": "How will the programme know whether it is delivering the right support and making meaningful progress?",
+      "summary": "Translate a project design into a coherent results framework, indicator system and costed MEAL plan.",
+      "modules": [
+        "M02",
+        "M05"
+      ],
+      "tasks": [
+        "Develop or revise a problem tree and theory of change.",
+        "Create a logframe or results matrix with assumptions and risks.",
+        "Write indicator reference sheets for outputs, outcomes and accountability.",
+        "Choose sources, methods, frequency, ownership and safe disaggregation.",
+        "Cost the MEAL plan and define management review triggers."
+      ],
+      "deliverables": [
+        "Theory of change and narrative",
+        "Logical framework or results matrix",
+        "Indicator register and reference sheets",
+        "Costed MEAL plan and monitoring calendar",
+        "Decision and escalation matrix"
+      ],
+      "assessment": "Score causal logic, measurement validity, feasibility, resource realism and decision usefulness."
+    },
+    {
+      "id": "P03",
+      "level": "Practitioner",
+      "title": "Field-Ready Digital Data Collection System",
+      "hours": 5,
+      "question": "Can a field team collect the minimum necessary information accurately and safely under realistic connectivity and access constraints?",
+      "summary": "Build and test a digital collection workflow using synthetic data, with documentation and safe operational controls.",
+      "modules": [
+        "M04",
+        "M06",
+        "M07"
+      ],
+      "tasks": [
+        "Select a collection platform and justify the choice.",
+        "Build a versioned XLSForm or equivalent digital form.",
+        "Test skip logic, constraints, translations and offline behaviour.",
+        "Write enumerator, supervision, consent and incident procedures.",
+        "Document data flow, role-based access, retention and sync reconciliation."
+      ],
+      "deliverables": [
+        "Platform selection note",
+        "Versioned form and test cases",
+        "Enumerator and supervisor SOP",
+        "Deployment and offline test log",
+        "Data flow and information management plan"
+      ],
+      "assessment": "Score functionality, usability, field feasibility, privacy, traceability and troubleshooting."
+    },
+    {
+      "id": "P04",
+      "level": "Practitioner",
+      "title": "Data Quality and Decision-Ready Insight Product",
+      "hours": 6,
+      "question": "What can the programme safely conclude from the dataset, and what decisions should wait for better evidence?",
+      "summary": "Create a reproducible DQA and analysis workflow, then communicate findings with transparent denominators and uncertainty.",
+      "modules": [
+        "M08",
+        "M09",
+        "M10"
+      ],
+      "tasks": [
+        "Profile raw synthetic data and create a DQA issue register.",
+        "Preserve the raw file and create a documented analysis copy.",
+        "Calculate indicators and disaggregate only where safe and justified.",
+        "Integrate qualitative evidence and investigate contradictory records.",
+        "Build a dashboard and write an evidence brief with limitations."
+      ],
+      "deliverables": [
+        "Data dictionary and DQA protocol",
+        "Cleaning script or reproducible workbook and change log",
+        "Indicator analysis and qualitative evidence matrix",
+        "Dashboard or visual analysis",
+        "Management brief with options and caveats"
+      ],
+      "assessment": "Score reproducibility, DQA judgement, analysis accuracy, disaggregation, visualisation and interpretation."
+    },
+    {
+      "id": "P05",
+      "level": "Practitioner",
+      "title": "Accountability and Community Feedback System Design",
+      "hours": 4,
+      "question": "Can people safely provide feedback and see that their views influence the response?",
+      "summary": "Design an accessible feedback mechanism with clear responsibilities, safe referral boundaries and management action loops.",
+      "modules": [
+        "M04",
+        "M11"
+      ],
+      "tasks": [
+        "Map community preferences, access barriers and trust considerations.",
+        "Design channels and an accessible communication plan.",
+        "Define routine triage, acknowledgement, referral, response and closure roles.",
+        "Separate restricted cases from routine feedback records.",
+        "Create aggregate reporting and a process for acting on systemic issues."
+      ],
+      "deliverables": [
+        "Channel and accessibility assessment",
+        "Feedback mechanism design and SOP",
+        "Routine feedback taxonomy and workflow",
+        "Safe referral boundary and escalation map",
+        "Feedback trend and action review template"
+      ],
+      "assessment": "Mandatory safe-response scenario plus assessment of accessibility, confidentiality, workflow and community influence."
+    },
+    {
+      "id": "P06",
+      "level": "Advanced",
+      "title": "Humanitarian Evaluation and Learning Study",
+      "hours": 5,
+      "question": "How strong is the evidence that the response is relevant, coherent, effective and useful, and what should change?",
+      "summary": "Design an evaluation, synthesise mixed evidence and produce a transparent judgement and management response.",
+      "modules": [
+        "M12",
+        "M13"
+      ],
+      "tasks": [
+        "Define purpose, intended users, evaluation questions and relevant criteria.",
+        "Choose a theory-based or mixed-methods design and justify trade-offs.",
+        "Complete an evaluation matrix, sampling and ethical fieldwork plan.",
+        "Analyse a synthetic evidence pack and assess alternative explanations.",
+        "Write findings, conclusions, recommendations and a management response."
+      ],
+      "deliverables": [
+        "Evaluation Terms of Reference and matrix",
+        "Design, sampling and ethics protocol",
+        "Evidence synthesis and judgement matrix",
+        "Evaluation report and recommendations",
+        "Management response and learning agenda"
+      ],
+      "assessment": "Score design fit, method quality, ethical practice, evidence strength, judgement and recommendation utility."
+    },
+    {
+      "id": "P07",
+      "level": "Advanced",
+      "title": "Integrated Humanitarian MEAL Leadership Capstone",
+      "hours": 4,
+      "question": "Can you lead an end-to-end MEAL function that is useful, locally owned, safe, feasible and adaptive in a complex response?",
+      "summary": "Defend an integrated MEAL strategy for a complex humanitarian scenario, including one advanced analytical or digital component.",
+      "modules": [
+        "M01",
+        "M02",
+        "M04",
+        "M05",
+        "M08",
+        "M09",
+        "M11",
+        "M12",
+        "M13",
+        "M14",
+        "M15"
+      ],
+      "tasks": [
+        "Select a crisis and programme scenario and define users and decisions.",
+        "Present the theory of change, indicator system, MEAL budget and governance.",
+        "Explain participation, local partnership, protection and data responsibility safeguards.",
+        "Defend evaluation design, evidence quality and causal or contribution claims.",
+        "Demonstrate a dashboard, GIS product or low-risk automation using synthetic or appropriately public data.",
+        "Present adaptations, limitations, management response and sustainability."
+      ],
+      "deliverables": [
+        "Integrated MEAL strategy and costed plan",
+        "Results framework, indicator register and monitoring architecture",
+        "AAP, inclusion, safeguarding and data responsibility annex",
+        "Evaluation and learning plan",
+        "Demonstrable evidence product and risk assessment",
+        "Individual oral defence and reflective statement"
+      ],
+      "assessment": "Panel review of technical coherence, operational feasibility, ethical safeguards, local ownership, analytical integrity, leadership and communication."
+    }
+  ],
+  "assessmentModel": {
+    "principle": "Assessment is competency-based. Learners must show the method, decision logic, evidence and limitations, not only submit a polished document.",
+    "scale": [
+      {
+        "score": 1,
+        "label": "Emerging",
+        "standard": "Needs substantial guidance; key concepts or safeguards are not yet applied reliably."
+      },
+      {
+        "score": 2,
+        "label": "Developing",
+        "standard": "Can complete parts of the task but needs regular supervision, correction or stronger justification."
+      },
+      {
+        "score": 3,
+        "label": "Competent",
+        "standard": "Completes the task independently, accurately and safely, with a defensible rationale."
+      },
+      {
+        "score": 4,
+        "label": "Advanced",
+        "standard": "Adapts and improves the approach, anticipates risks and coaches others using evidence."
+      }
+    ],
+    "weighting": [
+      {
+        "component": "Module knowledge checks and technical exercises",
+        "weight": 10
+      },
+      {
+        "component": "Individual portfolio artefacts and reflective notes",
+        "weight": 20
+      },
+      {
+        "component": "Applied portfolio projects P01-P06",
+        "weight": 30
+      },
+      {
+        "component": "Field, analysis and accountability simulations",
+        "weight": 15
+      },
+      {
+        "component": "Peer review and learning reflection",
+        "weight": 5
+      },
+      {
+        "component": "Integrated leadership capstone P07",
+        "weight": 20
+      }
+    ],
+    "gates": [
+      "Ethics, consent, safeguarding awareness and safe referral boundaries must be passed at Competent level or above. A high average cannot offset an unsafe response.",
+      "Data responsibility, privacy and appropriate handling of sensitive information must be passed at Competent level or above.",
+      "Critical methodological decisions must be explained, including population, unit of analysis, denominator, sample limitations and strength of evidence.",
+      "Each learner must explain individual contributions and demonstrate skills in an individual check, even where work was produced by a team."
+    ],
+    "evidenceStandard": [
+      "A clearly stated question or decision that the artefact is intended to support.",
+      "A description of method, source, assumptions and responsible owner.",
+      "A versioned artefact, working file, dataset, calculation or process record.",
+      "Peer or supervisor feedback and a record of revisions.",
+      "A reflection stating limitations, ethical considerations and what the learner would improve."
+    ]
+  },
+  "sources": [
+    {
+      "title": "Core Humanitarian Standard 2024",
+      "publisher": "CHS Alliance and partners",
+      "detail": "Nine commitments, quality and accountability requirements.",
+      "url": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+    },
+    {
+      "title": "Sphere Handbook",
+      "publisher": "Sphere Association",
+      "detail": "Humanitarian Charter, Protection Principles, CHS and technical standards for WASH, food security and nutrition, shelter and health.",
+      "url": "https://spherestandards.org/handbook/"
+    },
+    {
+      "title": "OECD DAC Evaluation Criteria",
+      "publisher": "OECD",
+      "detail": "Six evaluative lenses and principles for context-sensitive use. Criteria are not a methodology or mandatory checklist.",
+      "url": "https://www.oecd.org/en/topics/sub-issues/development-co-operation-evaluation-and-effectiveness/evaluation-criteria.html"
+    },
+    {
+      "title": "Better Criteria for Better Evaluation",
+      "publisher": "OECD, 2019",
+      "detail": "Definitions and principles for relevance, coherence, effectiveness, efficiency, impact and sustainability.",
+      "url": "https://doi.org/10.1787/15a9c26b-en"
+    },
+    {
+      "title": "Adapting Evaluation Criteria for Humanitarian Action",
+      "publisher": "ALNAP, 2025",
+      "detail": "Humanitarian evaluation guidance, including affected people, local leadership and environmental considerations.",
+      "url": "https://alnap.hacdn.io/media/documents/ALNAP_Evaluation_criteria_guide_-_quick_read_-_EN.pdf"
+    },
+    {
+      "title": "IASC Operational Guidance on Data Responsibility in Humanitarian Action",
+      "publisher": "IASC, 2023",
+      "detail": "Operational guidance for safe, ethical and effective management of personal and non-personal humanitarian data.",
+      "url": "https://emergency.unhcr.org/sites/default/files/2023-11/IASC%20Operational%20Guidance%20on%20Data%20Responsibility%20in%20Humanitarian%20Action%2C%202023.pdf"
+    },
+    {
+      "title": "Accountability to Affected Populations",
+      "publisher": "WHO Health Cluster",
+      "detail": "Operational guidance and resources for coordinated accountability systems in health cluster responses.",
+      "url": "https://healthcluster.who.int/resources/accountability-to-affected-populations"
+    },
+    {
+      "title": "PSEAH",
+      "publisher": "CHS Alliance",
+      "detail": "Protection from sexual exploitation, abuse and sexual harassment.",
+      "url": "https://www.chsalliance.org/protection-from-sexual-exploitation-abuse-and-sexual-harassment/"
+    },
+    {
+      "title": "KoboToolbox: Using XLSForm",
+      "publisher": "KoboToolbox Support",
+      "detail": "Building, uploading, validating and testing XLSForms.",
+      "url": "https://support.kobotoolbox.org/xlsform_with_kobotoolbox.html"
+    },
+    {
+      "title": "KoboToolbox: Offline web forms",
+      "publisher": "KoboToolbox Support",
+      "detail": "Caching forms, queued submissions and synchronisation in low-connectivity settings.",
+      "url": "https://support.kobotoolbox.org/data_through_webforms.html"
+    },
+    {
+      "title": "IPC Acute Food Insecurity Classification",
+      "publisher": "Integrated Food Security Phase Classification",
+      "detail": "Five-phase classification and interpretation at household or area level.",
+      "url": "https://www.ipcinfo.org/ipcinfo-website/ipc-overview-and-classification-system/ipc-acute-food-insecurity-classification/en/"
+    },
+    {
+      "title": "Humanitarian Data Exchange",
+      "publisher": "OCHA Centre for Humanitarian Data",
+      "detail": "Public humanitarian datasets and data responsibility resources.",
+      "url": "https://data.humdata.org/"
     }
   ]
 }

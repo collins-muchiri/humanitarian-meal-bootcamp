@@ -1,35 +1,42 @@
 # Competency Map
 
-The map links each programme competency to the days where it is taught, practised and assessed. Use it to track individual progress and to plan remediation.
+This map aligns the 15-module curriculum with portfolio evidence and the accelerated Project TUMAINI boot camp. Learners are assessed on demonstrated performance, not attendance or job title.
 
-| Competency | Taught | Practised | Assessed through |
+| Competency domain | Modules | Portfolio evidence | 20-day intensive link |
 |---|---|---|---|
-| Project cycle understanding | Day 01 | Days 02, 05, 07 | Day 01 deliverable, capstone context section |
-| Standards application and accountability | Day 02 | Days 04, 14 | Day 02 deliverable, accountability component |
-| Needs assessment design | Day 03 | Days 08, 17 | Day 03 deliverable, evaluation matrix |
-| Stakeholder analysis and inclusion | Day 04 | Days 14, 16 | Day 04 deliverable, inclusion risk register |
-| Programme logic and results chains | Day 05 | Days 06, 07, 16 | Day 05 deliverable, capstone programme logic |
-| Indicator development | Day 06 | Days 07, 12 | Day 06 deliverable, baseline and endline practical task |
-| Monitoring planning | Day 07 | Days 10, 15 | Day 07 deliverable, field simulation component |
-| Instrument design and data collection ethics | Day 08 | Days 09, 10 | Day 08 deliverable, safeguarding component |
-| Digital data collection with KoboToolbox and XLSForm | Day 09 | Days 10, 11 | Day 09 test log, technical exercise component |
-| Field deployment and supervision | Day 10 | Days 11, 14 | Day 10 deliverable, field simulation component |
-| Data quality assurance | Day 11 | Days 12, 17 | Day 11 DQA report, capstone data management |
-| Quantitative and qualitative analysis | Day 12 | Day 18 | Day 12 analysis report, evaluation report |
-| Visualisation and management reporting | Day 13 | Day 15 | Day 13 dashboard and note, capstone analysis |
-| Accountability systems and complaints handling | Day 14 | Day 15 | Day 14 SOP, safeguarding component |
-| Adaptive management | Day 15 | Days 12, 19 | Day 15 action tracker, management response |
-| Evaluation design | Day 16 | Days 17, 18 | Day 16 ToR and matrix, capstone evaluation |
-| Evaluation methods and sampling | Day 17 | Day 18 | Day 17 sampling plan, endline practical task |
-| Evidence synthesis and evaluative judgement | Day 18 | Day 19 | Day 18 report, capstone evidence defence |
-| Learning facilitation | Day 19 | Day 20 | Day 19 learning brief, after-action review |
-| Ethics, safeguarding and data responsibility | Days 02, 08, 10, 14 | All simulations | Mandatory component, inject 8 response |
+| Humanitarian system, principles and MEAL function | M01 | P01 context pack; P07 strategy | Days 01-02 |
+| Programme cycle, results logic and theory of change | M02 | P02 theory of change and logframe | Days 01, 05-07 |
+| Context analysis, needs assessment and sampling | M03 | P01 assessment pack; P06 evaluation design | Days 03, 17 |
+| Participation, inclusion, protection and ethics | M04 | P01 ethics plan; P03 safeguards; P05 safe feedback; P07 annex | Days 02, 04, 08, 10, 14 |
+| Indicator architecture and costed MEAL planning | M05 | P02 indicator register and MEAL plan | Days 06-07 |
+| Monitoring design and field operations | M06 | P03 field protocol | Days 07-10 |
+| Digital data collection and information management | M07 | P03 digital collection system | Days 08-10 |
+| Data quality, governance and analysis readiness | M08 | P04 DQA protocol and cleaning log | Day 11 |
+| Quantitative, qualitative and mixed-methods analysis | M09 | P04 analysis product; P06 synthesis | Days 12, 17-18 |
+| Dashboards, reporting and evidence communication | M10 | P04 dashboard and management brief | Day 13 |
+| Community feedback and response mechanisms | M11 | P05 mechanism, SOP and action tracker | Days 14-15 |
+| Evaluation design, methods and reporting | M12 | P06 evaluation study | Days 16-18 |
+| Learning, adaptation and causal reasoning | M13 | P06 learning study; P07 adaptation log | Days 15, 19-20 |
+| Advanced and context-specific MEAL | M14 | P07 sector, remote or geospatial annex | Adapted case exercises |
+| MEAL strategy, leadership and digital innovation | M15 | P07 strategy and innovation prototype | Day 20 plus advanced extension |
 
-## How to use the map
+## Performance levels
 
-1. During the baseline check, score each knowledge question and practical task against the four level scale in ASSESSMENT_RUBRICS.md.
-2. Record results in the Competency Tracker worksheet described in MEAL_WORKBOOK_BLUEPRINT.md.
-3. After each week, compare individual scores with the map and assign targeted practice before the next block.
-4. Before the capstone, confirm every participant has demonstrated each mandatory competency at Competent level or completed remediation.
+| Level | Evidence expectation |
+|---|---|
+| Emerging | Requires substantial direction and correction; cannot explain core choices consistently. |
+| Developing | Performs parts of the task but needs supervision and stronger documentation or justification. |
+| Competent | Independently produces accurate, safe and reproducible work and explains its limits. |
+| Advanced | Improves systems, anticipates risks, adapts methods and supports the competence of others. |
 
-The mandatory competencies that cannot be compensated by a high aggregate score are ethics, safeguarding and data responsibility, consistent with the rule in ASSESSMENT_RUBRICS.md.
+## Mandatory competency gates
+
+Ethics, consent, safeguarding awareness, referral boundaries and data responsibility must each be demonstrated at Competent level or above. These requirements cannot be compensated for by a high score in another domain.
+
+## How facilitators should use this map
+
+1. Complete a diagnostic before the course and record prior evidence.
+2. Review module artefacts against the assessment framework.
+3. Give targeted remediation where evidence does not meet the expected level.
+4. Require an individual explanation of team outputs.
+5. Record evidence references and reviewer feedback without storing sensitive case data in routine learner trackers.
