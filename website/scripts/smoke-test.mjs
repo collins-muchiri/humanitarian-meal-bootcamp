@@ -12,12 +12,23 @@ const course = JSON.parse(read("website/data/course-content.json"));
 
 assert.match(html, /id="main-content"/, "Main landmark is present");
 assert.match(html, /id="page-data-lab"/, "Data laboratory page is present");
-assert.match(html, /id="page-curriculum"/, "Curriculum page is present");
+assert.match(html, /id="page-curriculum"/, "20-day intensive page is present");
+assert.match(html, /id="page-programme"/, "Full curriculum page is present");
+assert.match(html, /id="page-projects"/, "Portfolio projects page is present");
+assert.match(js, /function renderModules/, "Module catalogue renderer is present");
+assert.match(js, /function renderPortfolioProjects/, "Portfolio project renderer is present");
 assert.match(html, /id="page-decisions"/, "Decision centre is present");
 assert.ok(existsSync(join(root, "website/assets/css/styles.css")), "Stylesheet exists");
 assert.ok(existsSync(join(root, "website/assets/js/app.js")), "Application script exists");
 
-assert.equal(course.weeks.length, 4, "Four programme weeks are defined");
+assert.equal(course.weeks.length, 4, "Four intensive programme weeks are defined");
+assert.equal(course.modules.length, 15, "Fifteen progressive modules are defined");
+assert.equal(course.modules.reduce((sum,module) => sum + module.lessons.length, 0), 60, "Sixty module lessons are defined");
+assert.equal(course.pathways.length, 4, "Four learner pathways are defined");
+assert.equal(course.portfolioProjects.length, 7, "Seven portfolio projects are defined");
+assert.equal(course.modules.reduce((sum,module) => sum + module.hours, 0), 204, "Module learning hours total 204");
+assert.equal(course.portfolioProjects.reduce((sum,project) => sum + project.hours, 0), 36, "Portfolio hours total 36");
+assert.equal(course.meta.hours, 240, "Full curriculum workload is 240 hours");
 assert.equal(course.days.length, 20, "Twenty daily missions are defined");
 assert.equal(course.guides.length, 10, "Ten decision guides are defined");
 assert.equal(course.examples.length, 8, "Eight worked examples are defined");
@@ -93,10 +104,11 @@ assert.match(js, /new Blob/, "Data export is implemented");
 assert.match(css, /prefers-reduced-motion/, "Reduced motion preference is supported");
 assert.match(css, /max-width: 620px/, "Mobile responsive layout is present");
 
-const scanned = [html, css, js, read("website/data/course-content.json")].join("\n");
+const scanned = [html, css, js, read("website/data/course-content.json"), read("curriculum/MASTER_CURRICULUM.md"), read("curriculum/LEARNING_PATHWAYS.md"), read("curriculum/PORTFOLIO_PROJECTS.md"), read("curriculum/ASSESSMENT_FRAMEWORK.md")].join("\n");
 assert.doesNotMatch(scanned, /[\u2010-\u2015\u2212]/, "Site source has no typographic dash characters");
 
 console.log("Website smoke test passed.");
-console.log("Verified: 4 weeks, 20 days, 10 decision guides, 8 worked examples, 10 quiz questions.");
+console.log("Verified: 15 modules, 60 lessons, 4 pathways, 7 projects, 240 learning hours and the retained 4-week / 20-day intensive.");
+console.log("Verified: 10 decision guides, 8 worked examples and 10 knowledge check questions.");
 console.log("Verified datasets: baseline 180, raw PDM 123 / 120 unique, analysis PDM 120, visits 90, feedback 65.");
 console.log("Verified results: satisfaction 63 / 110, visits 28 / 26 / 36, feedback 37 / 14 / 8 / 6.");

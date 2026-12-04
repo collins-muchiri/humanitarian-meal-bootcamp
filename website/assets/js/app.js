@@ -11,6 +11,7 @@
   };
   const PROGRESS_KEY = "mealFieldLabProgressV1";
   const QUIZ_KEY = "mealFieldLabQuizV1";
+  const MODULE_PROGRESS_KEY = "mealFieldLabModuleProgressV1";
   const $ = (selector, root = document) => root.querySelector(selector);
   const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
   const escapeHTML = (value) => String(value ?? "").replace(/[&<>"']/g, (char) => ({
@@ -23,6 +24,7 @@
   let activeQuizIndex = 0;
   let quizAnswers = loadQuiz();
   let quizChecked = {};
+  let moduleProgress = loadModuleProgress();
   let toastTimer = null;
 
   function loadProgress() {
@@ -51,6 +53,17 @@
     try { localStorage.setItem(QUIZ_KEY, JSON.stringify(quizAnswers)); } catch {}
   }
 
+  function loadModuleProgress() {
+    try {
+      const parsed = JSON.parse(localStorage.getItem(MODULE_PROGRESS_KEY) || "[]");
+      return Array.isArray(parsed) ? parsed.filter(id => typeof id === "string" && /^M(0[1-9]|1[0-5])$/.test(id)) : [];
+    } catch { return []; }
+  }
+
+  function saveModuleProgress() {
+    try { localStorage.setItem(MODULE_PROGRESS_KEY, JSON.stringify(moduleProgress)); } catch {}
+  }
+
   function showToast(message) {
     const toast = $("#toast");
     if (!toast) return;
@@ -63,7 +76,9 @@
   function setPage(pageName) {
     const pageTitles = {
       overview: "Course overview",
-      curriculum: "20 day curriculum",
+      programme: "Full curriculum",
+      curriculum: "20 day intensive",
+      projects: "Portfolio projects",
       decisions: "Decision centre",
       "data-lab": "MEAL data laboratory",
       examples: "Worked examples",
@@ -89,6 +104,91 @@
     $("#overview-progress-value").textContent = percent + "%";
     $("#overview-progress-count").textContent = progress.length + " of 20 days completed";
     $("#overview-progress-bar").style.width = percent + "%";
+  }
+
+
+  function renderLearningPathways() {
+    const host = $("#pathway-grid");
+    if (!host) return;
+    host.innerHTML = content.pathways.map(pathway => `
+      <article class="pathway-card">
+        <span class="module-code">${escapeHTML(pathway.id.toUpperCase())} PATHWAY</span>
+        <h3>${escapeHTML(pathway.title)}</h3>
+        <p>${escapeHTML(pathway.audience)}</p>
+        <p class="pathway-pace">${escapeHTML(pathway.pace)}</p>
+        <p><strong>Entry:</strong> ${escapeHTML(pathway.entry)}</p>
+        <p class="pathway-sequence"><strong>Sequence:</strong> ${escapeHTML(pathway.sequence)}</p>
+        <p><strong>Completion:</strong> ${escapeHTML(pathway.completion)}</p>
+      </article>`).join("");
+  }
+
+  function renderModuleProgress() {
+    const total = content.modules.length;
+    const completed = moduleProgress.length;
+    const percent = total ? Math.round(completed / total * 100) : 0;
+    const count = $("#module-progress-count");
+    const value = $("#module-progress-value");
+    const bar = $("#module-progress-bar");
+    if (count) count.textContent = completed + " of " + total + " modules completed";
+    if (value) value.textContent = percent + "%";
+    if (bar) bar.style.width = percent + "%";
+  }
+
+  function renderModules(level = "all", search = "") {
+    const query = search.trim().toLowerCase();
+    const filtered = content.modules.filter(module => {
+      const levelMatch = level === "all" || module.level === level;
+      const searchText = [module.id,module.title,module.summary,module.levelLabel,...module.outcomes,...module.frameworks,...module.tools,...module.lessons.flatMap(lesson => [lesson.title,lesson.focus,lesson.practice,lesson.evidence])].join(" ").toLowerCase();
+      return levelMatch && (!query || searchText.includes(query));
+    });
+    const host = $("#module-grid");
+    if (!filtered.length) {
+      host.innerHTML = '<div class="panel empty-state"><strong>No matching modules</strong><p>Try another search phrase or select all levels.</p></div>';
+      return;
+    }
+    host.innerHTML = filtered.map(module => `
+      <article class="module-card ${moduleProgress.includes(module.id) ? "completed" : ""}">
+        <div class="module-card-top"><span class="module-code">${escapeHTML(module.id)}</span><span class="module-level">${escapeHTML(module.levelLabel)}</span></div>
+        <h3>${escapeHTML(module.title)}</h3>
+        <p>${escapeHTML(module.summary)}</p>
+        <div class="module-meta">${escapeHTML(String(module.hours))} learning hours · ${escapeHTML(module.prerequisites)}</div>
+        <strong class="module-meta">Learning outcomes</strong>
+        <ul class="module-outcomes">${module.outcomes.map(item => `<li>${escapeHTML(item)}</li>`).join("")}</ul>
+        <details>
+          <summary>Explore ${module.lessons.length} lessons, practice tasks and evidence</summary>
+          ${module.lessons.map((lesson,index) => `<div class="module-lesson"><h4>${escapeHTML(module.id + "." + (index+1) + " " + lesson.title)}</h4><p><strong>Concepts:</strong> ${escapeHTML(lesson.focus)}</p><p><strong>Practice:</strong> ${escapeHTML(lesson.practice)}</p><p><strong>Evidence:</strong> ${escapeHTML(lesson.evidence)}</p></div>`).join("")}
+          <div class="module-lesson"><h4>Module assessment</h4><p>${escapeHTML(module.assessment)}</p></div>
+        </details>
+        <label class="module-complete"><input type="checkbox" data-complete-module="${escapeHTML(module.id)}" ${moduleProgress.includes(module.id) ? "checked" : ""}> Mark module complete after producing and reviewing its evidence</label>
+      </article>`).join("");
+  }
+
+  function setModuleComplete(moduleId, isComplete) {
+    moduleProgress = isComplete
+      ? [...new Set([...moduleProgress,moduleId])].sort()
+      : moduleProgress.filter(id => id !== moduleId);
+    saveModuleProgress();
+    renderModuleProgress();
+    renderModules($("#module-filter .segment.active")?.dataset.level || "all",$("#module-search").value);
+    showToast(isComplete ? moduleId + " marked complete." : moduleId + " marked incomplete.");
+  }
+
+  function renderPortfolioProjects() {
+    const host = $("#project-grid");
+    if (!host) return;
+    host.innerHTML = content.portfolioProjects.map(project => `
+      <article class="project-card">
+        <div class="project-card-top"><span class="project-code">${escapeHTML(project.id)}</span><span class="module-level">${escapeHTML(project.level)}</span></div>
+        <h3>${escapeHTML(project.title)}</h3>
+        <div class="project-meta">${escapeHTML(String(project.hours))} portfolio hours · Modules ${escapeHTML(project.modules.join(", "))}</div>
+        <p>${escapeHTML(project.summary)}</p>
+        <div class="project-question">${escapeHTML(project.question)}</div>
+        <details><summary>View project workflow and deliverables</summary>
+          <h4>Work sequence</h4><ol>${project.tasks.map(task => `<li>${escapeHTML(task)}</li>`).join("")}</ol>
+          <h4>Required deliverables</h4><ul>${project.deliverables.map(item => `<li>${escapeHTML(item)}</li>`).join("")}</ul>
+        </details>
+        <div class="project-assessment"><h4>Assessment focus</h4><p>${escapeHTML(project.assessment)}</p></div>
+      </article>`).join("");
   }
 
   function renderWeekOverview() {
@@ -448,6 +548,17 @@
         event.preventDefault(); event.target.click();
       }
     });
+    $("#module-filter").addEventListener("click",event => {
+      const button = event.target.closest("[data-level]");
+      if (!button) return;
+      $$("#module-filter .segment").forEach(b => b.classList.toggle("active",b === button));
+      renderModules(button.dataset.level,$("#module-search").value);
+    });
+    $("#module-search").addEventListener("input",() => renderModules($("#module-filter .segment.active")?.dataset.level || "all",$("#module-search").value));
+    $("#module-grid").addEventListener("change",event => {
+      const input = event.target.closest("[data-complete-module]");
+      if (input) setModuleComplete(input.dataset.completeModule,input.checked);
+    });
     $("#week-filter").addEventListener("click",event => {
       const button = event.target.closest("[data-week]");
       if (!button) return;
@@ -467,9 +578,18 @@
     $("#global-search").addEventListener("input",event => {
       const q = event.target.value.trim();
       if (!q) return;
-      const dayMatch = content.days.find(day => (day.title + " " + day.focus).toLowerCase().includes(q.toLowerCase()));
-      const guideMatch = content.guides.some(guide => (guide.title + " " + guide.area).toLowerCase().includes(q.toLowerCase()));
-      if (dayMatch) {
+      const normalized = q.toLowerCase();
+      const moduleMatch = content.modules.some(module => (module.title + " " + module.summary + " " + module.lessons.map(lesson => lesson.title).join(" ")).toLowerCase().includes(normalized));
+      const projectMatch = content.portfolioProjects.some(project => (project.title + " " + project.summary).toLowerCase().includes(normalized));
+      const dayMatch = content.days.find(day => (day.title + " " + day.focus).toLowerCase().includes(normalized));
+      const guideMatch = content.guides.some(guide => (guide.title + " " + guide.area).toLowerCase().includes(normalized));
+      if (moduleMatch) {
+        setPage("programme");
+        $("#module-search").value = q;
+        renderModules($("#module-filter .segment.active")?.dataset.level || "all",q);
+      } else if (projectMatch) {
+        setPage("projects");
+      } else if (dayMatch) {
         setPage("curriculum");
         $("#lesson-search").value = q;
         renderLessons("all",q);
@@ -481,8 +601,8 @@
     });
     $("#reset-progress").addEventListener("click",() => {
       if (!window.confirm("Reset this browser's course completion and quiz answers?")) return;
-      progress = []; quizAnswers = {}; quizChecked = {}; activeQuizIndex = 0;
-      saveProgress(); saveQuiz(); renderProgress(); renderLessons(); renderQuiz();
+      progress = []; moduleProgress = []; quizAnswers = {}; quizChecked = {}; activeQuizIndex = 0;
+      saveProgress(); saveModuleProgress(); saveQuiz(); renderProgress(); renderLessons(); renderModules(); renderModuleProgress(); renderQuiz();
       showToast("Local course progress has been reset.");
     });
     $("#dataset-select").addEventListener("change",renderDataset);
@@ -534,6 +654,10 @@
       if (!response.ok) throw new Error("Course content could not be loaded.");
       content = await response.json();
       renderWeekOverview();
+      renderLearningPathways();
+      renderModules();
+      renderModuleProgress();
+      renderPortfolioProjects();
       renderLessons();
       renderGuides();
       renderExamples();
@@ -548,7 +672,7 @@
         $("#data-result").innerHTML = '<p class="result-note">Data files could not be loaded. Check that the website data folder was deployed. ' + escapeHTML(error.message) + '</p>';
       }
       const initialPage = window.location.hash.replace("#","");
-      if (["curriculum","decisions","data-lab","examples","assessment","resources"].includes(initialPage)) setPage(initialPage);
+      if (["programme","curriculum","projects","decisions","data-lab","examples","assessment","resources"].includes(initialPage)) setPage(initialPage);
     } catch (error) {
       document.querySelector("main").innerHTML = '<div class="panel empty-state"><strong>Course could not be loaded</strong><p>' + escapeHTML(error.message) + '</p></div>';
     }

@@ -1,52 +1,42 @@
 # Curriculum Master Index
 
-This index organises the boot camp curriculum into five learning layers so facilitators and participants can find each resource quickly. All simulation content belongs to fictional Project TUMAINI and uses synthetic training records only.
+This repository contains a progressive humanitarian MEAL curriculum for beginner, practitioner and advanced learners, supported by an accelerated 20-day field boot camp and a browser-based learning website.
 
-## How the curriculum is organised
+## Start with the full curriculum
 
-| Layer | Purpose | Where to look |
+| Resource | Purpose |
+|---|---|
+| [Master Curriculum](MASTER_CURRICULUM.md) | 15 modules, 60 lessons, learning objectives, theoretical frameworks and practical assessments |
+| [Learning Pathways](LEARNING_PATHWAYS.md) | Entry diagnostic, beginner, working practitioner, advanced and accelerated routes |
+| [Portfolio Projects](PORTFOLIO_PROJECTS.md) | Seven cumulative humanitarian MEAL projects and required evidence |
+| [Assessment Framework](ASSESSMENT_FRAMEWORK.md) | Competency scale, weightings, rubrics and mandatory safety gates |
+| [Sources and Further Reading](SOURCES_AND_READING.md) | Official standards, evaluation guidance, data responsibility and digital tool references |
+| [Competency Map](COMPETENCY_MAP.md) | Mapping of competencies to modules, projects and the 20-day boot camp |
+
+## Learning architecture
+
+| Level | Modules | Focus |
 |---|---|---|
-| 1. Orientation | Programme purpose, structure, daily rhythm and assessment rules | `00_PROGRAMME_OVERVIEW.md`, `facilitators/FACILITATOR_HANDBOOK.md` |
-| 2. Daily missions | Twenty daily missions with session plans and mission cards | `facilitators/20_DAY_DETAILED_SESSION_PLANS.md`, `facilitators/20_DAILY_MISSION_CARDS.md`, `curriculum/DAY_TASK_BREAKDOWNS.md` |
-| 3. Decision guides | Field-ready decision support tools | `curriculum/DECISION_GUIDES.md` |
-| 4. Real-world anchors | Humanitarian standards, public data sources and localised scenarios | `curriculum/REAL_WORLD_CONTEXT.md` |
-| 5. Evidence and assessment | Rubrics, tests, capstone, worked examples and competency tracking | `assessments/`, `curriculum/WORKED_EXAMPLES.md`, `curriculum/COMPETENCY_MAP.md` |
+| Foundation | M01-M04 | Humanitarian action, programme logic, needs assessment, participation, inclusion and ethics |
+| Practitioner | M05-M11 | Indicator architecture, MEAL planning, monitoring, digital tools, DQA, analysis, reporting and feedback |
+| Advanced | M12-M15 | Evaluation, causal reasoning, adaptive learning, complex contexts, leadership and responsible innovation |
 
-## Four-week journey
+The recommended full route is 240 hours: 204 module learning hours and 36 portfolio/capstone hours. A typical part-time learner may complete it over approximately 24 weeks. Duration should be adjusted to prior learning, language, accessibility and facilitator support.
 
-| Week | Days | Focus | Week output |
-|---|---|---|---|
-| 1. Design the response | 1 to 5 | Context, needs, participation and programme logic | Needs assessment pack, stakeholder plan, theory of change and logframe |
-| 2. Build the system | 6 to 10 | Indicators, MEAL plan, tools and field readiness | Indicator register, MEAL plan, tested Kobo form and deployment pack |
-| 3. Operate the system | 11 to 15 | Data quality, analysis, reporting and accountability | Clean analysis copy, DQA report, dashboard, feedback mechanism and action tracker |
-| 4. Evaluate and improve | 16 to 20 | Evaluation, learning and integration | Evaluation pack, learning brief, management response and capstone portfolio |
+## Accelerated Project TUMAINI boot camp
 
-## Prerequisite chain
+The existing four-week, 20-day programme remains available as an approximately 110-hour intensive route. It includes the [Programme Overview](../00_PROGRAMME_OVERVIEW.md), [Facilitator Handbook](../facilitators/FACILITATOR_HANDBOOK.md), [20 Day Session Plans](../facilitators/20_DAY_DETAILED_SESSION_PLANS.md), [20 Daily Mission Cards](../facilitators/20_DAILY_MISSION_CARDS.md), [Participant Handbook](../participants/PARTICIPANT_HANDBOOK.md), [Day Task Breakdowns](DAY_TASK_BREAKDOWNS.md), [Decision Guides](DECISION_GUIDES.md) and [Worked Examples](WORKED_EXAMPLES.md).
 
-Each day consumes outputs from earlier days. Facilitators should confirm that the prerequisite product exists before starting a mission.
+The intensive is a compressed practical route. It does not provide the full depth of advanced evaluation, leadership, localisation and innovation modules.
 
-Day 01 context brief and responsibility matrix feeds Day 02 standards checklist, then Day 03 assessment plan, Day 04 stakeholder register, Day 05 theory of change and logframe, Day 06 indicator register, Day 07 MEAL plan, Day 08 household tool and KII guide, Day 09 tested Kobo form, Day 10 deployment pack, Day 11 analysis copy and DQA report, Day 12 analysis report, Day 13 dashboard, Day 14 feedback mechanism, Day 15 adaptive management review, Day 16 evaluation ToR and matrix, Day 17 methodology and sampling plan, Day 18 evaluation report draft, Day 19 learning brief and management response, and Day 20 integrated portfolio.
+## Project TUMAINI simulation
 
-## Simulation community labels
+Project TUMAINI is a fictional 12-week flood response targeting 600 households across three fictional communities. All committed data are synthetic. The raw PDM export remains unchanged; its analysis copy contains documented provisional or unresolved items. Read the [DQA notes](../tools/data/POST_DISTRIBUTION_MONITORING_DQA_NOTES.md) and [DQA log](../tools/data/post_distribution_monitoring_dqa_log.csv) before analysis.
 
-The datasets use Maji A, Kijani B and Riverbend C as canonical community labels. The PDM raw file contains one variant, River Bend, which should be normalised only in a documented analysis copy after checking the household record. Other PDM versus baseline community differences require investigation and must not be automatically overwritten.
+## Website
 
-## Using the curriculum with the interactive course website
+Open the [live MEAL Field Lab](https://collins-muchiri.github.io/humanitarian-meal-bootcamp/). The website presents the full module catalogue, learner routes, portfolio projects and the existing 20-day boot camp. It retains the data laboratory, decision guides, worked examples, knowledge check and local browser progress tracking.
 
-The [live interactive website](https://collins-muchiri.github.io/humanitarian-meal-bootcamp/) in the `website/` directory is a companion for self-paced preparation and revision. It provides:
+## Professional safeguards
 
-1. Course dashboard with the four-week journey and local progress.
-2. Daily lessons linked to the session plans, missions and deliverables.
-3. Decision guide practice with scenario-based choices.
-4. Data lab using the committed synthetic CSV records.
-5. Worked examples with visible calculations and limitations.
-6. Knowledge checks and competency self-assessment.
-7. Resource library for handbooks, templates and official references.
-
-Browser-only progress and quiz tracking remain local to the participant's device. The site does not collect beneficiary data or transmit individual learner progress to an external service. See [website setup and maintenance](../website/README.md).
-
-## Version notes
-
-- v1.0: Original 20-day programme package.
-- v1.1: Added the curriculum guidebook layer: day task breakdowns, decision guides, real-world context, competency map, worked examples and glossary. Added synthetic dataset checks and direct links to official humanitarian standards and data sources.
-- v1.2: Added the interactive course website with daily lessons, decision tools, browser-based data lab, worked examples, quiz and local progress tracking.
+Use synthetic training data only. Do not include beneficiary identifiers or sensitive case details in course artefacts. Keep safeguarding and protection referrals in the authorised restricted system. Apply data minimisation, access control, retention and secure sharing. Preserve raw datasets and document material transformations. Do not overstate representativeness or causality. Localise current standards, legal requirements, targets, referral pathways and organisational policy before operational use.

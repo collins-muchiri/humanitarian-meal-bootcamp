@@ -1,23 +1,60 @@
 # Programme Overview
 
-## Humanitarian MEAL Field Practitioners Boot Camp
+## Comprehensive Humanitarian MEAL Curriculum
 
-A four-week, 20-day practical training programme. The proposed cohort is 20 to 25 participants, working in teams of four to five. The guided learning design provides approximately 110 hours of activities and practice.
+The full curriculum provides a progressive route from beginner to advanced humanitarian MEAL practice. It contains 15 modules across three levels, 60 structured lessons and seven cumulative portfolio projects.
+
+| Design element | Full programme |
+|---|---|
+| Learning time | 204 module hours plus 36 portfolio hours |
+| Total workload | 240 hours |
+| Typical duration | Approximately 24 weeks part time |
+| Levels | Foundation, Practitioner and Advanced |
+| Modules and lessons | 15 modules and 60 lessons |
+| Portfolio | Seven projects culminating in an integrated capstone |
+| Delivery | Self-paced, facilitated, online, in-person or hybrid |
+
+Read the [Master Curriculum](curriculum/MASTER_CURRICULUM.md), [Learning Pathways](curriculum/LEARNING_PATHWAYS.md), [Portfolio Projects](curriculum/PORTFOLIO_PROJECTS.md) and [Assessment Framework](curriculum/ASSESSMENT_FRAMEWORK.md).
 
 ## Overall objective
 
-Develop the ability to design, implement, manage and improve a humanitarian MEAL system using reliable evidence, community participation, ethical information management and practical decision support.
+Develop practitioners who can design, operate, evaluate and improve humanitarian programmes using credible evidence, meaningful participation, ethical information management and practical decision support.
 
-## Programme sequence
+## Three learning levels
 
-| Week | Theme | Main products |
+| Level | Modules | Main capability |
 |---|---|---|
-| 1 | Design the response | Context analysis, needs assessment, stakeholder map, theory of change and logical framework |
-| 2 | Build the system | Indicator reference sheets, MEAL plan, KoboToolbox form and fieldwork protocols |
-| 3 | Operate the system | Documented analysis copy, DQA report, analysis, dashboard, feedback mechanism and action tracker |
-| 4 | Evaluate and improve | Evaluation ToR, matrix, report, learning brief, management response and capstone |
+| Foundation | M01-M04 | Explain humanitarian MEAL, programme logic, assessment, participation, inclusion and safe data practice |
+| Practitioner | M05-M11 | Independently design and operate measurement, monitoring, digital collection, DQA, analysis, reporting and feedback systems |
+| Advanced | M12-M15 | Lead evaluations, causal reasoning, adaptive learning, complex context methods, MEAL strategy and responsible innovation |
 
-## Daily delivery rhythm
+## Seven portfolio projects
+
+1. Rapid Needs Assessment and Context Pack.
+2. Integrated Programme Logic and MEAL Architecture.
+3. Field-Ready Digital Data Collection System.
+4. Data Quality and Decision-Ready Insight Product.
+5. Accountability and Community Feedback System Design.
+6. Humanitarian Evaluation and Learning Study.
+7. Integrated Humanitarian MEAL Leadership Capstone.
+
+## Accelerated 20-day boot camp
+
+The established Project TUMAINI boot camp remains as a facilitated intensive option: four weeks, 20 working days and approximately 110 hours. It provides practical programme design, system setup, monitoring, data quality, accountability, evaluation and learning.
+
+It is not equivalent to the full 240-hour pathway. Learners who complete it and want advanced competence should continue with M12-M15, deeper evaluation and causal reasoning, and the advanced capstone.
+
+## Project TUMAINI simulation
+
+Project TUMAINI is a fictional 12-week flood response with a planned target of 600 households across three fictional communities. All training data are synthetic.
+
+## Assessment and completion
+
+Assessment combines knowledge checks, individual portfolio artefacts, applied projects, field and analysis simulations, peer review and capstone defence. Use the four-level competency scale in the [Assessment Framework](curriculum/ASSESSMENT_FRAMEWORK.md).
+
+Ethics, consent, safeguarding awareness, safe referral boundaries and data responsibility are mandatory gates. A high aggregate score cannot compensate for unsafe practice.
+
+## Daily practice in the accelerated route
 
 | Time | Activity |
 |---|---|
@@ -31,22 +68,8 @@ Develop the ability to design, implement, manage and improve a humanitarian MEAL
 | 14:45 to 15:15 | Peer review |
 | 15:15 to 15:30 | Reflection and close |
 
-## Competencies
-
-Participants practise needs assessment, programme logic, indicator development, monitoring design, digital data collection, data quality assurance, quantitative and qualitative analysis, accountability systems, evaluation, learning facilitation and evidence-based management.
-
-## Assessment
-
-Daily individual tasks and portfolio: 30%. Group project portfolio: 25%. Field simulations: 15%. Accountability, safeguarding and data ethics: 15%. Final capstone: 15%.
-
-Recommended graduation requirements are an overall score of at least 70%, at least 90% attendance, completion of critical individual tasks, and successful completion or remediation of mandatory ethics and safeguarding assessments.
-
-## Simulation
-
-Project TUMAINI is a fictional 12-week flood response supporting 600 households across three fictional communities. All training data is synthetic.
-
 ## Professional safeguards
 
-Use synthetic training data only. Apply data minimisation, consent, access controls and documented retention rules. Keep sensitive safeguarding disclosures out of routine MEAL trackers. Follow the organisation's approved referral pathway. Preserve raw datasets and document corrections. Report uncertainty and limitations honestly.
+Use synthetic training data only. Apply data minimisation, consent, access controls and documented retention rules. Keep sensitive safeguarding disclosures out of routine MEAL trackers. Follow the organisation's approved referral pathway. Preserve raw datasets and document corrections. Report uncertainty and limitations honestly. Localise standards, targets, referral procedures, retention periods and legal requirements before operational use.
 
-This programme is a learning resource. It does not replace local legal advice, organisational policy, technical review or specialist safeguarding procedures.
+This programme is a learning resource. It is not an accredited qualification and does not replace organisational policy, local legal requirements, technical review or specialist safeguarding procedures.

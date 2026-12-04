@@ -1,6 +1,6 @@
 # Humanitarian MEAL Boot Camp
 
-A practical 20-day implementation programme for Monitoring, Evaluation, Accountability and Learning (MEAL) in humanitarian projects.
+A progressive 15-module curriculum for Monitoring, Evaluation, Accountability and Learning (MEAL), from beginner foundations to advanced humanitarian practice, with an accelerated 20-day field boot camp.
 
 **Open the live interactive course website:** [MEAL Field Lab](https://collins-muchiri.github.io/humanitarian-meal-bootcamp/)
 
@@ -10,13 +10,13 @@ Participants work as a MEAL unit supporting the fictional Project TUMAINI flood 
 
 | Item | Design |
 |---|---|
-| Duration | 4 weeks, 20 working days |
-| Learning time | Approximately 110 hours |
-| Cohort size | 20 to 25 participants |
-| Team size | 4 to 5 participants |
-| Delivery | In person, online or hybrid |
-| Assessment | Daily practical work, simulations, portfolio and capstone |
-| Final outcome | Demonstrated MEAL competencies and a complete project portfolio |
+| Full curriculum | 15 modules and 60 lessons across 3 levels |
+| Full workload | 240 hours: 204 module hours plus 36 portfolio hours |
+| Typical duration | Approximately 24 weeks part time |
+| Accelerated route | 4 weeks, 20 working days and approximately 110 hours |
+| Portfolio | 7 cumulative projects and individual capstone defence |
+| Delivery | Self-paced, in person, online or hybrid |
+| Assessment | Competency-based practical work, simulations, portfolio and capstone |
 
 ## Four-week structure
 
@@ -33,26 +33,26 @@ Project TUMAINI is a fictional 12-week flood response supporting a planned 600 h
 
 ## Start here
 
-1. Read the [Curriculum Master Index](curriculum/00_CURRICULUM_INDEX.md).
-2. Review the [Programme Overview](00_PROGRAMME_OVERVIEW.md).
-3. Facilitators should use the [Facilitator Handbook](facilitators/FACILITATOR_HANDBOOK.md), [20 Day Session Plans](facilitators/20_DAY_DETAILED_SESSION_PLANS.md) and [Implementation Checklist](facilitators/IMPLEMENTATION_CHECKLIST.md).
-4. Participants should use the [Participant Handbook](participants/PARTICIPANT_HANDBOOK.md), [Reflection Journal](participants/DAILY_REFLECTION_JOURNAL.md) and [Portfolio Guide](participants/PORTFOLIO_GUIDE.md).
-5. Run the [20 Daily Mission Cards](facilitators/20_DAILY_MISSION_CARDS.md) in sequence.
-6. Use the [Day Task Breakdowns](curriculum/DAY_TASK_BREAKDOWNS.md) and [Decision Guides](curriculum/DECISION_GUIDES.md) to prepare and justify daily work.
-7. Use the [Real World Context Guide](curriculum/REAL_WORLD_CONTEXT.md) and [Worked Examples](curriculum/WORKED_EXAMPLES.md) for standards, source links and practical analysis.
-8. Complete the [KoboToolbox Exercise](tools/kobo/KOBO_EXERCISE_GUIDE.md) using synthetic submissions only. The [survey](tools/kobo/xlsform_source/survey.csv), [choices](tools/kobo/xlsform_source/choices.csv) and [settings](tools/kobo/xlsform_source/settings.csv) are portable XLSForm source sheets.
-9. Work through the [Data Exercises](tools/data/DATA_EXERCISES.md), [Dataset Guide](tools/data/README_DATASETS.md) and [MEAL Workbook Blueprint](tools/templates/MEAL_WORKBOOK_BLUEPRINT.md).
-10. Use the [Assessment Rubrics](assessments/ASSESSMENT_RUBRICS.md), [Pre and Post Test](assessments/PRE_POST_TEST.md) and [Capstone Assessment](assessments/CAPSTONE_ASSESSMENT.md).
+1. Read the [Curriculum Master Index](curriculum/00_CURRICULUM_INDEX.md) and [Master Curriculum](curriculum/MASTER_CURRICULUM.md).
+2. Choose a route in [Learning Pathways](curriculum/LEARNING_PATHWAYS.md): beginner, working practitioner, advanced or accelerated.
+3. Review the [Programme Overview](00_PROGRAMME_OVERVIEW.md) and [Assessment Framework](curriculum/ASSESSMENT_FRAMEWORK.md).
+4. Facilitators should use the [Facilitator Handbook](facilitators/FACILITATOR_HANDBOOK.md), [20 Day Session Plans](facilitators/20_DAY_DETAILED_SESSION_PLANS.md) and [Implementation Checklist](facilitators/IMPLEMENTATION_CHECKLIST.md).
+5. Participants should use the [Participant Handbook](participants/PARTICIPANT_HANDBOOK.md), [Reflection Journal](participants/DAILY_REFLECTION_JOURNAL.md) and [Portfolio Guide](participants/PORTFOLIO_GUIDE.md).
+6. Run the [20 Daily Mission Cards](facilitators/20_DAILY_MISSION_CARDS.md) in sequence.
+7. Use the [Day Task Breakdowns](curriculum/DAY_TASK_BREAKDOWNS.md) and [Decision Guides](curriculum/DECISION_GUIDES.md) to prepare and justify daily work.
+8. Use the [Real World Context Guide](curriculum/REAL_WORLD_CONTEXT.md) and [Worked Examples](curriculum/WORKED_EXAMPLES.md) for standards, source links and practical analysis.
+9. Complete the [KoboToolbox Exercise](tools/kobo/KOBO_EXERCISE_GUIDE.md) using synthetic submissions only. The [survey](tools/kobo/xlsform_source/survey.csv), [choices](tools/kobo/xlsform_source/choices.csv) and [settings](tools/kobo/xlsform_source/settings.csv) are portable XLSForm source sheets.
+10. Work through the [Data Exercises](tools/data/DATA_EXERCISES.md), [Dataset Guide](tools/data/README_DATASETS.md) and [MEAL Workbook Blueprint](tools/templates/MEAL_WORKBOOK_BLUEPRINT.md).
+11. Use the [Assessment Rubrics](assessments/ASSESSMENT_RUBRICS.md), [Pre and Post Test](assessments/PRE_POST_TEST.md) and [Capstone Assessment](assessments/CAPSTONE_ASSESSMENT.md).
 
 ## Curriculum guidebook
 
-The seven-file curriculum guidebook provides:
-- Master index and navigation.
-- Competency map and glossary.
-- Twenty detailed day task breakdowns.
-- Ten operational decision guides.
-- Real-world context, humanitarian standards and direct reference links.
-- Eight worked examples using the committed synthetic datasets.
+The progressive curriculum adds 15 modules and 60 lessons across Foundation, Practitioner and Advanced levels. The guidebook includes:
+- Master index, learning pathways and competency map.
+- Module-by-module objectives, theoretical frameworks, practical exercises and assessments.
+- Seven cumulative portfolio projects and an assessment framework.
+- Official standards and technical references.
+- Twenty detailed day task breakdowns, ten operational decision guides and eight worked examples using the committed synthetic datasets.
 
 ## Data and DQA resources
 
@@ -62,7 +62,7 @@ The raw PDM export contains 123 rows and 120 unique submission IDs. Three exact 
 
 ## Interactive course website
 
-The interactive course website is in `website/`. It provides daily lessons, searchable decision guides, a browser-based data laboratory, worked examples, knowledge checks and local progress tracking.
+The interactive course website is in `website/`. It provides the complete module catalogue, learner pathways, seven portfolio projects, the accelerated daily missions, searchable decision guides, a browser-based data laboratory, worked examples, knowledge checks and local progress tracking.
 
 - Run locally with `python -m http.server 8000 --directory website` and open `http://localhost:8000`.
 - Read the [website guide](website/README.md) for local setup and maintenance.
