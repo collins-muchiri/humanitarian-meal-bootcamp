@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102b2a">
+  <meta name="description" content="MEAL Mastery chapter {{CHAPTER_ID}}: {{PAGE_TITLE}}.">
+  <title>{{PAGE_TITLE}} | MEAL Mastery</title>
+  <link rel="stylesheet" href="../assets/mastery.css">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+</head>
+<body class="mastery-page">
+  <a class="mastery-skip" href="#mastery-main">Skip to chapter content</a>
+  <div class="mastery-shell">
+    <aside class="mastery-sidebar" aria-label="MEAL Mastery chapter navigation">
+      <a class="mastery-brand" href="index.html">
+        <span class="mastery-brand-mark" aria-hidden="true">M</span>
+        <span><strong>MEAL Mastery</strong><small>From Basics to Masters</small></span>
+      </a>
+      <p class="mastery-side-label">CHAPTERS</p>
+      <nav class="mastery-chapter-nav" aria-label="All chapters">
+        {{SIDEBAR_LINKS}}
+      </nav>
+      <a class="mastery-return" href="../index.html#overview">Return to two-track hub</a>
+    </aside>
+    <div class="mastery-main-column">
+      <header class="mastery-topbar">
+        <div><span class="mastery-eyebrow">MMT SIMULATION</span><span class="mastery-slash"> / </span><span>Chapter {{CHAPTER_ID}}</span></div>
+        <a href="index.html">Track overview</a>
+      </header>
+      <main id="mastery-main" class="mastery-content">
+        <div class="mastery-breadcrumb"><a href="index.html">MEAL Mastery</a><span>/</span><span>Chapter {{CHAPTER_ID}}</span></div>
+        <header class="mastery-chapter-header">
+          <div class="mastery-badges"><span class="mastery-level">{{LEVEL}}</span><span class="mastery-hours">{{HOURS}} learning hours</span><span class="mastery-time">{{READING_MINUTES}} min read</span></div>
+          <h1>{{PAGE_TITLE}}</h1>
+          <p class="mastery-verified">Source verification date recorded in chapter metadata: {{VERIFIED_ON}}</p>
+          <a class="mastery-download" href="{{SOURCE_LINK}}" download>Download Markdown source</a>
+        </header>
+        <div class="mastery-reading-layout">
+          <article class="mastery-article">
+            {{CONTENT}}
+            <nav class="mastery-pagination" aria-label="Chapter navigation">
+              {{PREVIOUS_LINK}}
+              {{NEXT_LINK}}
+            </nav>
+          </article>
+          <aside class="mastery-toc" aria-label="On this page">
+            <p>ON THIS PAGE</p>
+            {{TOC}}
+          </aside>
+        </div>
+      </main>
+      <footer class="mastery-footer"><span>MEAL Mastery is a fictional training simulation.</span><a href="https://github.com/collins-muchiri/humanitarian-meal-bootcamp">Source repository</a></footer>
+    </div>
+  </div>
+</body>
+</html>
