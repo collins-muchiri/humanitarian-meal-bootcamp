@@ -2,7 +2,7 @@
 
 A practical 20-day implementation programme for Monitoring, Evaluation, Accountability and Learning (MEAL) in humanitarian projects.
 
-The boot camp is built around a continuous fictional emergency response simulation. Participants operate as a MEAL team and produce the tools, datasets, workflows and management products used throughout a humanitarian project cycle.
+Participants work as a MEAL unit supporting a continuous fictional emergency response. Each daily mission produces a practical output that becomes part of one integrated MEAL system.
 
 ## Programme at a glance
 
@@ -13,7 +13,7 @@ The boot camp is built around a continuous fictional emergency response simulati
 | Cohort size | 20 to 25 participants |
 | Team size | 4 to 5 participants |
 | Delivery | In person, online or hybrid |
-| Assessment | Daily practical work, simulation, portfolio and capstone |
+| Assessment | Daily practical work, simulations, portfolio and capstone |
 | Final outcome | Demonstrated MEAL competencies and a complete project portfolio |
 
 ## Four-week structure
@@ -27,66 +27,50 @@ The boot camp is built around a continuous fictional emergency response simulati
 
 ## Project simulation
 
-Participants work on Project TUMAINI, a fictional 12-week flood response supporting 600 households across three fictional communities. All training datasets and case details are synthetic.
+Project TUMAINI is a fictional 12-week flood response supporting 600 households across three fictional communities. All training datasets and case details are synthetic.
 
 Team roles rotate across MEAL coordination, field monitoring, data management, accountability, and evaluation and learning.
 
-## Package contents
+## Start here
 
-- Facilitator handbook and detailed daily session plans.
-- Twenty daily mission cards.
-- Participant handbook, reflection journal and portfolio guide.
+1. Read the [programme overview](00_PROGRAMME_OVERVIEW.md).
+2. Review the [Project TUMAINI case study](case_study/PROJECT_TUMAINI_CASE_STUDY.md) and [incident injects](case_study/INCIDENT_INJECTS.md).
+3. Facilitators should use the [facilitator handbook](facilitators/FACILITATOR_HANDBOOK.md), [20-day session plans](facilitators/20_DAY_DETAILED_SESSION_PLANS.md) and [implementation checklist](facilitators/IMPLEMENTATION_CHECKLIST.md).
+4. Participants should use the [participant handbook](participants/PARTICIPANT_HANDBOOK.md), [reflection journal](participants/DAILY_REFLECTION_JOURNAL.md) and [portfolio guide](participants/PORTFOLIO_GUIDE.md).
+5. Run the [20 daily mission cards](facilitators/20_DAILY_MISSION_CARDS.md) in sequence.
+6. Complete the [KoboToolbox exercise](tools/kobo/KOBO_EXERCISE_GUIDE.md) using synthetic submissions only.
+7. Work through the data tasks in [DATA_EXERCISES.md](tools/data/DATA_EXERCISES.md).
+8. Use the [assessment rubrics](assessments/ASSESSMENT_RUBRICS.md), [pre and post test](assessments/PRE_POST_TEST.md) and [capstone assessment](assessments/CAPSTONE_ASSESSMENT.md).
+
+## Repository contents
+
+- Programme overview and full 20-day curriculum.
+- 20 daily mission cards and detailed session plans.
+- Facilitator and participant handbooks.
 - Project TUMAINI case study and incident injects.
-- Excel MEAL implementation toolkit.
-- KoboToolbox XLSForm and exercise guide.
-- Synthetic baseline, post-distribution monitoring, field monitoring and feedback datasets.
-- Needs assessment, logframe, indicator, MEAL plan, DQA, accountability and evaluation templates.
-- Pre and post test, competency tracker, capstone rubric and certificate template.
+- Assessment rubrics, baseline and endline test, capstone scoring guide.
+- Participant portfolio guide and reflection journal.
+- KoboToolbox exercise guide.
+- Synthetic household baseline, PDM, field monitoring and community feedback datasets.
+- Data exercises and quality assurance templates.
+- Community feedback, referral, enumerator and DQA guidance.
+- Reference library for recognised humanitarian and evaluation standards.
 
-## Repository structure
+The full editable package also includes Word handbooks, Excel templates, an XLSForm and a dashboard preview. Use the package ZIP supplied with this project or the publishing script to add those binary assets to this repository.
 
-```text
-humanitarian-meal-bootcamp/
-|-- README.md
-|-- ABOUT.md
-|-- 00_PROGRAMME_OVERVIEW.md
-|-- Humanitarian_MEAL_Facilitator_Handbook.docx
-|-- Humanitarian_MEAL_Participant_Handbook.docx
-|-- 20_Day_Detailed_Session_Plans.docx
-|-- 20_Daily_Mission_Cards.docx
-|-- Certificate_Template.docx
-|-- assessments/
-|-- case_study/
-|-- facilitators/
-|-- participants/
-|-- reference/
-|-- tools/
-|   |-- data/
-|   |-- kobo/
-|   |-- templates/
-|-- scripts/
-```
+## Synthetic data and safeguards
 
-## Getting started
+All records in Project TUMAINI are fictional. They are intended only for training and must not be treated as evidence about a real population.
 
-1. Read [the programme overview](00_PROGRAMME_OVERVIEW.md).
-2. Facilitators should start with the facilitator handbook and implementation checklist.
-3. Participants should read the participant handbook and portfolio guide.
-4. Prepare the Project TUMAINI scenario and synthetic datasets before the first session.
-5. Test the KoboToolbox XLSForm in a dedicated training project.
-6. Use the competency tracker and assessment rubrics throughout the programme.
-
-## Professional safeguards
-
-- Use synthetic training data only.
-- Do not include real beneficiary names, contact details or identifying information in training files.
+- Do not add real beneficiary names, contact details or identifying information.
+- Do not merge synthetic training data with live beneficiary data.
 - Keep sensitive safeguarding cases out of routine MEAL trackers and dashboards.
 - Follow the organisation's authorised safeguarding and referral procedures.
 - Preserve raw datasets and document material corrections.
 - Report uncertainty, data limitations and methodological assumptions honestly.
 - Localise targets, response timeframes, referral pathways, retention periods and legal requirements before operational use.
 
-This training package is a learning resource. It does not replace organisational policies, local legal requirements, technical review or specialist safeguarding procedures.
+This training package does not replace organisational policies, local legal requirements, technical review or specialist safeguarding procedures.
 
 ## Core references
 
@@ -103,5 +87,4 @@ Issues and pull requests are welcome. Do not commit real personal data, credenti
 
 ## Licence
 
-Unless a licence is added, all original training materials remain under the copyright of the repository owner. Third-party standards, datasets, logos and resources remain subject to their respective licences and terms.
-
+Unless a licence is added, original training materials remain under the copyright of the repository owner. Third-party standards, datasets, logos and resources remain subject to their respective licences and terms.
