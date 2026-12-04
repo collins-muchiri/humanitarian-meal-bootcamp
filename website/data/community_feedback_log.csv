@@ -1,0 +1,66 @@
+case_reference,date_received,community,channel,broad_category,priority,status,date_closed,follow_up_required
+TUM-FB-0001,2026-11-23,Kijani B,Help desk,Access barrier,Low,Closed,2026-11-26,Yes
+TUM-FB-0002,2026-11-26,Kijani B,Help desk,Assistance timing,High,Referred through approved pathway,,Yes
+TUM-FB-0003,2026-11-17,Kijani B,Telephone,Service quality,High,Closed,2026-11-20,Yes
+TUM-FB-0004,2026-11-20,Maji A,Help desk,Suggestion,High,Closed,2026-11-25,Yes
+TUM-FB-0005,2026-11-03,Kijani B,Suggestion box,Other routine concern,High,Referred through approved pathway,,Yes
+TUM-FB-0006,2026-11-20,Riverbend C,Partner staff,Assistance timing,Low,Referred through approved pathway,,Yes
+TUM-FB-0007,2026-11-20,Maji A,Suggestion box,Information request,Low,Closed,2026-11-22,Yes
+TUM-FB-0008,2026-11-23,Kijani B,Telephone,Access barrier,High,In progress,,No
+TUM-FB-0009,2026-11-02,Kijani B,Community focal point,Service quality,High,Referred through approved pathway,,No
+TUM-FB-0010,2026-11-30,Maji A,Suggestion box,Eligibility concern,High,In progress,,No
+TUM-FB-0011,2026-11-17,Riverbend C,Suggestion box,Other routine concern,Low,Closed,2026-11-22,No
+TUM-FB-0012,2026-11-25,Maji A,Help desk,Access barrier,Medium,Referred through approved pathway,,Yes
+TUM-FB-0013,2026-11-09,Kijani B,Partner staff,Service quality,High,Closed,2026-11-13,No
+TUM-FB-0014,2026-11-19,Maji A,Community focal point,Suggestion,Low,Closed,2026-11-25,Yes
+TUM-FB-0015,2026-11-04,Kijani B,Community focal point,Assistance timing,Low,Closed,2026-11-06,Yes
+TUM-FB-0016,2026-11-22,Kijani B,Partner staff,Assistance timing,High,Closed,2026-11-24,Yes
+TUM-FB-0017,2026-11-07,Riverbend C,Partner staff,Other routine concern,Low,Closed,2026-11-08,No
+TUM-FB-0018,2026-11-18,Maji A,Community focal point,Access barrier,Medium,Pending response,,Yes
+TUM-FB-0019,2026-11-15,Maji A,Help desk,Eligibility concern,High,Closed,2026-11-18,Yes
+TUM-FB-0020,2026-11-14,Kijani B,Community focal point,Assistance timing,High,Pending response,,Yes
+TUM-FB-0021,2026-11-24,Kijani B,Help desk,Suggestion,Low,Closed,2026-11-30,Yes
+TUM-FB-0022,2026-11-18,Maji A,Telephone,Access barrier,Medium,In progress,,No
+TUM-FB-0023,2026-11-25,Kijani B,Community focal point,Eligibility concern,Medium,Closed,2026-11-30,No
+TUM-FB-0024,2026-11-18,Kijani B,Help desk,Suggestion,Low,Closed,2026-11-20,No
+TUM-FB-0025,2026-11-30,Riverbend C,Help desk,Assistance timing,High,Referred through approved pathway,,No
+TUM-FB-0026,2026-11-26,Kijani B,Suggestion box,Service quality,Medium,Closed,2026-11-27,Yes
+TUM-FB-0027,2026-11-20,Maji A,Suggestion box,Other routine concern,Medium,Closed,2026-11-23,No
+TUM-FB-0028,2026-11-10,Maji A,Telephone,Access barrier,High,In progress,,Yes
+TUM-FB-0029,2026-11-27,Maji A,Suggestion box,Suggestion,Low,In progress,,No
+TUM-FB-0030,2026-11-19,Riverbend C,Telephone,Other routine concern,Low,Closed,2026-11-24,No
+TUM-FB-0031,2026-11-04,Maji A,Telephone,Other routine concern,High,Closed,2026-11-10,No
+TUM-FB-0032,2026-11-02,Kijani B,Suggestion box,Other routine concern,Low,Referred through approved pathway,,No
+TUM-FB-0033,2026-11-07,Maji A,Telephone,Other routine concern,Medium,Closed,2026-11-12,No
+TUM-FB-0034,2026-11-03,Kijani B,Telephone,Suggestion,Medium,In progress,,Yes
+TUM-FB-0035,2026-11-15,Riverbend C,Telephone,Other routine concern,High,Pending response,,Yes
+TUM-FB-0036,2026-11-23,Riverbend C,Partner staff,Suggestion,High,In progress,,Yes
+TUM-FB-0037,2026-11-26,Riverbend C,Telephone,Other routine concern,Medium,Closed,2026-11-27,No
+TUM-FB-0038,2026-11-26,Maji A,Help desk,Eligibility concern,Low,Referred through approved pathway,,No
+TUM-FB-0039,2026-11-18,Maji A,Community focal point,Eligibility concern,High,Closed,2026-11-19,No
+TUM-FB-0040,2026-11-03,Maji A,Help desk,Eligibility concern,Low,Closed,2026-11-06,Yes
+TUM-FB-0041,2026-11-24,Maji A,Telephone,Service quality,High,Closed,2026-11-27,No
+TUM-FB-0042,2026-11-15,Maji A,Telephone,Service quality,Medium,Closed,2026-11-18,No
+TUM-FB-0043,2026-11-23,Maji A,Partner staff,Service quality,Medium,Closed,2026-11-28,Yes
+TUM-FB-0044,2026-11-05,Riverbend C,Community focal point,Information request,Medium,Pending response,,Yes
+TUM-FB-0045,2026-11-07,Maji A,Telephone,Suggestion,Low,Closed,2026-11-11,Yes
+TUM-FB-0046,2026-11-06,Kijani B,Partner staff,Access barrier,High,Referred through approved pathway,,No
+TUM-FB-0047,2026-11-17,Kijani B,Partner staff,Information request,High,Closed,2026-11-18,Yes
+TUM-FB-0048,2026-11-10,Maji A,Help desk,Information request,Low,Referred through approved pathway,,No
+TUM-FB-0049,2026-11-20,Riverbend C,Telephone,Information request,Low,Referred through approved pathway,,No
+TUM-FB-0050,2026-11-24,Kijani B,Help desk,Suggestion,Medium,Closed,2026-11-27,Yes
+TUM-FB-0051,2026-11-16,Kijani B,Partner staff,Eligibility concern,Low,Closed,2026-11-19,Yes
+TUM-FB-0052,2026-11-12,Riverbend C,Community focal point,Access barrier,Low,Pending response,,Yes
+TUM-FB-0053,2026-11-30,Riverbend C,Community focal point,Eligibility concern,Medium,In progress,,Yes
+TUM-FB-0054,2026-11-12,Maji A,Community focal point,Suggestion,Medium,Closed,2026-11-13,No
+TUM-FB-0055,2026-11-25,Riverbend C,Community focal point,Information request,High,Closed,2026-11-26,No
+TUM-FB-0056,2026-11-19,Riverbend C,Help desk,Assistance timing,Medium,Closed,2026-11-20,No
+TUM-FB-0057,2026-11-20,Maji A,Help desk,Suggestion,Low,Closed,2026-11-25,Yes
+TUM-FB-0058,2026-11-03,Riverbend C,Help desk,Other routine concern,Medium,Referred through approved pathway,,Yes
+TUM-FB-0059,2026-11-05,Maji A,Community focal point,Eligibility concern,Medium,Pending response,,Yes
+TUM-FB-0060,2026-12-01,Riverbend C,Partner staff,Access barrier,Medium,Referred through approved pathway,,Yes
+TUM-FB-0061,2026-11-24,Riverbend C,Telephone,Eligibility concern,Medium,Referred through approved pathway,,No
+TUM-FB-0062,2026-11-02,Riverbend C,Telephone,Suggestion,High,Closed,2026-11-04,Yes
+TUM-FB-0063,2026-11-12,Maji A,Telephone,Other routine concern,High,Closed,2026-11-18,Yes
+TUM-FB-0064,2026-11-21,Riverbend C,Telephone,Eligibility concern,Medium,Closed,2026-11-23,No
+TUM-FB-0065,2026-11-26,Maji A,Help desk,Access barrier,High,Closed,2026-11-30,Yes
