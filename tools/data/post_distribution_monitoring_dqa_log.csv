@@ -1,0 +1,9 @@
+issue_id,submission_id,field,raw_value,analysis_copy_value,decision,evidence,approval_status,follow_up
+DQA-001,TUM-PDM-0015,submission_id,duplicate exact row,one canonical row,Remove one exact duplicate from analysis copy,All fields in both rows match,Training rule demonstrated,Retain raw export and record both row positions
+DQA-002,TUM-PDM-0038,submission_id,duplicate exact row,one canonical row,Remove one exact duplicate from analysis copy,All fields in both rows match,Training rule demonstrated,Retain raw export and record both row positions
+DQA-003,TUM-PDM-0089,submission_id,duplicate exact row,one canonical row,Remove one exact duplicate from analysis copy,All fields in both rows match,Training rule demonstrated,Retain raw export and record both row positions
+DQA-004,TUM-PDM-0006,household_size,99,5,Provisional correction in analysis copy only,Baseline register household TUM-BL-0086 records size 5,Pending field verification,Confirm whether household size changed after baseline
+DQA-005,TUM-PDM-0026,community,River Bend,Riverbend C,Normalise label in analysis copy,Approved community label and baseline household TUM-BL-0084 show Riverbend C,Pending source verification,Check for a household move before final geographic reporting
+DQA-006,TUM-PDM-0045,interview_date,2026-19-42,,Retain as missing in analysis copy,No valid date can be inferred from the available CSV fields,Unresolved,Check original form submission metadata or enumerator source record
+DQA-007,TUM-PDM-0013,overall_satisfaction,,,"Do not impute missing response",No source evidence supports a satisfaction category,Unresolved,Retain missing and exclude from satisfaction denominator
+DQA-008,TUM-PDM-0074,knows_feedback_channel,,,"Do not impute missing response",Baseline value is not a valid substitute for a later PDM response,Unresolved,Retain missing and disclose missingness
