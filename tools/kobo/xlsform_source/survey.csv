@@ -1,0 +1,22 @@
+type,name,label,hint,required,relevant,constraint,constraint_message,appearance
+start,start,Start time
+end,end,End time
+today,today,Interview date
+text,enumerator_code,Enumerator code,Use the training code only.,yes
+select_one yes_no,consent,Do you agree to take part in this voluntary training survey?,Participation is voluntary. Refusal will not affect access to assistance or services. Do not enter personal identifiers.,yes
+note,no_consent_note,Thank the respondent and end the interview. Do not continue to household questions.,,,${consent}='no'
+begin_group,household_group,Household monitoring,,,${consent}='yes',,,field-list
+text,household_code,Training household code,Use a fictional code from the exercise. Do not enter a name or contact detail.,yes
+select_one community,community,Which training community is this record for?,,yes
+integer,household_size,How many people usually live in this household?,,yes,,. >= 1 and . <= 20,Enter a number from 1 to 20.
+select_one yes_no,displaced,Is this household currently displaced in the simulation?,,yes
+select_one yes_no,received_assistance,Does the household report receiving the planned assistance?,,yes
+select_one timing,received_on_time,Was the assistance received within the communicated period?,Ask only if the household reports assistance receipt.,yes,${received_assistance}='yes'
+select_one adequacy,assistance_adequacy,How adequate was the assistance for the household's priority needs?,Ask only if the household reports assistance receipt.,yes,${received_assistance}='yes'
+select_one satisfaction,overall_satisfaction,"Overall, how satisfied or dissatisfied is the household with the assistance process?",Do not pressure the respondent to give a positive response.,yes,${received_assistance}='yes'
+select_one yes_no_unsure,knows_feedback_channel,Does the respondent know at least one approved way to provide feedback?,,yes
+select_one channel,preferred_channel,Which channel would the respondent prefer to use?,,yes
+select_one yes_no_unsure,felt_safe,Did the respondent feel safe accessing the assistance process?,Do not ask for details of any sensitive incident in this routine form.,yes
+select_one yes_no,follow_up_requested,Has the respondent asked for routine programme follow-up?,Do not use this item to record safeguarding referrals.,yes
+note,safe_boundary,"If a sensitive safeguarding or protection concern is disclosed, stop routine questioning. Do not investigate or record a detailed narrative. Follow the organisation's authorised pathway."
+end_group,end_household_group
