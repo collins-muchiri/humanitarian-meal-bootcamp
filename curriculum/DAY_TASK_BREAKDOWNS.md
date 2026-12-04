@@ -79,9 +79,9 @@ Session flow:
 Decision points:
 
 - [DP 3.1] Which questions must be answered this week versus can wait for PDM? See decision guide DG-01.
-- [DP 3.2] What can a sample of this size support you in saying? See DG-02 and worked example WE-02.
+- [DP 3.2] What can a sample of this size support you in saying? See DG-02 and document the sampling frame, sample limitations and intended inference. WE-01 is an indicator-denominator example, not a sample-size calculation.
 
-Data and tool touchpoints: tools/data/household_baseline.csv (180 records; fields include household size, female-headed, displaced, disability, water collection time, feedback channel awareness, priority need). Worked example WE-01 (baseline snapshot) provides the classroom answer profile.
+Data and tool touchpoints: tools/data/household_baseline.csv (180 records; fields include household size, female-headed, displaced, disability, water collection time, feedback channel awareness, priority need). Worked example WE-01 demonstrates how to define the unit and denominator when joining baseline and PDM records.
 
 Evidence checklist: assessment plan; draft tools; preliminary findings; reflection entry.
 
@@ -127,7 +127,7 @@ Decision points:
 - [DP 5.1] Which assumption, if false, most weakens the design? (Candidates: markets functional, assistance delivered safely and on time, more than one accessible feedback channel, partner records consistent.)
 - [DP 5.2] Which assumption gets monitored, by which indicator?
 
-Data and tool touchpoints: problem tree template; logframe template; worked example WE-06 (theory of change fragment).
+Data and tool touchpoints: problem tree template; logframe template; the theory of change and logframe template. The worked examples do not provide a separate theory of change model.
 
 Evidence checklist: theory of change; logframe; assumption register; reflection entry.
 
@@ -152,7 +152,7 @@ Session flow:
 Decision points:
 
 - [DP 6.1] Which two accountability indicators make the register even if the donor never asked?
-- [DP 6.2] For the coverage indicator, what exactly is excluded from the denominator? See worked example WE-07.
+- [DP 6.2] For the coverage indicator, what exactly is excluded from the denominator? See worked example WE-01 for denominator and unit-of-analysis discipline.
 
 Data and tool touchpoints: tools/data/household_baseline.csv (feedback awareness field); tools/data/post_distribution_monitoring_raw.csv (satisfaction fields); indicator reference sheet template.
 
@@ -252,7 +252,7 @@ Evidence checklist: enumerator training package; daily report; supervision check
 
 ## Week 3: Operate the system (Days 11 to 15)
 
-Week output: clean dataset, DQA report, analysis, dashboard, feedback mechanism and action tracker.
+Week output: documented analysis copy, DQA report, analysis, dashboard, feedback mechanism and action tracker.
 
 ### Day 11: Data management and DQA
 
@@ -264,18 +264,18 @@ Session flow:
 - 09:20 briefing (40 min): the five DQA dimensions (completeness, validity, consistency, uniqueness, timeliness); cleaning rules; preserve raw, correct the copy.
 - 10:00 guided studio (90 min): profile tools/data/post_distribution_monitoring_raw.csv. The file contains deliberately planted defects: three exact duplicate submissions (TUM-PDM-0015, TUM-PDM-0038, TUM-PDM-0089 each appear twice); one invalid interview date (2026-19-42 on TUM-PDM-0045); one impossible household size (99 on TUM-PDM-0006); two empty mandatory fields (TUM-PDM-0074 knows_feedback_channel; TUM-PDM-0013 overall_satisfaction); one community label variant (River Bend instead of Riverbend C on TUM-PDM-0026); and several households appearing with conflicting community values across submissions (for example TUM-BL-0120 in Maji A and Riverbend C). Teams find, classify and log every defect, then apply DG-04 and DG-05: correct, flag or investigate.
 - 11:45 field simulation (75 min): repair versus re-collect debate. Which defects change a programme decision? Which corrections are defensible without source documents?
-- 13:45 deliverable production (60 min): clean dataset, cleaning log, DQA report.
+- 13:45 deliverable production (60 min): documented analysis copy, cleaning log, unresolved issue register and DQA report.
 - 14:45 peer review (30 min): quality bar: every material correction is traceable and reproducible; the raw file is preserved unchanged.
 - 15:15 reflection and close (15 min).
 
 Decision points:
 
-- [DP 11.1] Exact duplicates: keep which occurrence, and what does the log entry contain? See worked example WE-03.
-- [DP 11.2] Households with conflicting community values: investigate, annotate or correct? What is the rule and who approves? See worked example WE-05.
+- [DP 11.1] Exact duplicates: keep which occurrence, and what does the log entry contain? See worked example WE-02.
+- [DP 11.2] Households with conflicting community values: investigate, annotate or correct? What is the rule and who approves? See worked example WE-03.
 
 Data and tool touchpoints: tools/data/post_distribution_monitoring_raw.csv; tools/data/post_distribution_monitoring_reference.csv (for comparison); tools/templates/DQA_CHECKLIST.md.
 
-Evidence checklist: clean dataset; cleaning log; DQA report; reflection entry.
+Evidence checklist: documented analysis copy; cleaning log; unresolved issue register; DQA report; reflection entry.
 
 ### Day 12: Data analysis
 
@@ -293,10 +293,10 @@ Session flow:
 
 Decision points:
 
-- [DP 12.1] Which values are excluded from each denominator, and why is that defensible? See worked example WE-06.
+- [DP 12.1] Which values are excluded from each denominator, and why is that defensible? See worked example WE-04.
 - [DP 12.2] Which disaggregation is safe to publish at this cell size?
 
-Data and tool touchpoints: clean dataset from Day 11; analysis worksheet; interview excerpts; worked examples WE-06 and WE-08.
+Data and tool touchpoints: DQA-reviewed analysis copy from Day 11; analysis worksheet; interview excerpts; worked examples WE-04 and WE-05.
 
 Evidence checklist: analysis report; triangulation memo; reflection entry.
 
@@ -319,7 +319,7 @@ Decision points:
 - [DP 13.1] Which three panels make the cut, and what is deliberately left off?
 - [DP 13.2] What does the team do with a number that looks alarming but has a tiny denominator? See DG-10.
 
-Data and tool touchpoints: clean dataset; tools/data/field_monitoring_visits.csv; tools/data/community_feedback_log.csv; dashboard template.
+Data and tool touchpoints: DQA-reviewed analysis copy; tools/data/field_monitoring_visits.csv; tools/data/community_feedback_log.csv; dashboard template.
 
 Evidence checklist: dashboard; one-page management note; reflection entry.
 
