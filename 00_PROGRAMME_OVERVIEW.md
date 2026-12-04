@@ -14,7 +14,7 @@ Develop the ability to design, implement, manage and improve a humanitarian MEAL
 |---|---|---|
 | 1 | Design the response | Context analysis, needs assessment, stakeholder map, theory of change and logical framework |
 | 2 | Build the system | Indicator reference sheets, MEAL plan, KoboToolbox form and fieldwork protocols |
-| 3 | Operate the system | Clean dataset, DQA report, analysis, dashboard, feedback mechanism and action tracker |
+| 3 | Operate the system | Documented analysis copy, DQA report, analysis, dashboard, feedback mechanism and action tracker |
 | 4 | Evaluate and improve | Evaluation ToR, matrix, report, learning brief, management response and capstone |
 
 ## Daily delivery rhythm
