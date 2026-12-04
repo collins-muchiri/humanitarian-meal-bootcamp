@@ -1,0 +1,91 @@
+visit_id,community,planned_visit_date,visit_status,programme_component,issues_observed_count,visit_type,action_required
+TUM-VIS-0001,Maji A,2026-11-04,Completed,Cash assistance,2,Spot check,Yes
+TUM-VIS-0002,Kijani B,2026-11-21,Completed,Community engagement,4,Routine,Yes
+TUM-VIS-0003,Riverbend C,2026-11-28,Completed,WASH,1,Follow-up,No
+TUM-VIS-0004,Maji A,2026-11-06,Completed with limitations,Community engagement,1,Follow-up,No
+TUM-VIS-0005,Kijani B,2026-11-01,Not completed,Community engagement,4,Spot check,No
+TUM-VIS-0006,Riverbend C,2026-11-20,Not completed,Community engagement,4,Spot check,No
+TUM-VIS-0007,Maji A,2026-11-05,Not completed,Cash assistance,4,Follow-up,No
+TUM-VIS-0008,Kijani B,2026-11-23,Completed,Cash assistance,3,Spot check,Yes
+TUM-VIS-0009,Riverbend C,2026-11-16,Completed with limitations,Community engagement,3,Routine,Yes
+TUM-VIS-0010,Maji A,2026-11-18,Completed with limitations,Cash assistance,3,Routine,Yes
+TUM-VIS-0011,Kijani B,2026-11-20,Not completed,Cash assistance,2,Routine,No
+TUM-VIS-0012,Riverbend C,2026-11-16,Not completed,Cash assistance,4,Follow-up,No
+TUM-VIS-0013,Maji A,2026-11-13,Completed with limitations,Cash assistance,2,Spot check,Yes
+TUM-VIS-0014,Kijani B,2026-11-07,Not completed,Cash assistance,3,Follow-up,No
+TUM-VIS-0015,Riverbend C,2026-11-01,Completed with limitations,Community engagement,4,Routine,Yes
+TUM-VIS-0016,Maji A,2026-11-14,Not completed,WASH,2,Spot check,Yes
+TUM-VIS-0017,Kijani B,2026-11-02,Completed with limitations,WASH,4,Follow-up,No
+TUM-VIS-0018,Riverbend C,2026-11-15,Not completed,Community engagement,3,Spot check,No
+TUM-VIS-0019,Maji A,2026-11-19,Completed,Cash assistance,3,Spot check,No
+TUM-VIS-0020,Kijani B,2026-11-21,Not completed,Community engagement,4,Follow-up,Yes
+TUM-VIS-0021,Riverbend C,2026-11-22,Completed,WASH,1,Spot check,No
+TUM-VIS-0022,Maji A,2026-11-13,Not completed,WASH,3,Spot check,Yes
+TUM-VIS-0023,Kijani B,2026-11-10,Completed with limitations,WASH,3,Follow-up,Yes
+TUM-VIS-0024,Riverbend C,2026-11-24,Not completed,Community engagement,3,Spot check,Yes
+TUM-VIS-0025,Maji A,2026-11-01,Not completed,WASH,2,Follow-up,Yes
+TUM-VIS-0026,Kijani B,2026-11-21,Completed with limitations,Community engagement,4,Follow-up,No
+TUM-VIS-0027,Riverbend C,2026-11-13,Not completed,Cash assistance,2,Routine,No
+TUM-VIS-0028,Maji A,2026-11-18,Not completed,Cash assistance,3,Spot check,Yes
+TUM-VIS-0029,Kijani B,2026-11-16,Completed,Cash assistance,3,Routine,No
+TUM-VIS-0030,Riverbend C,2026-11-21,Completed with limitations,Cash assistance,3,Routine,No
+TUM-VIS-0031,Maji A,2026-11-12,Completed,Community engagement,4,Spot check,No
+TUM-VIS-0032,Kijani B,2026-11-07,Completed with limitations,Community engagement,2,Spot check,Yes
+TUM-VIS-0033,Riverbend C,2026-11-22,Completed,Cash assistance,2,Spot check,No
+TUM-VIS-0034,Maji A,2026-11-06,Not completed,Community engagement,3,Routine,Yes
+TUM-VIS-0035,Kijani B,2026-11-05,Completed,WASH,4,Spot check,Yes
+TUM-VIS-0036,Riverbend C,2026-11-15,Not completed,Cash assistance,3,Follow-up,No
+TUM-VIS-0037,Maji A,2026-11-28,Completed,Cash assistance,3,Spot check,Yes
+TUM-VIS-0038,Kijani B,2026-11-06,Completed with limitations,Cash assistance,2,Follow-up,No
+TUM-VIS-0039,Riverbend C,2026-11-20,Completed,Community engagement,2,Follow-up,Yes
+TUM-VIS-0040,Maji A,2026-11-05,Completed with limitations,Community engagement,4,Spot check,Yes
+TUM-VIS-0041,Kijani B,2026-11-23,Not completed,WASH,3,Routine,No
+TUM-VIS-0042,Riverbend C,2026-11-02,Not completed,Community engagement,3,Follow-up,No
+TUM-VIS-0043,Maji A,2026-11-05,Not completed,Community engagement,4,Routine,Yes
+TUM-VIS-0044,Kijani B,2026-11-21,Completed with limitations,WASH,3,Spot check,Yes
+TUM-VIS-0045,Riverbend C,2026-11-22,Completed with limitations,Community engagement,3,Follow-up,No
+TUM-VIS-0046,Maji A,2026-11-10,Completed,Cash assistance,4,Follow-up,Yes
+TUM-VIS-0047,Kijani B,2026-11-23,Not completed,WASH,3,Routine,No
+TUM-VIS-0048,Riverbend C,2026-11-22,Not completed,WASH,2,Routine,No
+TUM-VIS-0049,Maji A,2026-11-27,Completed with limitations,Cash assistance,2,Routine,Yes
+TUM-VIS-0050,Kijani B,2026-11-21,Not completed,WASH,3,Spot check,Yes
+TUM-VIS-0051,Riverbend C,2026-11-10,Completed with limitations,WASH,2,Follow-up,No
+TUM-VIS-0052,Maji A,2026-11-05,Completed,WASH,4,Spot check,No
+TUM-VIS-0053,Kijani B,2026-11-28,Completed with limitations,Cash assistance,3,Follow-up,Yes
+TUM-VIS-0054,Riverbend C,2026-11-27,Completed,Cash assistance,2,Follow-up,No
+TUM-VIS-0055,Maji A,2026-11-23,Not completed,Cash assistance,3,Routine,No
+TUM-VIS-0056,Kijani B,2026-11-16,Not completed,Cash assistance,3,Spot check,Yes
+TUM-VIS-0057,Riverbend C,2026-11-15,Completed with limitations,WASH,4,Follow-up,No
+TUM-VIS-0058,Maji A,2026-11-02,Completed,WASH,4,Follow-up,No
+TUM-VIS-0059,Kijani B,2026-11-18,Not completed,WASH,4,Spot check,Yes
+TUM-VIS-0060,Riverbend C,2026-11-26,Not completed,Community engagement,3,Follow-up,No
+TUM-VIS-0061,Maji A,2026-11-14,Completed with limitations,Community engagement,4,Routine,Yes
+TUM-VIS-0062,Kijani B,2026-11-18,Completed with limitations,WASH,3,Spot check,No
+TUM-VIS-0063,Riverbend C,2026-11-23,Not completed,Cash assistance,4,Routine,No
+TUM-VIS-0064,Maji A,2026-11-23,Completed,Cash assistance,2,Follow-up,No
+TUM-VIS-0065,Kijani B,2026-11-21,Completed with limitations,Cash assistance,3,Spot check,Yes
+TUM-VIS-0066,Riverbend C,2026-11-12,Completed with limitations,Cash assistance,3,Spot check,No
+TUM-VIS-0067,Maji A,2026-11-20,Completed,Community engagement,2,Spot check,Yes
+TUM-VIS-0068,Kijani B,2026-11-19,Not completed,Cash assistance,1,Spot check,Yes
+TUM-VIS-0069,Riverbend C,2026-11-03,Completed with limitations,Community engagement,3,Routine,No
+TUM-VIS-0070,Maji A,2026-11-19,Completed with limitations,Community engagement,4,Spot check,No
+TUM-VIS-0071,Kijani B,2026-11-10,Not completed,WASH,3,Spot check,Yes
+TUM-VIS-0072,Riverbend C,2026-11-18,Not completed,WASH,4,Routine,Yes
+TUM-VIS-0073,Maji A,2026-11-22,Completed,Cash assistance,2,Routine,Yes
+TUM-VIS-0074,Kijani B,2026-11-03,Completed,Cash assistance,1,Routine,Yes
+TUM-VIS-0075,Riverbend C,2026-11-26,Completed with limitations,Community engagement,2,Routine,Yes
+TUM-VIS-0076,Maji A,2026-11-07,Not completed,WASH,4,Follow-up,No
+TUM-VIS-0077,Kijani B,2026-11-28,Completed,Cash assistance,4,Spot check,Yes
+TUM-VIS-0078,Riverbend C,2026-11-05,Not completed,WASH,3,Routine,No
+TUM-VIS-0079,Maji A,2026-11-03,Not completed,WASH,3,Follow-up,No
+TUM-VIS-0080,Kijani B,2026-11-24,Completed with limitations,WASH,4,Spot check,No
+TUM-VIS-0081,Riverbend C,2026-11-12,Completed,Community engagement,1,Follow-up,Yes
+TUM-VIS-0082,Maji A,2026-11-05,Completed,Cash assistance,1,Follow-up,Yes
+TUM-VIS-0083,Kijani B,2026-11-12,Completed,WASH,3,Spot check,Yes
+TUM-VIS-0084,Riverbend C,2026-11-11,Not completed,WASH,3,Follow-up,Yes
+TUM-VIS-0085,Maji A,2026-11-02,Not completed,WASH,1,Follow-up,No
+TUM-VIS-0086,Kijani B,2026-11-02,Completed,WASH,2,Routine,Yes
+TUM-VIS-0087,Riverbend C,2026-11-06,Completed,Community engagement,1,Follow-up,No
+TUM-VIS-0088,Maji A,2026-11-02,Completed,Cash assistance,2,Spot check,Yes
+TUM-VIS-0089,Kijani B,2026-11-13,Completed,Community engagement,4,Follow-up,No
+TUM-VIS-0090,Riverbend C,2026-11-24,Not completed,Cash assistance,4,Spot check,No
