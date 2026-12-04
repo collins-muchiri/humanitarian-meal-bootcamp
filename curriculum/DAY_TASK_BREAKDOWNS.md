@@ -1,530 +1,501 @@
 # Day Task Breakdowns
 
-The mission cards state what each day produces. These breakdowns show step by step how a team gets there, with timeboxes that follow the common daily rhythm in 00_PROGRAMME_OVERVIEW.md. Use them for self-paced study, for preparing delivery, and as the detailed layer behind the interactive course website.
+The mission cards state what each team must produce each day. These breakdowns show how to produce it: the input to absorb, the steps to run, the judgement calls to make, the artefact to hand over, and the pitfalls that facilitators will be watching for. Use them for facilitator preparation, for participant catch-up after an absence, and as the source layer behind the interactive website.
 
-How to read each entry:
+Time blocks map to the common daily rhythm: stand-up (09:00 to 09:20), briefing (09:20 to 10:00), guided technical studio (10:00 to 11:30), field or operational simulation (11:45 to 13:00), deliverable production (13:45 to 14:45), peer review (14:45 to 15:15), reflection (15:15 to 15:30).
 
-- Tasks are grouped by the daily rhythm blocks: stand-up (09:00 to 09:20), briefing (09:20 to 10:00), technical studio (10:00 to 11:30), field or operational simulation (11:45 to 13:00), deliverable production (13:45 to 14:45), peer review (14:45 to 15:15), reflection (15:15 to 15:30).
-- Inputs list the exact files, templates and datasets for the day.
-- The decision checkpoint names the real decision the day's evidence supports. This is what turns the curriculum into a working guidebook.
-- Self-check questions reuse the baseline and endline assessment themes.
+## Week 1: Design the response (Days 01 to 05)
 
-## Day 01: Project induction and MEAL roles
+Week output: needs assessment pack, stakeholder plan, theory of change and logframe.
 
-**Mission.** Enter the TUMAINI operations room: understand the response, map its decisions and assign MEAL responsibilities.
+### Day 01: Enter the humanitarian operations room
 
-**By the end you can:** describe the humanitarian project cycle; separate monitoring, evaluation, accountability and learning; build a responsibility matrix.
+**Purpose:** orient the team inside Project TUMAINI and assign MEAL responsibility before any data work starts.
 
-**Inputs:** case_study/PROJECT_TUMAINI_CASE_STUDY.md, role cards, 00_PROGRAMME_OVERVIEW.md.
+**Morning input:** the humanitarian project cycle; what a MEAL unit does and does not do; team roles and rotation plan.
 
-**Tasks:**
+**Mission steps:**
 
-- 09:00 Stand-up: welcome, programme expectations, team formation and role rotation plan.
-- 09:20 Briefing: walk through the TUMAINI case study; fix the day's mission: which decisions need evidence.
-- 10:00 Studio: (1) list ten decisions the TUMAINI team must make during 12 weeks (targeting, transfer values, distribution schedule, feedback channels, WASH hardware, partner tasks); (2) for each decision record what evidence would be needed, from whom and when; (3) build the responsibility matrix with the columns collect, check, interpret, approve and act.
-- 11:45 Simulation: run three decision rounds using role cards. Teams must decide with partial information, then state which missing evidence would have changed the decision.
-- 13:45 Production: finalise the project understanding brief and the MEAL responsibility matrix.
-- 14:45 Peer review: check that responsibilities cover programme teams, partners and affected people, not only MEAL staff.
-- 15:15 Reflection: journal entry; role rotation plan for the week.
+1. Stand-up (20 min): form teams of four to five, assign the five rotating roles, set the day's question: what must we know before week one of distribution?
+2. Briefing (40 min): walk through the Project TUMAINI case study: 600 households, three communities, 12 weeks, cash assistance, WASH support and community engagement, one international NGO plus two local partners.
+3. Guided studio (90 min): (a) list the ten decisions the response will take in the next four weeks (who is eligible, transfer value, distribution schedule, feedback channels, partner division of labour); (b) for each decision, name the evidence that would make it defensible; (c) draft the MEAL responsibility matrix: who collects, checks, interprets, approves and acts for each decision.
+4. Field simulation (75 min): role-play a first coordination meeting. Each team presents its responsibility matrix to a panel playing the project manager and field coordinator; the panel challenges one assignment per team.
+5. Deliverable production (60 min): project understanding brief (one page) and the responsibility matrix.
+6. Peer review (30 min): swap briefs with another team; check that responsibilities cover programme teams, partners and affected people, not only MEAL staff.
+7. Reflection (15 min): journal entry on the debrief question: which decision would be weakened without reliable MEAL evidence?
 
-**Deliverable:** project understanding brief and responsibility matrix.
+**Decision points:** what must be known now versus later; which role rotates to whom; which decisions the matrix does not yet cover.
 
-**Decision checkpoint:** the information needs list becomes the seed for the MEAL plan on Day 07.
+**Output:** project understanding brief and MEAL responsibility matrix.
 
-**Watch out for:** matrices where MEAL staff appear in every column; decisions listed without a named owner.
+**Uses:** case_study/PROJECT_TUMAINI_CASE_STUDY.md; MEAL workbook Mission Tracker sheet.
 
-**Self-check:** what is the difference between monitoring and evaluation in the TUMAINI context? Who in your matrix approves and who acts?
+**Pitfalls:** responsibilities assigned to the whole team rather than named roles; decision lists with no decision owner; matrices that end at the MEAL team's boundary.
 
-## Day 02: Humanitarian standards and accountability
+### Day 02: Humanitarian standards and accountability
 
-**Mission.** Anchor the response in CHS, Sphere, protection, Do No Harm and data responsibility, and separate routine feedback from sensitive disclosures.
+**Purpose:** anchor the response in CHS 2024, Sphere, protection, Do No Harm and data responsibility, and draw the line between routine feedback and sensitive disclosures.
 
-**By the end you can:** link standards to observable practices; classify accountability risks; route disclosures safely.
+**Morning input:** the nine CHS commitments and what each looks like in practice; Sphere minimums for water and shelter; the distinction between accountability commitments and public relations.
 
-**Inputs:** reference/REFERENCE_LIBRARY.md (CHS 2024, Sphere), tools/templates/REFERRAL_ESCALATION_GUIDE.md.
+**Mission steps:**
 
-**Tasks:**
+1. Stand-up (20 min): review the responsibility matrix against the CHS commitments: which commitments does no one own yet?
+2. Briefing (40 min): commitments to observable practices: information sharing, participation, complaints handling, protection mainstreaming, Do No Harm, data responsibility.
+3. Guided studio (90 min): build the standards application table (commitment, observable practice in TUMAINI, evidence source, owner) and draft the accountability risk checklist using the case study risk list (under-represented groups, unclear selection criteria, distrusted complaint channels, data entry problems).
+4. Field simulation (75 min): disclosure sorting drill. Ten fictional case cards: routine feedback, service complaint, information request, protection concern. Teams classify and route each one, then explain what would be written down for each and what would not.
+5. Deliverable production (60 min): standards application table and accountability risk checklist.
+6. Peer review (30 min): each commitment must have an owner, an evidence source and a follow-up action.
+7. Reflection (15 min): how can people influence decisions rather than simply attend consultations?
 
-- 09:00 Stand-up: review the responsibility matrix against standards coverage.
-- 09:20 Briefing: CHS 2024 as the current edition; Sphere minimums used later (15 litres water per person per day, initial sanitation ratios, minimum shelter area); Do No Harm in flood responses.
-- 10:00 Studio: build the standards application table: commitment to observable practice to evidence source to owner. Draft the accountability risk checklist for TUMAINI (selection criteria clarity, access barriers, complaint handling, data protection).
-- 11:45 Simulation: (1) unclear selection criteria scenario: households in Riverbend C complain that neighbours received assistance and they did not; decide the response steps. (2) Disclosure sorting drill: ten fictional case cards; classify routine feedback, service complaint, information request, protection concern; route each.
-- 13:45 Production: finalise the standards application checklist and risk register.
-- 14:45 Peer review: every commitment has an owner, an evidence source and a follow-up action.
-- 15:15 Reflection: which commitment is hardest to evidence in this response and why.
+**Decision points:** which commitments are currently unowned; where the risk checklist needs evidence, not opinion.
 
-**Deliverable:** standards application and accountability risk checklist.
+**Output:** standards application and accountability risk checklist.
 
-**Decision checkpoint:** the risk checklist feeds inclusion planning on Day 04 and the SOP on Day 14.
+**Uses:** reference/REFERENCE_LIBRARY.md; inject context from case_study/INCIDENT_INJECTS.md.
 
-**Watch out for:** treating standards as compliance posters; marking safeguarding risks as unlikely; promising confidentiality during referrals.
+**Pitfalls:** treating standards as posters; checklist entries that restate the commitment instead of naming an observable practice.
 
-**Self-check:** which three broad themes do the CHS commitments cover? Which disclosures must never enter a routine tracker or dashboard?
+### Day 03: Conduct a needs assessment
 
-## Day 03: Needs assessment
+**Purpose:** translate decisions into assessment questions and pick methods and samples that can actually answer them.
 
-**Mission.** Translate decisions into assessment questions and choose fit-for-purpose methods and samples.
+**Morning input:** from decisions to questions to methods; quantitative versus qualitative logic; sampling basics and bias.
 
-**By the end you can:** build a decision question matrix; defend a sample; run a structured FGD or KII.
+**Mission steps:**
 
-**Inputs:** tools/data/household_baseline.csv, sampling worksheet, KII and FGD role cards.
+1. Stand-up (20 min): what did Day 02 change about what we must learn?
+2. Briefing (40 min): assessment purpose, question matrix, sampling worksheet, KII and FGD roles.
+3. Guided studio (90 min): (a) build the decision question matrix: question, decision it informs, method, sample, analysis plan; (b) profile household_baseline.csv: 179 registered households, priority needs (cash 46, health 37, shelter 35, safe water 34, livelihoods 28), displaced households 110 of 179 (61 percent), female-headed 99 of 179 (55 percent), water collection over 60 minutes for 36 households; (c) draft the assessment plan and tools; (d) write preliminary findings from the baseline profile, with limitations.
+4. Field simulation (75 min): run one mock FGD and one mock KII with role cards; observer scores leading questions, consent gaps and exclusion.
+5. Deliverable production (60 min): assessment plan, draft tools, preliminary findings note.
+6. Peer review (30 min): every question has purpose, source, method and analysis plan.
+7. Reflection (15 min): what can the proposed sample actually support you in saying?
 
-**Tasks:**
+**Decision points:** how many households per community; what the sample can and cannot claim; which questions need qualitative rather than quantitative answers.
 
-- 09:00 Stand-up: what did Day 02 change about what we must learn?
-- 09:20 Briefing: from decisions to questions to methods; the assessment lifecycle; bias, consent and inclusion.
-- 10:00 Studio: (1) decision question matrix: question, decision it informs, method, sample, analysis plan; (2) method comparison: quantitative survey versus FGD versus KII versus secondary data; (3) secondary profiling of household_baseline.csv: priority needs by community, water collection time bands, displaced and female-headed shares; record what this pre-existing file can and cannot answer.
-- 11:45 Simulation: Inject 1 lands mid-exercise: community priorities shift towards water access; teams revise questions and re-weight methods. Mock FGD and KII with role cards; observer records leading prompts, consent gaps and exclusion.
-- 13:45 Production: assessment plan, draft tools, preliminary findings note from the baseline profile.
-- 14:45 Peer review: every question has purpose, source, method and analysis plan; state what the sample can support.
-- 15:15 Reflection: what can and cannot be said from the planned sample.
+**Output:** needs assessment plan, tools and preliminary findings.
 
-**Deliverable:** assessment plan, draft tools and preliminary findings.
+**Uses:** tools/data/household_baseline.csv; sampling worksheet.
 
-**Decision checkpoint:** the decision question matrix feeds the theory of change (Day 05) and indicator selection (Day 06).
+**Pitfalls:** questions with no decision behind them; percentages reported from tiny cells; consent language missing from tools.
 
-**Watch out for:** questions no decision needs; samples too small to disaggregate; leading FGD questions.
+### Day 04: Stakeholder mapping and participation
 
-**Self-check:** what can 40 households per community support you in saying? Which finding would push you toward a qualitative follow-up?
+**Purpose:** map power, access and under-representation, then design engagement that closes the loop.
 
-## Day 04: Stakeholder analysis and participation
+**Morning input:** power and interest analysis; participation standards; feedback loops and closing the circle.
 
-**Mission.** Map power, interest, access barriers and under-represented groups, then design engagement that closes the loop.
+**Mission steps:**
 
-**By the end you can:** build a stakeholder register; design an engagement plan; identify inclusion risks.
+1. Stand-up (20 min): who did the assessment plan forget?
+2. Briefing (40 min): stakeholder categories in TUMAINI (community leadership, women's groups, displaced households, people with disabilities, partners, local authorities).
+3. Guided studio (90 min): (a) build the stakeholder register: interest, influence, position, risk, engagement action, owner; (b) draft the engagement plan with channels, frequency and responsible roles; (c) design the loop: how participants hear what changed.
+4. Field simulation (75 min): role-based consultation with an access barrier injected mid-session (venue unreachable for part of the community); teams revise the engagement plan live and record what changed.
+5. Deliverable production (60 min): stakeholder register, engagement plan, inclusion risk register.
+6. Peer review (30 min): the plan explains how feedback returns to participants.
+7. Reflection (15 min): whose influence remains limited and what will the team do about it?
 
-**Inputs:** stakeholder cards, influence matrix, accessibility scenario.
+**Decision points:** which groups get which channel; what the fallback is when a channel fails.
 
-**Tasks:**
+**Output:** stakeholder register, engagement plan, inclusion risk register.
 
-- 09:00 Stand-up: which stakeholders did Day 03 miss?
-- 09:20 Briefing: power and interest analysis; participation standards; feedback loops.
-- 10:00 Studio: stakeholder register (group, interest, influence, position, risk, engagement action, owner); engagement plan with channels, frequency and responsible roles; feedback loop design: what participants get back, in which form and when.
-- 11:45 Simulation: role-based community consultation; a venue and communication barrier is introduced mid-session; teams revise the engagement plan live.
-- 13:45 Production: register, engagement plan, inclusion risk register.
-- 14:45 Peer review: the plan explains how feedback returns to participants.
-- 15:15 Reflection: whose influence remains limited and what the team will do about it.
+**Uses:** stakeholder cards; influence matrix.
 
-**Deliverable:** stakeholder register, engagement plan and inclusion risk register.
+**Pitfalls:** mapping stakeholders without access barriers; consultation with no return loop.
 
-**Decision checkpoint:** engagement channels feed consent language (Day 08) and the channel map (Day 14).
+### Day 05: Build the theory of change and logframe
 
-**Watch out for:** mapping stakeholders without access barriers; consultation without closing the loop.
+**Purpose:** produce a coherent results chain with tested assumptions, ready to carry indicators.
 
-**Self-check:** which group in TUMAINI is least likely to reach a suggestion box, and what alternative would you add?
+**Morning input:** problem and objective trees; results chains; assumptions versus risks; unintended effects.
 
-## Day 05: Theory of change and logframe
+**Mission steps:**
 
-**Mission.** Build a coherent results chain from problem analysis, with tested assumptions and risks.
+1. Stand-up (20 min): which finding from Day 03 reshapes the problem tree?
+2. Briefing (40 min): TUMAINI intent: cash for basic needs, safer water and hygiene, participation and safe feedback, monitoring to catch access barriers.
+3. Guided studio (90 min): (a) problem tree from the flood context; (b) objective tree; (c) results chain: activities, outputs, outcomes, goal; (d) logframe rows with indicators, means of verification and assumptions.
+4. Field simulation (75 min): stress test: another team attacks the weakest causal links and the assumptions (markets functional, safe delivery, trusted channels, consistent partner records, offline-capable collection).
+5. Deliverable production (60 min): theory of change and logframe, revised after the stress test.
+6. Peer review (30 min): activities, outputs and outcomes are distinct and logically connected.
+7. Reflection (15 min): which assumption would most weaken the design if it proved false?
 
-**By the end you can:** build a problem and objective tree; draft a theory of change; complete a logframe.
+**Decision points:** where the chain is faith rather than evidence; which assumptions get monitored.
 
-**Inputs:** problem tree template, objective tree template, logframe template, Day 03 findings.
+**Output:** theory of change and logframe.
 
-**Tasks:**
+**Uses:** problem tree template; logframe template; worked example WE-06 (theory of change fragment).
 
-- 09:00 Stand-up: review assessment findings and stakeholder constraints.
-- 09:20 Briefing: problem analysis to results chain; assumptions versus risks; unintended effects.
-- 10:00 Studio: (1) problem tree for the TUMAINI flood context; (2) objective tree; (3) results chain with causal links; (4) logframe rows: goal, outcome, outputs, activities with indicators, means of verification and assumptions.
-- 11:45 Simulation: stress test: another team attacks the weakest causal links; each assumption is tested against the Day 02 risk checklist.
-- 13:45 Production: theory of change and logical framework.
-- 14:45 Peer review: activities, outputs and outcomes are distinct and logically connected.
-- 15:15 Reflection: which assumption, if false, would most weaken the design.
+**Pitfalls:** activities written as outcomes; assumptions never revisited; indicators invented before the chain exists.
 
-**Deliverable:** theory of change and logframe.
+## Week 2: Build the system (Days 06 to 10)
 
-**Decision checkpoint:** results chain levels decide which indicators belong at each level on Day 06.
+Week output: indicator register, MEAL plan, tested Kobo form, deployment pack.
 
-**Watch out for:** activities written as outcomes; assumptions never revisited after week 1.
+### Day 06: Develop indicators
 
-**Self-check:** name one assumption in your ToC and the evidence that would prove it false.
+**Purpose:** turn the logframe into SMART indicators with reference sheets another officer can compute.
 
-## Day 06: Indicators
+**Morning input:** SMART test; numerator, denominator, unit, source, frequency, baseline, target, disaggregation.
 
-**Mission.** Turn the results chain into SMART indicators with complete reference definitions.
+**Mission steps:**
 
-**By the end you can:** classify indicators by level; write reference sheets another officer can compute.
+1. Stand-up (20 min): which logframe row still lacks a measurable indicator?
+2. Briefing (40 min): classify input, activity, output and outcome indicators; what a reference sheet must contain.
+3. Guided studio (90 min): (a) draft the indicator register (8 to 12 core indicators); (b) complete one reference sheet per indicator; (c) mark the accountability indicators (feedback awareness, satisfaction, safety of access), not only quantity indicators.
+4. Field simulation (75 min): indicator courtroom: another team must compute two of your indicators from the actual dataset columns (baseline knows_feedback_channel; PDM overall_satisfaction) and challenge every ambiguity.
+5. Deliverable production (60 min): indicator register and reference sheets.
+6. Peer review (30 min): another MEAL officer could calculate each indicator consistently.
+7. Reflection (15 min): which indicators measure quality and accountability rather than quantity?
 
-**Inputs:** indicator reference sheet template, household_baseline.csv and post_distribution_monitoring_raw.csv columns.
+**Decision points:** which indicators make the cut (cap at 12); what the denominators exclude; realistic targets for a 12-week response.
 
-**Tasks:**
+**Output:** indicator register and reference sheets.
 
-- 09:00 Stand-up: which results chain row is weakest?
-- 09:20 Briefing: SMART test; numerator, denominator, unit, source, frequency, baseline, target, disaggregation.
-- 10:00 Studio: build the TUMAINI indicator register: at least twelve indicators across levels. Practical set: displaced household share and female-headed share from the baseline; water collection time bands; assistance on-time rate; satisfaction rate from PDM; feedback case resolution rate; field visit follow-up rate. Complete a reference sheet for each.
-- 11:45 Simulation: indicator courtroom: another team must compute two of your indicators from the actual dataset columns and challenges every ambiguity.
-- 13:45 Production: indicator register and reference sheets.
-- 14:45 Peer review: could another MEAL officer calculate each indicator consistently?
-- 15:15 Reflection: which indicators measure quality and accountability rather than quantity.
+**Uses:** tools/data/household_baseline.csv; tools/data/post_distribution_monitoring_raw.csv; worked example WE-07 (indicator matrix fragment).
 
-**Deliverable:** indicator register and reference sheets.
+**Pitfalls:** indicators with no source; targets without baselines; denominators that drift between rounds.
 
-**Decision checkpoint:** the register feeds the MEAL plan (Day 07) and the analysis plan (Day 12).
+### Day 07: Design the MEAL plan
 
-**Watch out for:** indicators without a data source; targets without baselines; denominators that drift between rounds.
+**Purpose:** schedule the monitoring, evaluation, accountability and learning workload realistically across 12 weeks.
 
-**Self-check:** which field in the PDM dataset would feed the satisfaction indicator, and which values are excluded from the numerator?
+**Morning input:** activity planning; frequency decisions; resource burden; what high-risk means.
 
-## Day 07: MEAL plan
+**Mission steps:**
 
-**Mission.** Turn indicators into a feasible 12-week schedule of monitoring, evaluation, accountability and learning.
+1. Stand-up (20 min): which indicators need more frequent monitoring because the risk is high?
+2. Briefing (40 min): MEAL plan template; calendar logic (distribution windows, review points, learning moments); resource constraints.
+3. Guided studio (90 min): (a) assign method, frequency, owner, resource and intended use per indicator; (b) build the 12-week calendar; (c) mark the PDM window and the endline window.
+4. Field simulation (75 min): Inject 2: one area becomes temporarily inaccessible; revise the plan with safe alternatives (phone key informants, partner spot checks) and record trade-offs.
+5. Deliverable production (60 min): operational MEAL plan and monitoring calendar.
+6. Peer review (30 min): each activity has method, frequency, owner, resource and intended use.
+7. Reflection (15 min): what must be monitored more frequently because it is high risk?
 
-**By the end you can:** sequence MEAL activities; cost them; prioritise under constraints.
+**Decision points:** PDM timing within 2 to 4 weeks of first distribution; what gets cut when one enumerator is unavailable.
 
-**Inputs:** MEAL plan template, calendar, Day 06 register, resource constraint sheet.
+**Output:** operational MEAL plan and monitoring calendar.
 
-**Tasks:**
+**Uses:** MEAL plan template; inject set; decision guide DG-08 (PDM timing).
 
-- 09:00 Stand-up: which activities are high risk and need frequent monitoring?
-- 09:20 Briefing: frequency decisions; resource burden; the link between monitoring intensity and decision value.
-- 10:00 Studio: (1) assign method, frequency, owner, resource and intended use to each indicator; (2) build the 12-week calendar; (3) mark data collection windows, review points and learning moments.
-- 11:45 Simulation: Inject 2: one area becomes temporarily inaccessible in week 4; revise the plan using safe alternatives (phone key informants, partner spot checks, delayed visits) and record trade-offs.
-- 13:45 Production: operational MEAL plan and monitoring calendar.
-- 14:45 Peer review: every activity has method, frequency, owner, resource and intended use.
-- 15:15 Reflection: what must be monitored more often because it is high risk.
+**Pitfalls:** calendars ignoring market days and access; everything marked high priority.
 
-**Deliverable:** operational MEAL plan and monitoring calendar.
+### Day 08: Design data collection instruments
 
-**Decision checkpoint:** the calendar fixes when PDM rounds and visits happen, which Day 10 and Day 12 depend on.
+**Purpose:** produce a household monitoring tool and qualitative guides that are neutral, minimal and testable.
 
-**Watch out for:** calendars that ignore market days and access constraints; everything marked high priority.
+**Morning input:** question design; response options; consent scripts; data minimisation.
 
-**Self-check:** which two activities would you cut first if one enumerator is unavailable, and why?
+**Mission steps:**
 
-## Day 08: Questionnaire and qualitative tools
+1. Stand-up (20 min): which planned analysis needs which item?
+2. Briefing (40 min): converting questions to items; skips and validation on paper; consent language with purpose, duration, voluntariness, withdrawal, storage and limits.
+3. Guided studio (90 min): (a) build the household tool from the indicator needs (mirror the PDM fields: receipt, timeliness, adequacy, satisfaction, feedback channel awareness, safety of access); (b) draft the FGD guide (about eight questions) and KII guide (about six); (c) mark items that will become XLSForm constraints.
+4. Field simulation (75 min): paired mock interviews; defect log for leading, double-barrelled or ambiguous items.
+5. Deliverable production (60 min): household tool, KII guide, testing notes.
+6. Peer review (30 min): no unnecessary sensitive data, leading questions or ambiguous response options.
+7. Reflection (15 min): which question could cause harm or produce unreliable answers?
 
-**Mission.** Design clear, neutral and ethical instruments that map to indicator needs.
+**Decision points:** what is collected versus dropped (data minimisation); consent wording that survives referral duties.
 
-**By the end you can:** draft survey items with response sets and skip logic; write consent language; build FGD and KII guides.
+**Output:** household tool, KII guide and testing notes.
 
-**Inputs:** questionnaire template, interview guide, Day 03 decision question matrix.
+**Uses:** questionnaire template; tools/templates/REFERRAL_ESCALATION_GUIDE.md.
 
-**Tasks:**
+**Pitfalls:** collecting names where case references suffice; double-barrelled items; yes or no leading items.
 
-- 09:00 Stand-up: which planned analysis needs which item?
-- 09:20 Briefing: question types, response sets, skips, validation; consent scripts; data minimisation.
-- 10:00 Studio: (1) convert decision questions into items; (2) draft the consent script with purpose, duration, voluntariness, withdrawal, storage, limits of confidentiality; (3) draft the FGD guide (about eight questions) and KII guide (about six questions); (4) mark items that will become XLSForm constraints.
-- 11:45 Simulation: paired mock interviews with role cards; defect log for leading, double-barrelled or ambiguous items.
-- 13:45 Production: household tool, KII guide and testing notes.
-- 14:45 Peer review: no unnecessary sensitive data, leading questions or ambiguous response options.
-- 15:15 Reflection: which question could cause harm or produce unreliable answers.
+### Day 09: Build Kobo digital forms
 
-**Deliverable:** household tool, KII guide and testing notes.
+**Purpose:** convert the household tool into a tested XLSForm with working skip logic, constraints and an offline workflow.
 
-**Decision checkpoint:** the household tool becomes the Day 09 XLSForm; consent language becomes the enumerator script on Day 10.
+**Morning input:** XLSForm structure: survey, choices, settings; relevance, constraints, required fields; offline collection and sync.
 
-**Watch out for:** collecting names where case references suffice; double-barrelled items; yes/no leading items.
+**Mission steps:**
 
-**Self-check:** rewrite one double-barrelled item into two neutral items.
+1. Stand-up (20 min): form readiness checklist.
+2. Briefing (40 min): walk the supplied source sheets: survey.csv, choices.csv, settings.csv; how to rebuild the workbook and upload it.
+3. Guided studio (90 min): (a) rebuild the XLSForm workbook from the three CSV sheets; (b) upload to a training project and preview; (c) add and test relevance and constraints; (d) export test submissions.
+4. Field simulation (75 min): Inject 3: connectivity fails during synchronisation; drill offline collection, controlled re-sync and duplicate prevention; log every defect and fix.
+5. Deliverable production (60 min): tested form and form test log.
+6. Peer review (30 min): all branches tested; the test log records defects and fixes.
+7. Reflection (15 min): how will the team prevent loss or duplication during synchronisation?
 
-## Day 09: KoboToolbox and XLSForm
+**Decision points:** which constraints protect which fields; the duplicate prevention rule that Day 11 will test.
 
-**Mission.** Build and test a digital form with validation, skip logic and an offline workflow.
+**Output:** tested XLSForm and form test log.
 
-**By the end you can:** convert a household tool into an XLSForm; test every branch; plan safe synchronisation.
+**Uses:** tools/kobo/KOBO_EXERCISE_GUIDE.md; tools/kobo/xlsform_source/ (survey.csv, choices.csv, settings.csv).
 
-**Inputs:** tools/kobo/xlsform_source/survey.csv, choices.csv, settings.csv, KOBO_EXERCISE_GUIDE.md.
+**Pitfalls:** testing only the happy path; no form version control; skipping the offline drill.
 
-**Tasks:**
+### Day 10: Prepare field deployment
 
-- 09:00 Stand-up: form readiness checklist.
-- 09:20 Briefing: XLSForm structure: survey, choices, settings; relevance, constraints, required fields.
-- 10:00 Studio: (1) rebuild the XLSForm workbook from the CSV source sheets; (2) upload to a training project and preview; (3) add and test relevance and constraints; (4) export test submissions.
-- 11:45 Simulation: Inject 3: connectivity fails during synchronisation; teams drill offline collection, controlled re-synchronisation and duplicate prevention, then log defects.
-- 13:45 Production: tested form and form test log.
-- 14:45 Peer review: all branches tested; the test log records defects and fixes.
-- 15:15 Reflection: how the team will prevent loss or duplication during synchronisation.
+**Purpose:** train enumerators and supervisors for safe, consistent fieldwork and rehearse escalation.
 
-**Deliverable:** tested form and form test log.
+**Morning input:** field safety; consent delivery; neutral probing; refusal handling; device care; escalation duties.
 
-**Decision checkpoint:** the duplicate prevention plan connects directly to the Day 11 DQA exercise, where duplicates actually appear.
+**Mission steps:**
 
-**Watch out for:** testing only the happy path; no form version control.
+1. Stand-up (20 min): deployment readiness gate against the Day 09 test log.
+2. Briefing (40 min): roles of enumerators, community facilitators and supervisors in TUMAINI; supervision as quality control, not transport logistics.
+3. Guided studio (90 min): build the enumerator training package, daily report template and supervision checklist; rehearse the consent script aloud.
+4. Field simulation (75 min): mock deployment walk: a gatekeeper demands the household list, a respondent refuses mid-interview, a respondent begins to disclose a protection concern. Teams practise the authorised referral pathway without investigating.
+5. Deliverable production (60 min): enumerator guide, daily field report, supervision checklist.
+6. Peer review (30 min): procedures cover safety, quality checks and escalation.
+7. Reflection (15 min): what should an enumerator do when a respondent refuses or a sensitive concern arises?
 
-**Self-check:** which two constraints protect data quality in your form and what do they prevent?
+**Decision points:** go or no-go criteria for fieldwork; who calls the safeguarding focal point.
 
-## Day 10: Field deployment
+**Output:** enumerator guide, daily field report, supervision checklist.
 
-**Mission.** Prepare enumerators and supervisors for safe, consistent fieldwork and rehearse escalation.
+**Uses:** tools/templates/ENUMERATOR_TRAINING_GUIDE.md; inject set.
 
-**By the end you can:** run enumerator training; apply refusal and disclosure protocols; supervise fieldwork.
+**Pitfalls:** scripts never rehearsed aloud; an undefined referral pathway; supervision treated as transport logistics only.
 
-**Inputs:** tools/templates/ENUMERATOR_TRAINING_GUIDE.md, field reporting template, mock deployment injects.
+## Week 3: Operate the system (Days 11 to 15)
 
-**Tasks:**
+Week output: clean dataset, DQA report, analysis, dashboard, feedback mechanism, action tracker.
 
-- 09:00 Stand-up: deployment readiness gate against the Day 09 test log.
-- 09:20 Briefing: field safety, consent delivery, neutral probing, refusal handling, device care, escalation.
-- 10:00 Studio: build the enumerator training package; supervision checklist; daily report template; scripts for refusals and sensitive concerns.
-- 11:45 Simulation: mock field deployment walk: gatekeeper demands a household list, a respondent refuses mid-interview, a respondent begins to disclose a protection concern; teams practise the authorised referral pathway without investigating.
-- 13:45 Production: enumerator training package, daily report, supervision checklist.
-- 14:45 Peer review: procedures cover safety, quality checks and escalation.
-- 15:15 Reflection: what an enumerator does when a respondent refuses or a sensitive concern arises.
+### Day 11: Data management and DQA
 
-**Deliverable:** enumerator training package, daily field report and supervision checklist.
+**Purpose:** find, document and resolve duplicates, invalid values, missing data and inconsistencies in the raw PDM export.
 
-**Decision checkpoint:** the escalation protocol is rehearsed again in Day 14 case routing and Day 15 review.
+**Morning input:** the five DQA dimensions (completeness, validity, consistency, uniqueness, timeliness); cleaning rules and logs; preserve raw, correct the copy.
 
-**Watch out for:** scripts never rehearsed aloud; an undefined referral pathway; supervision treated as transport logistics only.
+**Mission steps:**
 
-**Self-check:** list the first three steps after a sensitive disclosure during fieldwork.
+1. Stand-up (20 min): which Day 09 risks actually materialised in the data?
+2. Briefing (40 min): profiling method; how to log a correction (rule, justification, approver, date); when to investigate instead of overwrite.
+3. Guided studio (90 min): profile post_distribution_monitoring_raw.csv (122 records): (a) duplicates: TUM-PDM-0015, TUM-PDM-0038 and TUM-PDM-0089 each appear twice; (b) validity defects: an invalid interview date (2026-19-42 on TUM-PDM-0045) and an impossible household size (99 on TUM-PDM-0006); (c) missing values (empty knows_feedback_channel on TUM-PDM-0074; empty overall_satisfaction on TUM-PDM-0013); (d) a label variant (River Bend instead of Riverbend C on TUM-PDM-0026); (e) consistency: households appearing in different communities across submissions (TUM-BL-0120, TUM-BL-0104, TUM-BL-0174 and others). Build the cleaning log row by row.
+4. Field simulation (75 min): repair versus re-collect debate: which defects change a programme decision; which corrections are defensible without source documents.
+5. Deliverable production (60 min): clean dataset, cleaning log, DQA report.
+6. Peer review (30 min): every material correction is traceable and reproducible; the raw file is preserved.
+7. Reflection (15 min): which data issues could change a programme decision?
 
-## Day 11: Data management and DQA
+**Decision points:** exact duplicates (keep first, log removal) versus conflicting households (investigate, never silently overwrite); what gets flagged rather than fixed.
 
-**Mission.** Find, document and resolve missing data, duplicates, invalid values and inconsistencies in the raw PDM dataset.
+**Output:** clean dataset, cleaning log, DQA report.
 
-**By the end you can:** profile a dataset; apply documented cleaning rules; produce a DQA report.
+**Uses:** tools/data/post_distribution_monitoring_raw.csv; tools/data/post_distribution_monitoring_reference.csv; tools/templates/DQA_CHECKLIST.md; decision guide DG-04; worked examples WE-01 and WE-02.
 
-**Inputs:** tools/data/post_distribution_monitoring_raw.csv (122 records), tools/data/post_distribution_monitoring_reference.csv, DQA_CHECKLIST.md.
+**Pitfalls:** silent fixes; deleting rows without a log entry; deduplicating in the raw file; treating conflicting households as exact duplicates.
 
-**Tasks:**
+### Day 12: Analyse monitoring data
 
-- 09:00 Stand-up: which Day 09 risks actually materialised in the data?
-- 09:20 Briefing: the five DQA dimensions: completeness, validity, consistency, uniqueness, timeliness; cleaning rules and logs.
-- 10:00 Studio: (1) profile the raw file: counts by column, missing values, category inventories; (2) identify the exact duplicate submissions (TUM-PDM-0015, TUM-PDM-0038, TUM-PDM-0089 each appear twice); (3) check for households appearing with conflicting attributes across records; (4) preserve the raw file and build the cleaning log with rule, justification and approver for every material change.
-- 11:45 Simulation: Inject 5: more duplicates appear after a second device synchronises; apply the repair versus re-collect decision guide and document the choice.
-- 13:45 Production: clean dataset, cleaning log and DQA report; compare against the reference file and justify any remaining differences.
-- 14:45 Peer review: every material correction is traceable and reproducible.
-- 15:15 Reflection: which data issues could change a programme decision.
+**Purpose:** compute indicator values from the clean data, disaggregate safely, code qualitative themes and triangulate.
 
-**Deliverable:** clean dataset, cleaning log and DQA report.
+**Morning input:** descriptive statistics; safe disaggregation; qualitative coding; triangulation logic.
 
-**Decision checkpoint:** the clean dataset is the input for Day 12 analysis; unresolved issues are listed as limitations.
+**Mission steps:**
 
-**Watch out for:** silent fixes; deleting records without justification; not preserving the raw file.
+1. Stand-up (20 min): what does the DQA report allow us to claim?
+2. Briefing (40 min): indicator formulas from the reference sheets; cell size cautions; findings versus interpretation.
+3. Guided studio (90 min): (a) compute PDM indicators on the clean file: receipt (114 of 122 raw records; recompute after cleaning), on-time share, adequacy (Fully 31, Partly 26, Not at all 30, Not applicable 36 in the raw file; recompute clean), satisfaction, feedback channel awareness; (b) disaggregate by community with cell sizes shown; (c) code the interview excerpts; (d) write the analysis report with limitations.
+4. Field simulation (75 min): Inject 7: quantitative and qualitative findings differ (satisfaction scores look acceptable while FGD excerpts question timing); teams write a triangulation memo naming possible explanations and the evidence that would settle them.
+5. Deliverable production (60 min): monitoring analysis report.
+6. Peer review (30 min): findings are distinguished from interpretation; limitations stated.
+7. Reflection (15 min): why could outputs meet target while outcomes remain weak?
 
-**Self-check:** which three submission IDs are duplicates and what rule did you apply? Which community label inconsistencies did you find and how did you resolve them?
+**Decision points:** which values are excluded from denominators; whether a disaggregation is safe to publish.
 
-## Day 12: Data analysis
+**Output:** monitoring analysis report with limitations.
 
-**Mission.** Interpret descriptive statistics, safe disaggregation and qualitative themes; triangulate conflicting evidence.
+**Uses:** clean dataset from Day 11; analysis worksheet; worked example WE-04 (honest satisfaction analysis).
 
-**By the end you can:** compute indicator values from clean data; disaggregate safely; code qualitative excerpts; triangulate.
+**Pitfalls:** percentages on tiny cells; averaging ordinal ratings without justification; interpretation presented as finding.
 
-**Inputs:** clean dataset from Day 11, interview excerpts, analysis worksheet.
+### Day 13: Build the monitoring dashboard
 
-**Tasks:**
+**Purpose:** present performance so a manager can identify what needs action in under two minutes.
 
-- 09:00 Stand-up: what does the DQA report allow us to claim?
-- 09:20 Briefing: descriptive statistics; disaggregation rules; qualitative coding; triangulation.
-- 10:00 Studio: (1) compute PDM indicator values: satisfaction distribution, adequacy, on-time rate, feedback channel awareness, felt-safe rate; (2) disaggregate by community, displaced and female-headed households with cell size cautions; (3) code qualitative excerpts into themes; (4) triangulate quant and qual findings.
-- 11:45 Simulation: Inject 7: quantitative and qualitative findings differ (satisfaction scores are high while FGD excerpts question assistance timing); teams write a triangulation memo naming possible explanations and the evidence that would settle them.
-- 13:45 Production: monitoring analysis report with explicit limitations.
-- 14:45 Peer review: findings are distinguished from interpretation and limitations are stated.
-- 15:15 Reflection: why outputs could meet target while outcomes remain weak.
+**Morning input:** chart choice; units, dates and denominators on every panel; dashboard ethics (no sensitive detail).
 
-**Deliverable:** monitoring analysis report.
+**Mission steps:**
 
-**Decision checkpoint:** findings feed the dashboard (Day 13) and the adaptive management review (Day 15).
+1. Stand-up (20 min): what did Day 12 find that a manager must act on?
+2. Briefing (40 min): the three-panel pattern: are we reaching people, how is it working, are we listening.
+3. Guided studio (90 min): (a) build panels from the clean PDM data, field_monitoring_visits.csv (90 visits; 36 not completed; 44 with action required) and community_feedback_log.csv (64 cases; 37 closed; 14 referred); (b) add the data quality flag and the oldest open access-barrier case age; (c) draft the one-page interpretation note (what we found, what it means, what we will do, limitations).
+4. Field simulation (75 min): the two-minute test: a manager reads the dashboard cold and must name the action, the owner and the deadline; iterate until the test passes.
+5. Deliverable production (60 min): monitoring dashboard and management note.
+6. Peer review (30 min): the dashboard has definitions, dates, units and limitations.
+7. Reflection (15 min): can a manager identify what requires action quickly?
 
-**Watch out for:** percentages on tiny cells; sub-group fishing; interpretation presented as finding.
+**Decision points:** which three panels make the cut; how referred cases are shown without merging them into closure counts.
 
-**Self-check:** satisfaction is 90 percent among 12 households of one community. Can you report that percentage as a finding? Why or why not?
+**Output:** monitoring dashboard and one-page interpretation note.
 
-## Day 13: Dashboard and reporting
+**Uses:** clean data; tools/data/field_monitoring_visits.csv; tools/data/community_feedback_log.csv; worked examples WE-05 and WE-08.
 
-**Mission.** Present performance in a decision-useful form for managers.
+**Pitfalls:** vanity metrics; panels without denominators; sensitive narratives on a dashboard.
 
-**By the end you can:** build a small dashboard; write a one-page interpretation note.
+### Day 14: Establish community feedback and complaints
 
-**Inputs:** clean data, tools/data/field_monitoring_visits.csv, tools/data/community_feedback_log.csv, dashboard template.
+**Purpose:** design accessible channels and safe case handling from receipt to closure.
 
-**Tasks:**
+**Morning input:** the SOP outline step by step; accessibility; safe case handling and referral boundaries.
 
-- 09:00 Stand-up: what did Day 12 find that a manager must act on?
-- 09:20 Briefing: chart choice; definitions, dates and units; dashboard ethics (no sensitive detail).
-- 10:00 Studio: (1) build views: satisfaction by community, issues observed by visit and component from field_monitoring_visits.csv, feedback volume and closure rate by week from community_feedback_log.csv, on-time assistance trend; (2) add data quality and feedback metrics panels; (3) draft the one-page management note: what, so what, now what.
-- 11:45 Simulation: the two-minute test: a manager reads the dashboard cold and must name the action, the owner and the deadline; teams iterate until the test passes.
-- 13:45 Production: monitoring dashboard and management note.
-- 14:45 Peer review: the dashboard has definitions, dates, units and limitations.
-- 15:15 Reflection: can a manager identify what requires action quickly.
+**Mission steps:**
 
-**Deliverable:** monitoring dashboard and one-page management note.
+1. Stand-up (20 min): what do the data say about current channel use (telephone 18, help desk 16, community focal point 13, partner staff 10, suggestion box 8 of 64 cases)?
+2. Briefing (40 min): classify into approved categories (access barrier, assistance timing, service quality, suggestion, other routine concern, information request, eligibility concern); urgency assessment; referral duties.
+3. Guided studio (90 min): (a) classify all 64 cases in community_feedback_log.csv; (b) compute response patterns: 37 closed, 8 in progress, 6 pending response, 14 referred through approved pathway; (c) map channel accessibility by group; (d) draft the case flow and reporting rules aligned to the SOP.
+4. Field simulation (75 min): Inject 4: complaints triple after channels are announced; adjust triage capacity. Then a scripted, non-graphic sensitive case arrives; route it through the authorised pathway and confirm it never enters routine trackers or dashboards.
+5. Deliverable production (60 min): feedback mechanism design and SOP.
+6. Peer review (30 min): sensitive cases are not entered into routine trackers or dashboards.
+7. Reflection (15 min): how will the organisation know whether channels are trusted and accessible?
 
-**Decision checkpoint:** the note's action items become the Day 15 review agenda.
+**Decision points:** which channels are accessible to which groups; how referred cases appear in statistics (counts only).
 
-**Watch out for:** chartjunk and vanity metrics; panels without units or dates.
+**Output:** feedback mechanism design and SOP.
 
-**Self-check:** which single panel would you show a manager who has 30 seconds, and why?
+**Uses:** tools/data/community_feedback_log.csv; tools/templates/FEEDBACK_COMPLAINTS_SOP.md; tools/templates/REFERRAL_ESCALATION_GUIDE.md; decision guides DG-06 and DG-07; worked example WE-04 (triage).
 
-## Day 14: Community feedback and complaints
+**Pitfalls:** counting referred cases as closed; renaming categories mid-response; channels only usable by literate or male users.
 
-**Mission.** Design accessible channels and safe case handling, from receipt to closure.
+### Day 15: Adaptive management review
 
-**By the end you can:** map channel accessibility; classify feedback; route sensitive cases; draft an SOP.
+**Purpose:** diagnose underperformance and negotiate evidence-based corrective actions.
 
-**Inputs:** tools/data/community_feedback_log.csv, tools/templates/FEEDBACK_COMPLAINTS_SOP.md, tools/templates/REFERRAL_ESCALATION_GUIDE.md.
+**Morning input:** root cause testing across access, supply, eligibility, partner capacity and data quality; the response ladder.
 
-**Tasks:**
+**Mission steps:**
 
-- 09:00 Stand-up: what do the data say about current channel use?
-- 09:20 Briefing: the SOP outline step by step; accessibility; safe case handling.
-- 10:00 Studio: (1) classify all cases in community_feedback_log.csv by category, channel, priority and status; (2) compute response and closure patterns; (3) map channel accessibility by group (women, men, youth, older people, people with disabilities, displaced households); (4) draft the case flow and reporting rules aligned to the SOP.
-- 11:45 Simulation: Inject 4: complaints triple after channels are announced; teams adjust staffing and triage. A scripted, non-graphic sensitive case arrives; teams route it through the authorised pathway and confirm it never enters routine trackers.
-- 13:45 Production: feedback mechanism design and SOP.
-- 14:45 Peer review: sensitive cases are not entered into routine trackers or dashboards.
-- 15:15 Reflection: how the organisation will know whether channels are trusted and accessible.
+1. Stand-up (20 min): which finding deserves a review meeting?
+2. Briefing (40 min): trigger conditions from decision guide DG-09; how to review the dashboard with the field coordinator and project manager roles present.
+3. Guided studio (90 min): select the underperforming area suggested by the dashboard; run the explanation test (which causes are supported, rejected or unproven by current evidence); specify what new evidence would settle each open question.
+4. Field simulation (75 min): Inject 6: the budget is cut by 15 percent; re-prioritise the MEAL plan, protect safeguarding and core outcome monitoring first, and document every trade-off.
+5. Deliverable production (60 min): performance review report and action tracker (every action linked to evidence, with owner, date and verification method).
+6. Peer review (30 min): every action is linked to evidence and has an owner and verification method.
+7. Reflection (15 min): what new evidence could change the recommendation?
 
-**Deliverable:** feedback mechanism design and SOP.
+**Decision points:** what is an implementation problem versus a design problem; what the first corrective step is.
 
-**Decision checkpoint:** channel gaps become actions in the Day 15 review.
+**Output:** performance review report and action tracker.
 
-**Watch out for:** channels only usable by literate or male users; closure without feedback to the complainant.
+**Uses:** dashboard; Day 12 report; inject set; decision guide DG-09.
 
-**Self-check:** which three cases in the log would you mark High priority, and what makes them urgent?
+**Pitfalls:** actions without owners; blaming data quality for programme problems.
 
-## Day 15: Adaptive management review
+## Week 4: Evaluate and improve (Days 16 to 20)
 
-**Mission.** Diagnose underperformance and agree evidence-based corrective actions.
+Week output: evaluation ToR, matrix, report, learning brief, management response, capstone portfolio.
 
-**By the end you can:** run a performance review; test alternative explanations; negotiate actions with owners and dates.
+### Day 16: Design a humanitarian evaluation
 
-**Inputs:** dashboard, Day 12 report, field visits data, action tracker.
+**Purpose:** define evaluation purpose, criteria, users and answerable questions.
 
-**Tasks:**
+**Morning input:** OECD DAC criteria as lenses, not a checklist; intended users; proportionality.
 
-- 09:00 Stand-up: which finding deserves a review meeting?
-- 09:20 Briefing: root cause testing across access, supply, eligibility, partner capacity and data quality.
-- 10:00 Studio: (1) select the underperforming area suggested by the dashboard; (2) run the explanation test: which causes are supported, rejected or unproven by current evidence; (3) specify the evidence that would settle each open question.
-- 11:45 Simulation: Inject 6: the budget is cut by 15 percent; teams re-prioritise the MEAL plan, protect safeguarding and core outcome monitoring first, and document every trade-off.
-- 13:45 Production: performance review report and action tracker with owner, date and verification method for every action.
-- 14:45 Peer review: every action is linked to evidence and has an owner and verification method.
-- 15:15 Reflection: what new evidence could change the recommendation.
+**Mission steps:**
 
-**Deliverable:** performance review and action tracker.
+1. Stand-up (20 min): who will use this evaluation and for what decision?
+2. Briefing (40 min): selecting two or three criteria that match the decisions at stake; what a ToR must contain.
+3. Guided studio (90 min): draft the ToR (purpose, users, scope, criteria, deliverables) and complete the evaluation matrix: criterion, question, evidence sources, methods, analysis, ethical notes.
+4. Field simulation (75 min): commissioner role play: justify each question's decision use; cut the questions that serve no decision.
+5. Deliverable production (60 min): evaluation ToR and matrix.
+6. Peer review (30 min): questions are useful, answerable and proportionate to the project.
+7. Reflection (15 min): who will use the evaluation and what decision will it inform?
 
-**Decision checkpoint:** unresolved evidence questions become evaluation questions on Day 16.
+**Decision points:** which criteria survive; which questions the available data can actually answer.
 
-**Watch out for:** actions without owners; blaming data quality for programme problems.
+**Output:** evaluation ToR and matrix.
 
-**Self-check:** pick one dashboard red flag and name the first diagnostic question you would ask.
+**Uses:** ToR template; OECD DAC reference; worked example WE-08 (matrix row).
 
-## Day 16: Evaluation design
+**Pitfalls:** using all six criteria by default; questions no user needs.
 
-**Mission.** Define evaluation purpose, criteria, users and answerable questions.
+### Day 17: Develop evaluation methods
 
-**By the end you can:** select evaluation criteria deliberately; draft a ToR; complete an evaluation matrix.
+**Purpose:** select methods and sampling under real constraints, and document what became unknowable.
 
-**Inputs:** ToR template, evaluation matrix template, OECD DAC reference.
+**Morning input:** sampling options for 600 households; bias and non-response; documenting limits.
 
-**Tasks:**
+**Mission steps:**
 
-- 09:00 Stand-up: who will use this evaluation and for what decision?
-- 09:20 Briefing: criteria as lenses, not a checklist; proportionality; intended use.
-- 10:00 Studio: (1) select two or three criteria that match the decisions at stake; (2) draft questions per criterion; (3) complete the evaluation matrix: criterion, question, evidence sources, methods, analysis, ethical notes.
-- 11:45 Simulation: commissioner role play: justify each question's decision use; questions that serve no decision are cut.
-- 13:45 Production: evaluation ToR and matrix.
-- 14:45 Peer review: questions are useful, answerable and proportionate.
-- 15:15 Reflection: who will use the evaluation and what decision it informs.
+1. Stand-up (20 min): which matrix methods need which samples?
+2. Briefing (40 min): endline mirrors baseline for comparability; harmonisation when tools change.
+3. Guided studio (90 min): draft the full design (endline comparison with the baseline, stratified by community, plus FGDs and KIIs) and the trade-off table (option, cost, what it answers, what it loses).
+4. Field simulation (75 min): Inject 6 applied to evaluation: the budget is reduced by 15 percent; revise the design and record which evaluation questions became weaker and why.
+5. Deliverable production (60 min): evaluation methodology and sampling plan.
+6. Peer review (30 min): methods provide adequate evidence for each evaluation question.
+7. Reflection (15 min): which question became weaker after the budget reduction?
 
-**Deliverable:** evaluation ToR and matrix.
+**Decision points:** which comparison is protected first; how non-response is handled and reported.
 
-**Decision checkpoint:** matrix methods become the Day 17 sampling plan.
+**Output:** evaluation methodology and sampling plan.
 
-**Watch out for:** using all six criteria by default; questions no user needs.
+**Uses:** sampling worksheet; decision guide DG-11; budget scenario.
 
-**Self-check:** which two criteria would you select for a mid-response learning evaluation and why?
+**Pitfalls:** silent convenience sampling; ignoring non-response; hiding lost precision.
 
-## Day 17: Evaluation methods and sampling
+### Day 18: Analyse evaluation evidence
 
-**Mission.** Select methods and sampling under real constraints and document the cost of each trade-off.
+**Purpose:** triangulate evidence and develop defensible evaluative judgements.
 
-**By the end you can:** compare sampling options; revise a design after a budget cut; state what became unknowable.
+**Morning input:** findings, conclusions and recommendations; negative case analysis; report logic.
 
-**Inputs:** sample frame, methodology options, budget reduction scenario.
+**Mission steps:**
 
-**Tasks:**
+1. Stand-up (20 min): what does the revised design allow us to conclude?
+2. Briefing (40 min): separating findings from conclusions; hunting negative cases; tracing every judgement to evidence.
+3. Guided studio (90 min): analyse the synthetic evaluation dataset and qualitative excerpts against the matrix; identify negative cases; draft findings, conclusions and recommendations with evidence lines behind each judgement.
+4. Field simulation (75 min): claim courtroom: every judgement must trace to an evidence line; unsupported claims are struck.
+5. Deliverable production (60 min): evaluation report draft.
+6. Peer review (30 min): each judgement traces to evidence and limitations are explicit.
+7. Reflection (15 min): what is the strongest conclusion supported by the evidence?
 
-- 09:00 Stand-up: which matrix methods need which samples?
-- 09:20 Briefing: sampling options for 600 households; bias and non-response; documentation of limits.
-- 10:00 Studio: (1) draft the full design: endline comparison with the baseline, stratified by community, plus FGDs and KIIs; (2) write the trade-off table: option, cost, what it answers, what it loses.
-- 11:45 Simulation: Inject 6 again, now applied to evaluation: the budget is reduced by 15 percent; teams revise the design and record which evaluation questions became weaker and why.
-- 13:45 Production: evaluation methodology and sampling plan.
-- 14:45 Peer review: methods provide adequate evidence for each evaluation question.
-- 15:15 Reflection: which question became weaker after the budget reduction.
+**Decision points:** which claims survive the evidence test; how negative cases are reported.
 
-**Deliverable:** evaluation methodology and sampling plan.
+**Output:** evaluation report draft.
 
-**Decision checkpoint:** the revised design fixes what Day 18 can and cannot conclude.
+**Uses:** evaluation dataset; qualitative excerpts; report outline.
 
-**Watch out for:** silent convenience sampling; ignoring non-response; hiding lost precision.
+**Pitfalls:** impact claims without a comparison; burying negative cases.
 
-**Self-check:** after a 15 percent cut, which comparison would you protect first and why?
+### Day 19: Facilitate learning and management response
 
-## Day 18: Evaluation evidence synthesis
+**Purpose:** convert evaluation recommendations into tracked actions through a facilitated after-action review.
 
-**Mission.** Triangulate evidence and develop defensible evaluative judgements.
+**Morning input:** the four after-action questions; learning brief purpose; management response negotiation.
 
-**By the end you can:** separate findings, conclusions and recommendations; identify negative cases; draft report sections.
+**Mission steps:**
 
-**Inputs:** synthetic evaluation dataset, qualitative excerpts, report outline.
+1. Stand-up (20 min): which recommendations are actionable this week?
+2. Briefing (40 min): what happened, why, what to change; learning brief structure; response matrix requirements (owner, date, verification).
+3. Guided studio (90 min): facilitate the four questions; prioritise lessons by decision value; draft the learning brief.
+4. Field simulation (75 min): management response negotiation: managers accept, defer or reject recommendations realistically; every accepted action gets owner, date and verification.
+5. Deliverable production (60 min): learning brief and management response matrix.
+6. Peer review (30 min): actions are specific, feasible and trackable.
+7. Reflection (15 min): what should the organisation repeat, change or stop?
 
-**Tasks:**
+**Decision points:** which recommendations get accepted and which are deferred with reasons.
 
-- 09:00 Stand-up: what does the revised design allow us to conclude?
-- 09:20 Briefing: evaluative judgement; negative case analysis; report logic.
-- 10:00 Studio: (1) analyse quantitative and qualitative evidence against matrix questions; (2) hunt negative cases; (3) draft findings, conclusions and recommendations with evidence lines behind every judgement.
-- 11:45 Simulation: claim courtroom: every judgement must trace to an evidence line; unsupported claims are struck.
-- 13:45 Production: evaluation report draft.
-- 14:45 Peer review: each judgement traces to evidence and limitations are explicit.
-- 15:15 Reflection: what is the strongest conclusion the evidence supports.
+**Output:** learning brief and management response matrix.
 
-**Deliverable:** evaluation report draft.
+**Uses:** response matrix template; learning brief outline.
 
-**Decision checkpoint:** recommendations become the Day 19 management response.
+**Pitfalls:** lessons without named users; matrices without dates.
 
-**Watch out for:** impact claims without a comparison; burying negative cases.
+### Day 20: MEAL professional challenge (capstone)
 
-**Self-check:** rewrite one overclaimed sentence into a defensible finding.
+**Purpose:** demonstrate the integrated MEAL system and defend methods and findings before a panel.
 
-## Day 19: Learning and management response
+**Morning input:** presentation format; what assessors look for; graduation requirements.
 
-**Mission.** Facilitate reflection and convert recommendations into tracked actions.
+**Mission steps:**
 
-**By the end you can:** facilitate an after-action review; prioritise lessons; negotiate a management response.
+1. Stand-up (20 min): portfolio completeness check against the capstone assessment evidence list.
+2. Briefing (40 min): the 10-minute format: system, evidence, limitations, asks; panel question practice.
+3. Guided studio (90 min): assemble the group portfolio and individual evidence folders; rehearse the presentation with timekeeping.
+4. Field simulation (75 min): donor-style panel with questioning; every participant explains one individual contribution and one limitation; no hiding behind the group.
+5. Deliverable production (60 min): final portfolio and individual evidence folder; complete the endline post-test.
+6. Peer review (30 min): score against the capstone rubric.
+7. Reflection (15 min): what can you perform independently and what still requires supervision?
 
-**Inputs:** evaluation recommendations, after-action review guide, response matrix template.
+**Decision points:** which evidence represents each participant's individual contribution.
 
-**Tasks:**
+**Output:** group MEAL portfolio and individual evidence folder.
 
-- 09:00 Stand-up: which recommendations are actionable this week?
-- 09:20 Briefing: the four after-action questions; learning brief purpose; management response negotiation.
-- 10:00 Studio: (1) facilitate the four questions: planned, happened, why, change; (2) prioritise lessons by decision value; (3) draft the learning brief.
-- 11:45 Simulation: management response negotiation: managers accept, defer or reject recommendations realistically; every accepted action gets owner, date and verification.
-- 13:45 Production: learning brief and management response matrix.
-- 14:45 Peer review: actions are specific, feasible and trackable.
-- 15:15 Reflection: what the organisation should repeat, change or stop.
+**Uses:** assessments/CAPSTONE_ASSESSMENT.md; assessments/PRE_POST_TEST.md; portfolio checklist.
 
-**Deliverable:** learning brief and management response matrix.
-
-**Decision checkpoint:** the response matrix is the final evidence of learning in the capstone portfolio.
-
-**Watch out for:** lessons without named users; matrices without dates.
-
-**Self-check:** convert one vague recommendation into a tracked action.
-
-## Day 20: Capstone
-
-**Mission.** Demonstrate an integrated MEAL system and defend methods and findings before a panel.
-
-**By the end you can:** present a complete system; answer donor-style questions; state limitations honestly.
-
-**Inputs:** portfolio checklist, scoring rubric, panel question bank, post-test.
-
-**Tasks:**
-
-- 09:00 Stand-up: portfolio completeness check against assessments/CAPSTONE_ASSESSMENT.md.
-- 09:20 Briefing: presentation format; the defence panel; what assessors look for.
-- 10:00 Studio: assemble the group portfolio and individual evidence folders; rehearse a 10-minute format: system, evidence, limitations, asks.
-- 11:45 Simulation: donor-style panel with questioning; every participant explains one individual contribution and one limitation.
-- 13:45 Production: final portfolio and individual evidence folder; complete the post-test.
-- 14:45 Peer review: scoring against the capstone rubric.
-- 15:15 Reflection: what you can perform independently and what still needs supervision.
-
-**Deliverable:** group MEAL portfolio and individual evidence folder.
-
-**Decision checkpoint:** graduation gates apply: at least 70 percent overall, at least 90 percent attendance, mandatory ethics and safeguarding pass.
-
-**Watch out for:** group blur where individual ownership is unclear; numbers presented without limitations.
-
-**Self-check:** which portfolio item proves your individual contribution to accountability?
+**Pitfalls:** group blur where individual ownership is unclear; numbers presented without limitations.

@@ -1,200 +1,234 @@
 # Decision Guides
 
-These guides turn the curriculum into a decision-making handbook. Each guide answers one judgement call a MEAL officer faces in a live response. Use them during the daily simulations, keep them at hand during real deployments, and practise them on the interactive website decision tools page.
+These guides translate MEAL doctrine into field judgement calls. Each guide states the decision, when you face it, the options with their trade-offs, a recommended default with thresholds, and what must be documented afterwards. Facilitators use them inside the daily missions; practitioners can lift them straight into a live response file. Interactive versions of selected guides live on the course website decision tools page.
 
-How to use each guide:
+## DG-01: Sample size for household surveys
 
-- Bring the inputs listed before deciding.
-- Follow the decision rule; where a rule of thumb is given, adapt thresholds to your context and record the adaptation.
-- Stop and escalate conditions override everything else.
-- Record the decision in the stated deliverable so the audit trail survives staff turnover.
+**Decision:** how many households to interview for the baseline, PDM or endline.
 
-## DG-01: Choosing an assessment or monitoring method
+**When you face it:** Day 03 assessment design; Day 17 evaluation sampling; any new round of PDM.
 
-**Decision question:** which method will answer this question credibly within the resources available?
+**Options and trade-offs:**
 
-| Question type | Candidate methods | What you can claim | Key risk |
-|---|---|---|---|
-| How many? What share? | Structured household survey | Prevalence and rates for the sampled frame | Weak sample frame; small cells |
-| Why? Through what mechanism? | FGDs, KIIs, observation | Explanations and mechanisms, not rates | Posing qual findings as percentages |
-| Is it happening as planned? | Field visits, spot checks, partner reports | Verified facts about specific events | Visits only to accessible sites |
-| Are people satisfied and safe? | PDM interviews plus feedback analysis | Perceived receipt, use and satisfaction | Satisfaction without safety questions |
-| What changed over time? | Baseline versus endline or rounds comparison | Direction and size of change, with limits | Attribution overreach |
+| Option | Strength | Cost or risk |
+|---|---|---|
+| Census of the 600 registered households | No sampling error; full coverage claims | Highest cost; fatigue; attrition over 12 weeks |
+| Simple random sample from the household list | Unbiased; simple to defend | Needs a complete, current list |
+| Stratified by community (Maji A, Kijani B, Riverbend C) | Community-level precision; supports equity questions | More design work; small strata produce unstable percentages |
+| Purposive or convenience | Fast; useful for qualitative depth | Cannot support population claims; do not report as rates |
 
-**Decision rule:** rates require representative samples; explanations require qualitative methods; when the answer will change programme direction, use both and triangulate.
+**Recommended default:** 95 percent confidence with a 5 to 7 percent margin of error, applying the finite population correction; a minimum of 30 to 35 households per community when community-level disaggregation is planned.
 
-**Stop and escalate:** no defensible sample frame exists; the topic is sensitive; access or safety prevents collection. Record the constraint in the assessment plan.
+**Thresholds:** below 25 respondents per community, report community results as indicative only and say so. Below 70 percent response rate, analyse and report the non-response pattern before using any estimate.
 
-**Record in:** assessment plan (Day 03) and MEAL plan (Day 07).
+**Document:** the sampling plan, the margin of error, the achieved response rate and any deviation from the plan.
 
-## DG-02: Sample size and composition
+**Practise where:** Day 03 studio; Day 17 simulation; DG calculator on the website decision tools page.
 
-**Decision question:** how many respondents, from where, in which groups?
+## DG-02: Indicator selection
 
-**Rules of thumb for teaching and planning (adapt to context and state the adaptation):**
+**Decision:** which indicators enter the register and which stay out.
 
-- For community-level percentages, treat around 30 respondents per community as a practical floor and report precision honestly.
-- Disaggregated percentages need roughly 20 to 25 respondents per cell to be meaningful; smaller cells are reported as indicative only.
-- Qualitative depth: 3 to 4 FGDs of 6 to 10 participants, or 8 to 12 KIIs, per major perspective; stop near saturation.
-- Always include the least accessible group deliberately; convenience samples systematically miss them.
+**When you face it:** Day 06; any donor or partner request to add indicators mid-response.
 
-**Trade-off order when resources shrink:** protect coverage of the most excluded group, then core outcome indicators, then frequency, then optional modules.
+**Checklist before an indicator is accepted:**
 
-**Stop and escalate:** the required comparison cannot be made with any feasible sample; say so in the plan and adjust the question instead of the honesty.
+1. It maps to a logframe level and a decision that consumes it.
+2. It is measurable from a named source at the stated frequency.
+3. It is ethical to collect (no unnecessary sensitive data).
+4. It can disaggregate by community and, where relevant, by displaced, female-headed or disability status.
+5. Numerator, denominator, unit, baseline and target are all defined.
 
-**Record in:** assessment plan and evaluation methodology.
+**Recommended default:** cap the core register at 8 to 12 indicators for a 12-week response. Quality and accountability indicators (feedback awareness, satisfaction, safety of access) are not optional extras; at least two must be present.
 
-## DG-03: Indicator selection and definition
+**Thresholds:** an indicator with no source or no consumer is a vanity metric; reject or redesign. Adding indicators mid-response requires a MEAL plan change note.
 
-**Decision question:** does this indicator deserve a place in the register?
+**Document:** one reference sheet per indicator; a change note for any mid-response addition.
 
-**Checklist:**
+**Practise where:** Day 06 studio and indicator courtroom.
 
-1. Attribution: would a change plausibly reflect the project's action?
-2. Source: does a named dataset or process feed it at the stated frequency?
-3. Definition: are numerator, denominator, unit and exclusions written?
-4. Safety: can it be collected without unnecessary sensitive data?
-5. Disaggregation: are the planned breakdowns safe and meaningful?
-6. Target: is a baseline and target stated with a date?
-7. Use: is there a named decision that consumes this indicator?
+## DG-03: Data collection modality
 
-**Common failures:** denominator drift between rounds; numerator creep (counts moving between categories); indicators nobody consumes.
+**Decision:** paper, digital, remote or a combination.
 
-**Record in:** indicator register and reference sheets (Day 06).
+**When you face it:** Days 08 and 09; any change in access or connectivity.
 
-## DG-04: Data repair or re-collect
+**Options and trade-offs:**
 
-**Decision question:** after a DQA finding, do we correct, re-collect or flag?
+| Option | Strength | Cost or risk |
+|---|---|---|
+| KoboToolbox digital with offline workflow | Validation at entry; faster cleaning; audit trail | Needs devices, power and a tested form |
+| Paper forms | No device dependency | Transcription errors; slower cleaning; no skip logic |
+| Phone key informant interviews | Works where access fails | Weaker data; selection bias; consent harder to verify |
 
-**Decision tree:**
+**Recommended default:** digital first with offline collection and controlled synchronisation; paper only as a contingency using the same record IDs; remote phone interviews when access fails, flagged as a method change in the analysis.
 
-1. Is the error systematic (a whole column or device batch) or isolated?
-2. Can it be corrected from source documents or the reference dataset without guessing?
-3. Does the corrected value change a decision-relevant result?
-4. Is re-collection feasible within the decision deadline?
+**Thresholds:** if connectivity is unreliable at more than 20 percent of sites, plan offline from the start. After a security incident, pause collection and follow the safety protocol before restarting.
 
-**Rules:**
+**Document:** form test log, sync log, and any modality change with its justification.
 
-- Preserve the raw file always; corrections live in the clean copy with a log entry.
-- Exact duplicates: keep the earliest complete record; never merge records belonging to different households.
-- Invalid values become missing unless a source document confirms the true value.
-- If a correction would change a decision-relevant value and cannot be verified, report the range or flag it, and say so in the report.
+**Practise where:** Day 09 offline drill; Inject 3.
 
-**Record in:** cleaning log and DQA report (Day 11). Practice case: the three duplicate submissions in post_distribution_monitoring_raw.csv.
+## DG-04: Duplicate detection and handling
 
-## DG-05: Feedback and complaint routing
+**Decision:** what counts as a duplicate and what happens to it.
 
-**Decision question:** what kind of case is this and where does it go?
-
-**Decision tree:**
-
-1. Is anyone at risk of harm, or is this a safeguarding or protection concern? Route to the authorised referral pathway immediately. Stop routine questioning; do not investigate; share minimum information with the authorised focal point; never enter it in routine trackers.
-2. Is it an eligibility dispute? Log it and refer to the selection criteria owner; do not redefine criteria in the field.
-3. Is it a service complaint (access, timing, quality)? Log with broad category, priority and owner; acknowledge within the local service standard.
-4. Is it an information request or suggestion? Log and respond through the announced channels.
-
-**Urgency guide:** high when harm is possible or many people are affected; medium when service quality suffers for one group; low for information requests.
-
-**Never:** names or narratives in dashboards; promises of absolute confidentiality; retaliation against complainants.
-
-**Record in:** feedback register (Day 14) with case reference only.
-
-## DG-06: PDM timing and scope
-
-**Decision question:** when do we run PDM and what must it cover?
-
-**Rules of thumb:**
-
-- Run the first round 2 to 4 weeks after distribution: late enough to observe use, early enough to correct the next round.
-- Sample at least 10 to 15 percent of assisted households, stratified by community and displacement status.
-- Always include receipt, use, safety and feedback questions; adequacy questions only where the transfer design expects judgement.
-- After access incidents or quality complaints, run a rapid focused round on the affected communities.
-
-**Record in:** MEAL plan (Day 07).
-
-## DG-07: Analysis method selection and safe disaggregation
-
-**Decision question:** what analysis serves the decision without overreach?
+**When you face it:** Day 11 DQA; every bulk import; every re-synchronisation event.
 
 **Rules:**
 
-- Operations questions get descriptive statistics with clear denominators.
-- Equity questions get comparisons across groups, with cell sizes shown.
-- Cells below about 20 cases: report as indicative or group categories; never disaggregate in ways that risk re-identifying people.
-- Qualitative themes are reported with example excerpts from which identifiers have been removed.
+- Exact duplicates (every field identical): keep the first occurrence, remove the later one, log each removal with rule, justification, approver and date.
+- Same record ID with different content: treat as two records until investigated; never merge automatically.
+- Same household appearing with different attributes (community, household size): investigate at source; correct or annotate, never silently overwrite.
 
-**Stop and escalate:** an analysis would reveal an individual's situation; move that analysis to a restricted report.
+**Thresholds:** a duplicate rate above 2 percent triggers enumerator retraining and a form review before the next round.
 
-**Record in:** analysis report (Day 12).
+**Document:** the cleaning log entry per change and the DQA report section per defect type.
 
-## DG-08: Field monitoring visit escalation
+**Practise where:** Day 11 with the raw PDM file; worked examples WE-01 and WE-02; data lab duplicate hunt on the website.
 
-**Decision question:** what does this visit finding require right now?
+## DG-05: Data quality assurance triggers
 
-**Escalate immediately:** protection or safeguarding concern; suspected fraud or diversion; access denial; safety incident; evidence of data tampering.
+**Decision:** when a DQA must run, not just when it is convenient.
 
-**Follow-up visit required:** the same issue type repeats; an action_required flag stays unresolved after two visits; beneficiary lists and distribution records disagree.
+**When you face it:** before any report goes to management or a donor; after any bulk import, merge or re-synchronisation; whenever an indicator moves more than about 15 percent between rounds.
 
-**Routine:** one-off observation issues go to the standard action tracker with owner and date.
+**Minimum checks:** completeness (missing fields), validity (values in range; dates real), consistency (cross-field logic; stable labels), uniqueness (duplicates), timeliness (interview dates within the round window).
 
-**Record in:** visit report and action tracker (Days 10 to 15).
+**Recommended default:** monthly DQA on every active dataset, plus an event-triggered DQA after any bulk change.
 
-## DG-09: Adaptive management triggers and thresholds
+**Thresholds:** any DQA finding on a decision-critical indicator is reported to management within one working day of discovery.
 
-**Decision question:** when do we stop monitoring and start adjusting?
+**Document:** DQA report per tools/templates/DQA_CHECKLIST.md.
 
-**Trigger conditions (adapt to context):**
+**Practise where:** Day 11.
 
-- A core indicator drifts more than about 15 percent from its trajectory for two consecutive rounds.
-- One complaint category exceeds about 20 percent of volume for two weeks.
-- An access barrier affects more than about 10 percent of the caseload.
-- DQA flags appear in decision-critical indicators.
+## DG-06: Feedback and complaint triage
+
+**Decision:** how to classify and route each case in the feedback register.
+
+**When you face it:** Day 14; any day the help desk, phone line or focal points bring cases.
+
+**Triage matrix:**
+
+| Category | Owner | Standard response |
+|---|---|---|
+| Access barrier | Field coordinator | Respond within 2 days; monitor weekly as a trend |
+| Assistance timing | Field coordinator | Respond within 2 days; adjust schedule if clustered |
+| Service quality | Programme lead | Respond within 3 days |
+| Eligibility concern | Selection committee with documented criteria review | Respond within 5 days |
+| Information request | MEAL or help desk | Respond within 3 days |
+| Suggestion | MEAL, logged for learning | Acknowledge; feed into learning brief |
+| Fraud signal | Compliance immediately | Do not alert the suspect; protect evidence |
+| Protection or safeguarding concern | Safeguarding focal point, same day | Refer through the authorised pathway; never in routine trackers |
+
+**Thresholds:** five or more similar cases in one week is a systemic issue: open an action tracker entry, do not just answer cases one by one.
+
+**Document:** one register row per case with case reference only; referred cases keep status referred through approved pathway with follow-up required, and are never counted as closed.
+
+**Practise where:** Day 14 with community_feedback_log.csv; triage trainer on the website.
+
+## DG-07: Escalation for protection concerns
+
+**Decision:** what to do the moment data collection surfaces a protection concern.
+
+**When you face it:** any interview, any help desk case, any field visit observation.
+
+**Steps:**
+
+1. Pause routine questioning immediately; do not press for details.
+2. Do not investigate; do not promise absolute confidentiality.
+3. Provide safe, accurate information about the authorised referral pathway.
+4. Record the minimum information the safeguarding policy requires; nothing more.
+5. Notify the authorised focal point the same day.
+6. Consider the safety of the person and of the enumerator before any follow-up.
+
+**Never:** enter it in routine trackers or dashboards; let it become ordinary feedback data; let curiosity replace procedure.
+
+**Document:** the referral record per the authorised procedure; the routine register may show only that a referral happened (status: referred through approved pathway).
+
+**Practise where:** Day 10 deployment rehearsal; Day 14 Inject 8; escalation guide on the website decision tools page.
+
+## DG-08: PDM frequency and scope
+
+**Decision:** how often PDM runs and what each round covers.
+
+**When you face it:** Day 07 MEAL planning; each distribution cycle.
+
+**Recommended default:** one full PDM round 2 to 4 weeks after the first distribution; light spot-check rounds monthly; scope covers receipt, timeliness, adequacy, satisfaction, feedback channel awareness and safety of access.
+
+**Thresholds:** a negative trend in satisfaction or a rising access barrier cluster triggers an extra focused round on the affected communities within two weeks.
+
+**Document:** the PDM plan inside the MEAL plan; a per-round cleaning log; method notes for any change.
+
+**Practise where:** Day 07 planning; Days 11 and 12 execution.
+
+## DG-09: Adaptive management review
+
+**Decision:** when to stop monitoring and start adjusting, and how.
+
+**When you face it:** Day 15; any week the dashboard shows a red flag.
+
+**Trigger conditions (adapt to context):** a core indicator drifts more than about 15 percent from its trajectory for two consecutive rounds; five or more clustered complaints on one issue; the same issue flagged by field visits twice; access failure lasting more than one week; a DQA finding on a decision-critical indicator.
 
 **Response ladder:** monitor closely, investigate, adjust delivery, adjust design, escalate to donors. Each rung requires the previous rung's evidence.
 
-**Record in:** performance review and action tracker (Day 15).
+**Steps:** verify data quality first; convene the review with the field coordinator and project manager roles present; choose the response; assign owner and deadline; record the expected effect so the next review can test it.
 
-## DG-10: Evaluation design selection
+**Document:** performance review report and action tracker entries.
 
-**Decision question:** what evaluation claim do users actually need, and what will we sacrifice under constraint?
+**Practise where:** Day 15; Inject 6.
 
-**Method ladder under budget pressure:**
+## DG-10: Monitoring visit planning
 
-1. Mixed-method endline with baseline comparison and FGDs.
-2. Endline plus qualitative depth on priority communities.
-3. After-action review plus secondary analysis of monitoring data.
+**Decision:** which sites to visit, how often, and what a visit must produce.
 
-**Rule:** when descending the ladder, name explicitly what became unknowable and adjust the evaluation matrix, do not silently shrink the claims.
+**When you face it:** Day 10 deployment; the weekly calendar; after any visit that ends with action required.
 
-**Record in:** ToR and methodology (Days 16 to 17).
+**Recommended default:** every community receives at least one spot check per fortnight; sites whose last visit ended with action required are visited again first; pair visits with PDM rounds when logistics allow.
 
-## DG-11: Information dissemination planning
+**Thresholds:** issues observed rising across two consecutive visits triggers a deep dive with the field coordinator. A visit that cannot be completed is recorded as not completed with the reason; a run of not-completed visits in one community is an access finding, not a scheduling footnote. In the TUMAINI visits file, 36 of 90 visits are not completed and 44 carry action required; both patterns deserve review, not silence.
 
-**Decision question:** who needs what, when, in what form?
+**Document:** visit report, supervision checklist, follow-up tracker entries.
 
-| Audience | Content priority | Channel and form | Frequency |
+**Practise where:** Days 10 and 13; worked example WE-05.
+
+## DG-11: Endline scope
+
+**Decision:** what the endline must answer and what it may skip.
+
+**When you face it:** Days 16 and 17.
+
+**Recommended default:** the endline mirrors the baseline structure for comparability; scope is trimmed to the indicators that changed or are contested; a qualitative round explains why the numbers moved.
+
+**Thresholds:** if the tool changed without a harmonisation table, do not claim comparability; say so in the limitations. Under budget pressure, protect the comparability core before any new question.
+
+**Document:** endline plan, harmonisation table, the trade-off record of what became unknowable.
+
+**Practise where:** Days 16 and 17; Inject 6 (budget reduction).
+
+## DG-12: Reporting and dissemination
+
+**Decision:** what goes to whom, in what form, and when.
+
+**When you face it:** Days 13 and 19; every week in a live response.
+
+**Matrix:**
+
+| Audience | Content | Form | Rhythm |
 |---|---|---|---|
-| Affected communities | What we heard, what we did, entitlements, feedback routes | Community meetings, posters, focal points, radio; local languages and accessible formats | At least monthly, and after every complaint trend |
-| Field teams | Findings that change practice; data quality gaps | Briefings, one-page notes | Weekly |
-| Management | Red flags, action status, risks | Dashboard plus interpretation note | Weekly or per review cycle |
-| Donors | Performance against commitments, honest limitations | Formal reports | Per agreement |
-| Partners | Shared indicators and case routing changes | Coordination meetings, shared trackers | Fortnightly |
+| Project manager and field coordinator | Red flags, action status, risks | Dashboard plus one-page note | Weekly |
+| Donor | Performance against commitments with honest limitations | Formal report | Monthly or per agreement |
+| Affected communities | What we heard and what changed; entitlements; feedback routes | Sessions at distribution points, posters, focal points, radio | Monthly and after every complaint trend |
+| Partners | Shared indicators; case routing changes | Coordination meetings, shared trackers | Fortnightly |
+| Safeguarding matters | Only through the authorised channel | Restricted record | Per procedure |
 
-**Rule:** the feedback-to-community loop is mandatory. A mechanism that never reports back loses trust and eventually loses reports.
+**Rules:** every report states limitations and the DQA status. Referred cases appear as counts, never as narratives. The community loop is mandatory: what we heard, what we did.
 
-**Record in:** engagement plan (Day 04) and learning brief (Day 19).
+**Document:** interpretation note, learning brief, dissemination log.
 
-## DG-12: Incident inject response matrix
+**Practise where:** Days 13 and 19.
 
-| Inject | First 30 minutes | Evidence to gather | Who to inform | Curriculum link |
-|---|---|---|---|---|
-| 1. Priorities shift to water | Re-read assessment questions and weighting | Baseline profile, recent FGD notes | MEAL coordinator, programme lead | Day 03 |
-| 2. Area inaccessible | Map affected activities and alternatives | Access notes, partner availability | Field coordinator | Day 07 |
-| 3. Connectivity fails | Switch to offline protocol | Device sync logs | Data management officer | Day 09 |
-| 4. Complaints triple | Apply DG-05 triage | Feedback register extract | Accountability officer | Day 14 |
-| 5. Duplicates found | Apply DG-04 | Raw exports, sync logs | Data management officer | Day 11 |
-| 6. Budget cut 15 percent | Protect safeguarding and core outcomes first | MEAL plan cost lines | Project manager | Days 07, 15, 17 |
-| 7. Quant and qual conflict | Draft triangulation memo | Both datasets, excerpts | MEAL coordinator | Days 12, 18 |
-| 8. Protection concern disclosed | Stop, refer, minimum information | Referral record per authorised procedure | Safeguarding focal point | Days 10, 14 |
+## Using the guides
 
-**Rule:** document the decision, the rationale and the owner every time. Never reward speed over safety or evidence quality.
+Each guide names the day where it is rehearsed. In live work, consult the guide before the decision, adapt thresholds to context, and record the adaptation. The guides are deliberately short: they are decision aids, not manuals. Where a guide meets organisational policy, policy wins.
