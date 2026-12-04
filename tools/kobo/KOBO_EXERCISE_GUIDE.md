@@ -28,3 +28,14 @@ Build, test and deploy a synthetic household monitoring form in a dedicated trai
 ## Completion evidence
 
 Submit the XLSForm, test log, synthetic submissions and a short reflection on form usability, data minimisation and offline operation.
+
+
+## Portable XLSForm source files
+
+The workbook structure is also published as three CSV source sheets for transparency and rebuilds:
+
+- [survey.csv](xlsform_source/survey.csv)
+- [choices.csv](xlsform_source/choices.csv)
+- [settings.csv](xlsform_source/settings.csv)
+
+To rebuild the XLSForm workbook, create an Excel workbook with three worksheets named exactly `survey`, `choices` and `settings`. Copy the corresponding CSV contents into each worksheet, keeping the first row as column headings. Save as an `.xlsx` file, then upload it to KoboToolbox and complete the test sequence above. The CSV files are source material and are not themselves a deployable XLSForm workbook.
