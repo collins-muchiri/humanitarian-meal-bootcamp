@@ -1,0 +1,14 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Temporary office files
+~$*.docx
+~$*.xlsx
+*.tmp
+
+# Local exports and private training data
+private_data/
+real_beneficiary_data/
+exports/
