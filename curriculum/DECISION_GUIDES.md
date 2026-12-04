@@ -86,9 +86,9 @@ Trigger: a defect is found during DQA and the team must decide what to do with i
 
 | Defect type | Default action | Never... |
 |---|---|---|
-| Exact duplicate submission (all fields identical) | Keep the first occurrence, remove the later, log with rule and justification | Delete silently; deduplicate in the raw file |
+| Exact duplicate submission (all fields identical) | If a trustworthy submission timestamp exists, apply the approved ordering rule and retain one canonical record. If no timestamp exists, retain one identical row without claiming it is earliest. Log the source row references and justification. | Delete silently; claim a time order not present in the source; deduplicate in the raw file |
 | Same household ID, conflicting community or household size | Investigate at source; annotate or correct with approval | Merge automatically; pick the latest row arbitrarily |
-| Invalid value (impossible date, size of 99) | Set to missing unless source documents confirm the true value | Guess; overwrite from memory |
+| Invalid value (impossible date, size of 99) | Set to missing unless source evidence confirms a correction. A baseline cross-check may support a provisional value, but do not treat it as current without checking for change. | Guess; overwrite from memory; hide a provisional correction |
 | Empty required field | Set to missing; record in completeness findings; fix the form if the pattern repeats | Fabricate a value from context |
 | Label variant (River Bend versus Riverbend C) | Map to the canonical label with a documented rule | Treat as a separate community in analysis |
 
