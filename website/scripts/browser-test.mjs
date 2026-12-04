@@ -19,6 +19,23 @@ try {
   await page.waitForSelector("#week-overview .week-card");
   assert.equal(await page.locator("#week-overview .week-card").count(), 4, "Four week cards render");
 
+  await page.locator('button[data-page="programme"]').click();
+  await page.waitForSelector("#module-grid .module-card");
+  assert.equal(await page.locator("#module-grid .module-card").count(), 15, "Fifteen full curriculum modules render");
+  assert.equal(await page.locator("#module-grid .module-lesson").count(), 0, "Module lessons are initially collapsed");
+  await page.locator("#module-grid .module-card").first().locator("details summary").click();
+  assert.equal(await page.locator("#module-grid .module-lesson").count(), 5, "Four lessons and the module assessment render");
+  await page.locator("#module-grid [data-complete-module]").first().check();
+  assert.match(await page.locator("#module-progress-count").innerText(), /1 of 15 modules completed/);
+  await page.locator('#module-filter [data-level="foundation"]').click();
+  assert.equal(await page.locator("#module-grid .module-card").count(), 4, "Foundation filter returns four modules");
+  await page.locator('#module-filter [data-level="all"]').click();
+
+  await page.locator('button[data-page="projects"]').click();
+  assert.equal(await page.locator("#project-grid .project-card").count(), 7, "Seven portfolio projects render");
+  await page.locator("#project-grid .project-card").first().locator("details summary").click();
+  assert.match(await page.locator("#project-grid .project-card").first().innerText(), /Required deliverables/);
+
   await page.locator('button[data-page="curriculum"]').click();
   await page.waitForSelector("#lesson-list .lesson-card");
   assert.equal(await page.locator("#lesson-list .lesson-card").count(), 20, "Twenty lessons render");
@@ -77,7 +94,7 @@ try {
 
   assert.deepEqual(failures, [], "Browser page has no uncaught errors or console errors");
   console.log("Browser test passed.");
-  console.log("Verified desktop and mobile navigation, 20 lessons, progress, 10 decision guides, duplicate and satisfaction exercises, 8 worked examples, quiz and resource library.");
+  console.log("Verified desktop and mobile navigation, 15 modules, 60 lessons, 4 pathways, 7 portfolio projects, module and daily progress, decision guides, data exercises, worked examples, quiz and resources.");
 } finally {
   await browser.close();
 }

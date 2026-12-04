@@ -357,3 +357,42 @@ tr:last-child td { border-bottom: 0; }
 @media (prefers-reduced-motion: reduce) {
   *, *:before, *:after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
+
+/* Progressive curriculum and portfolio catalogue */
+.pathway-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 10px; margin-bottom: 24px; }
+.pathway-card, .module-card, .project-card { min-width: 0; padding: 17px; border: 1px solid var(--line); border-radius: 13px; background: #fff; }
+.pathway-card h3, .module-card h3, .project-card h3 { margin: 7px 0 8px; color: var(--ink); font-size: 15px; line-height: 1.25; letter-spacing: -.025em; }
+.pathway-card p, .module-card p, .project-card p { color: var(--muted); font-size: 10px; line-height: 1.6; }
+.pathway-card .pathway-pace { color: #34705c; font-weight: 800; }
+.pathway-card .pathway-sequence { margin-top: 10px; padding-top: 9px; border-top: 1px solid var(--line); }
+.module-progress { margin: 17px 0 24px; }
+.module-progress .panel-heading { align-items: center; }
+.module-progress .panel-heading strong { color: var(--green); font-size: 24px; }
+.module-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; align-items: start; }
+.module-card { display: flex; flex-direction: column; gap: 8px; }
+.module-card.completed { border-color: #9fc6ae; background: #fbfefb; }
+.module-card-top, .project-card-top { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.module-code, .project-code { color: #38735f; font-size: 9px; font-weight: 900; letter-spacing: .09em; }
+.module-level { display: inline-flex; align-items: center; padding: 4px 7px; border-radius: 20px; color: #527165; background: #eff5f0; font-size: 8px; font-weight: 850; text-transform: uppercase; letter-spacing: .06em; }
+.module-meta, .project-meta { color: #819087; font-size: 9px; font-weight: 700; }
+.module-outcomes { margin: 3px 0; padding-left: 17px; color: #56665e; font-size: 10px; line-height: 1.55; }
+.module-card details { padding-top: 8px; border-top: 1px solid var(--line); }
+.module-card details summary, .project-card details summary { color: #356b58; cursor: pointer; font-size: 10px; font-weight: 800; }
+.module-lesson { margin-top: 8px; padding: 9px; border-radius: 8px; background: #f7faf7; }
+.module-lesson h4 { margin: 0 0 5px; font-size: 10px; color: var(--ink); }
+.module-lesson p { margin: 4px 0; font-size: 9px; }
+.module-complete { display: flex; align-items: center; gap: 7px; margin-top: auto; padding-top: 8px; color: #547064; font-size: 9px; font-weight: 800; }
+.module-complete input { accent-color: var(--green-2); }
+.project-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; align-items: stretch; }
+.project-card { display: flex; flex-direction: column; gap: 8px; }
+.project-card .project-question { padding: 10px; border-left: 3px solid #9dbda9; border-radius: 0 7px 7px 0; color: #405b4f; background: #f5f9f5; font-size: 10px; line-height: 1.5; }
+.project-card h4 { margin: 6px 0 3px; color: #355e4d; font-size: 10px; }
+.project-card ul, .project-card ol { margin: 3px 0; padding-left: 17px; color: #5f6d65; font-size: 9px; line-height: 1.6; }
+.project-card .project-assessment { margin-top: auto; padding-top: 9px; border-top: 1px solid var(--line); }
+.portfolio-note { margin-top: 22px; }
+.portfolio-note h3 { margin: 8px 0; font-size: 17px; }
+.portfolio-note p { color: var(--muted); font-size: 10px; line-height: 1.6; }
+@media (max-width: 620px) {
+  .pathway-grid, .module-grid, .project-grid { grid-template-columns: 1fr; }
+  .module-card, .project-card, .pathway-card { padding: 14px; }
+}
