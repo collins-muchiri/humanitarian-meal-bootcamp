@@ -39,19 +39,20 @@ Project TUMAINI is a fictional 12-week flood response supporting a planned 600 h
 4. Facilitators should use the [Facilitator Handbook](facilitators/FACILITATOR_HANDBOOK.md), [20 Day Session Plans](facilitators/20_DAY_DETAILED_SESSION_PLANS.md) and [Implementation Checklist](facilitators/IMPLEMENTATION_CHECKLIST.md).
 5. Participants should use the [Participant Handbook](participants/PARTICIPANT_HANDBOOK.md), [Reflection Journal](participants/DAILY_REFLECTION_JOURNAL.md) and [Portfolio Guide](participants/PORTFOLIO_GUIDE.md).
 6. Run the [20 Daily Mission Cards](facilitators/20_DAILY_MISSION_CARDS.md) in sequence.
-8. Use the [Day Task Breakdowns](curriculum/DAY_TASK_BREAKDOWNS.md) and [Decision Guides](curriculum/DECISION_GUIDES.md) to prepare and justify daily work.
-7. Use the [Real World Context Guide](curriculum/REAL_WORLD_CONTEXT.md) and [Worked Examples](curriculum/WORKED_EXAMPLES.md) for standards, source links and practical analysis.
+7. Use the [Day Task Breakdowns](curriculum/DAY_TASK_BREAKDOWNS.md) and [Decision Guides](curriculum/DECISION_GUIDES.md) to prepare and justify daily work.
+8. Use the [Real World Context Guide](curriculum/REAL_WORLD_CONTEXT.md) and [Worked Examples](curriculum/WORKED_EXAMPLES.md) for standards, source links and practical analysis.
 9. Complete the [KoboToolbox Exercise](tools/kobo/KOBO_EXERCISE_GUIDE.md) using synthetic submissions only. The [survey](tools/kobo/xlsform_source/survey.csv), [choices](tools/kobo/xlsform_source/choices.csv) and [settings](tools/kobo/xlsform_source/settings.csv) are portable XLSForm source sheets.
 10. Work through the [Data Exercises](tools/data/DATA_EXERCISES.md), [Dataset Guide](tools/data/README_DATASETS.md) and [MEAL Workbook Blueprint](tools/templates/MEAL_WORKBOOK_BLUEPRINT.md).
 11. Use the [Assessment Rubrics](assessments/ASSESSMENT_RUBRICS.md), [Pre and Post Test](assessments/PRE_POST_TEST.md) and [Capstone Assessment](assessments/CAPSTONE_ASSESSMENT.md).
 
 ## Curriculum guidebook
 
-The progressive curriculum adds 15 modules and 60 lessons across Foundation, Practitioner and Advanced levels. The guidebook includes the master index, learning pathways, competency map, module-by-module objectives and practice, seven cumulative portfolio projects, an assessment framework, and official standards and technical references. The original 20-day mission breakdowns and decision guides remain available.
-- Twenty detailed day task breakdowns.
-- Ten operational decision guides.
-- Real-world context, humanitarian standards and direct reference links.
-- Eight worked examples using the committed synthetic datasets.
+The progressive curriculum adds 15 modules and 60 lessons across Foundation, Practitioner and Advanced levels. The guidebook includes:
+- Master index, learning pathways and competency map.
+- Module-by-module objectives, theoretical frameworks, practical exercises and assessments.
+- Seven cumulative portfolio projects and an assessment framework.
+- Official standards and technical references.
+- Twenty detailed day task breakdowns, ten operational decision guides and eight worked examples using the committed synthetic datasets.
 
 ## Data and DQA resources
 
