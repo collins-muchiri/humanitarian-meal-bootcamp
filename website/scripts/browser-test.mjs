@@ -22,7 +22,7 @@ try {
   await page.locator('button[data-page="programme"]').click();
   await page.waitForSelector("#module-grid .module-card");
   assert.equal(await page.locator("#module-grid .module-card").count(), 15, "Fifteen full curriculum modules render");
-  assert.equal(await page.locator("#module-grid .module-lesson").count(), 0, "Module lessons are initially collapsed");
+  assert.equal(await page.locator("#module-grid details:not([open])").count(), 15, "All module lesson panels are initially collapsed");
   await page.locator("#module-grid .module-card").first().locator("details summary").click();
   assert.equal(await page.locator("#module-grid .module-lesson").count(), 5, "Four lessons and the module assessment render");
   await page.locator("#module-grid [data-complete-module]").first().check();
