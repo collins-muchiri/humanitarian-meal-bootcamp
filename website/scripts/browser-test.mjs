@@ -33,7 +33,7 @@ try {
   await page.locator('button[data-page="decisions"]').click();
   assert.equal(await page.locator("#decision-grid .decision-card").count(), 10, "Ten decision guides render");
   await page.locator("#decision-grid .decision-card summary").first().click();
-  assert.match(await page.locator("#decision-grid .decision-card").first().innerText(), /Recommended default/);
+  assert.match(await page.locator("#decision-grid .decision-card").first().innerText(), /Recommended default/i);
 
   await page.locator('button[data-page="data-lab"]').click();
   await page.waitForFunction(() => document.querySelectorAll("#data-table tbody tr").length > 0);
