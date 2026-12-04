@@ -1,14 +1,140 @@
 <!doctype html>
 <html lang="en">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Page not found | MEAL Field Lab</title><link rel="stylesheet" href="assets/css/styles.css"></head>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#102b2a">
+  <title>Page not found | MEAL Field Lab</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23123a36'/%3E%3Ctext x='16' y='22' font-family='Arial, sans-serif' font-size='17' font-weight='900' fill='%23dcefe8' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
+  <style>
+    /* Self-contained styles: the 404 page must never depend on relative assets,
+       because GitHub Pages serves it at the URL the visitor requested. */
+    :root { color-scheme: light; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: #f5f7f3;
+      color: #172b2a;
+      font: 16px/1.6 -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+    }
+    .shell { max-width: 760px; width: 100%; padding: 12vh 20px 48px; }
+    .panel {
+      background: #fff;
+      border: 1px solid #dce5df;
+      border-radius: 16px;
+      padding: 34px;
+      box-shadow: 0 14px 38px rgba(25, 51, 45, .08);
+    }
+    .eyebrow {
+      display: inline-block;
+      color: #e27f58;
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+    }
+    h1 {
+      margin: 12px 0 8px;
+      color: #123a36;
+      font-size: clamp(26px, 5vw, 40px);
+      line-height: 1.1;
+      letter-spacing: -.02em;
+    }
+    .muted-copy { color: #667772; margin: 0 0 4px; }
+    .path-chip {
+      display: inline-block;
+      margin: 14px 0 0;
+      padding: 6px 10px;
+      border: 1px solid #dce5df;
+      border-radius: 8px;
+      background: #f5f7f3;
+      color: #667772;
+      font: 12px/1.4 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      word-break: break-all;
+    }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+    .button {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 20px;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 700;
+      text-decoration: none;
+      min-height: 44px;
+    }
+    .button-primary { background: #123a36; color: #fff; }
+    .button-primary:hover { background: #1b5a50; }
+    .button-ghost { border: 1px solid #dce5df; color: #123a36; background: #fff; }
+    .button-ghost:hover { border-color: #a5c4b4; }
+    .button:focus-visible, a:focus-visible { outline: 3px solid #ba6d4d; outline-offset: 3px; }
+    .footer-note { margin-top: 26px; color: #667772; font-size: 12px; }
+  </style>
+</head>
 <body>
-  <main style="max-width:760px;padding-top:12vh">
-    <div class="panel" style="padding:34px">
+  <main class="shell">
+    <div class="panel">
       <span class="eyebrow">404 / NOT FOUND</span>
       <h1>That learning page is not here.</h1>
-      <p class="muted-copy">Return to the course dashboard and continue the Project TUMAINI simulation.</p>
-      <a class="button button-primary" href="./">Return to MEAL Field Lab</a>
+      <p id="not-found-message" class="muted-copy">
+        Return to the course dashboard and continue the Project TUMAINI simulation.
+      </p>
+      <p id="not-found-path" class="path-chip"></p>
+      <div class="actions">
+        <a id="cta-primary" class="button button-primary" href="./">Return to MEAL Field Lab</a>
+        <a id="cta-secondary" class="button button-ghost" href="./" hidden>Return to MEAL Field Lab</a>
+      </div>
+      <p class="footer-note">MEAL Mastery chapters are published in batches. Every published chapter is listed on the Mastery dashboard.</p>
     </div>
   </main>
+  <script>
+    (function () {
+      "use strict";
+      var path = window.location.pathname;
+      var marker = "/humanitarian-meal-bootcamp/";
+      var idx = path.indexOf(marker);
+      var base;
+      if (idx !== -1) {
+        base = path.slice(0, idx + marker.length);
+      } else {
+        var segments = path.split("/");
+        base = segments.length > 1 && segments[1] ? "/" + segments[1] + "/" : "/";
+      }
+      var inMastery = path.toLowerCase().indexOf("/mastery/") !== -1;
+      var message = document.getElementById("not-found-message");
+      var primary = document.getElementById("cta-primary");
+      var secondary = document.getElementById("cta-secondary");
+      var chip = document.getElementById("not-found-path");
+      if (chip) chip.textContent = path;
+      if (inMastery) {
+        if (message) {
+          message.textContent = "This MEAL Mastery page is not published yet. New chapters are released in batches, and every published chapter is listed on the Mastery dashboard.";
+        }
+        if (primary) {
+          primary.textContent = "Open the MEAL Mastery dashboard";
+          primary.href = base + "mastery/";
+        }
+        if (secondary) {
+          secondary.hidden = false;
+          secondary.textContent = "Return to MEAL Field Lab";
+          secondary.href = base;
+        }
+      } else {
+        if (message) {
+          message.textContent = "Return to the course dashboard and continue the Project TUMAINI simulation.";
+        }
+        if (primary) {
+          primary.textContent = "Return to MEAL Field Lab";
+          primary.href = base;
+        }
+        if (secondary) secondary.hidden = true;
+      }
+    }());
+  </script>
 </body>
 </html>

@@ -121,13 +121,36 @@ def _word_count(markdown_text: str) -> int:
 def _chapter_sidebar(chapters: list[dict[str, Any]], active_id: str) -> str:
     items: list[str] = []
     for chapter in chapters:
-        active = " aria-current=\"page\"" if chapter["id"] == active_id else ""
         title = html.escape(str(chapter.get("title", chapter["id"])))
-        items.append(
-            f'<a class="mastery-sidebar-link" href="{chapter["id"]}.html"{active}>'
-            f'<span>{chapter["id"].upper()}</span><span>{title}</span></a>'
-        )
+        code = chapter["id"].upper()
+        if chapter["id"] == active_id:
+            items.append(
+                f'<a class="mastery-sidebar-link" href="{chapter["id"]}.html" aria-current="page">'
+                f'<span>{code}</span><span>{title}</span></a>'
+            )
+        elif chapter.get("available"):
+            items.append(
+                f'<a class="mastery-sidebar-link" href="{chapter["id"]}.html">'
+                f'<span>{code}</span><span>{title}</span></a>'
+            )
+        else:
+            # Unpublished chapters get a dimmed, non-interactive row so the
+            # sidebar never advertises a link to a page that does not exist.
+            items.append(
+                f'<span class="mastery-sidebar-link mastery-sidebar-locked">'
+                f'<span>{code}</span><span>{title}</span></span>'
+            )
     return "\n".join(items)
+
+
+def _available_neighbour(chapters: list[dict[str, Any]], index: int, step: int) -> dict[str, Any] | None:
+    """Return the nearest published chapter before or after index, or None."""
+    position = index + step
+    while 0 <= position < len(chapters):
+        if chapters[position].get("available"):
+            return chapters[position]
+        position += step
+    return None
 
 
 def _render_page(template: str, metadata: dict[str, Any], body_html: str, toc: str,
@@ -138,13 +161,12 @@ def _render_page(template: str, metadata: dict[str, Any], body_html: str, toc: s
     hours = html.escape(str(metadata["hours"]))
     words = _word_count(markdown_text)
     minutes = max(1, round(words / 200))
+    prev = _available_neighbour(chapters, index, -1)
     prev_link = ""
-    next_link = ""
-    if index > 0:
-        prev = chapters[index - 1]
+    if prev is not None:
         prev_link = f'<a class="chapter-step" href="{prev["id"]}.html"><span>Previous</span><strong>{html.escape(prev["title"])}</strong></a>'
-    if index + 1 < len(chapters):
-        nxt = chapters[index + 1]
+    nxt = _available_neighbour(chapters, index, 1)
+    if nxt is not None:
         next_link = f'<a class="chapter-step chapter-step-next" href="{nxt["id"]}.html"><span>Next</span><strong>{html.escape(nxt["title"])}</strong></a>'
     else:
         next_link = '<a class="chapter-step chapter-step-next" href="index.html"><span>Next</span><strong>Return to track overview</strong></a>'

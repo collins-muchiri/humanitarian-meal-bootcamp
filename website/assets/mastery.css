@@ -70,6 +70,11 @@
 .mastery-chapter-foot { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: auto; padding-top: 12px; color: var(--mastery-muted); font-size: 10px; }
 .mastery-complete-control { display: inline-flex; align-items: center; gap: 6px; font-size: 10px; cursor: pointer; }
 .mastery-complete-control input { accent-color: #1b6758; }
+.mastery-chapter-card.is-locked { border-style: dashed; background: #fbfcfa; }
+.mastery-chapter-card.is-locked:hover { border-color: var(--mastery-line); box-shadow: none; }
+.mastery-chapter-soon h3 { margin: 10px 0 6px; color: var(--mastery-muted); }
+.mastery-soon-tag { display: inline-block; padding: 3px 8px; border: 1px solid var(--mastery-line); border-radius: 999px; background: #eef3ef; color: var(--mastery-muted); font-size: 9px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+.mastery-sidebar-locked { opacity: .55; }
 .mastery-crosswalk { width: 100%; border-collapse: collapse; border: 1px solid var(--mastery-line); border-radius: 12px; overflow: hidden; background: #fff; font-size: 11px; }
 .mastery-crosswalk th, .mastery-crosswalk td { padding: 10px 12px; border-bottom: 1px solid var(--mastery-line); text-align: left; vertical-align: top; }
 .mastery-crosswalk th { color: #31584d; background: #edf5ef; font-size: 10px; letter-spacing: .06em; text-transform: uppercase; }
