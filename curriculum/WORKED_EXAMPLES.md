@@ -61,7 +61,7 @@ All figures are training results from the repository's CSV files. They are not e
 | TUM-PDM-0038 | Two identical rows | Retain one canonical row and log one duplicate | All fields match |
 | TUM-PDM-0089 | Two identical rows | Retain one canonical row and log one duplicate | All fields match |
 
-**DQA report wording.** The raw PDM file contains 123 rows and 120 unique submission IDs. Three submission IDs have one additional identical row each. The three extra rows were removed from the analysis copy under a documented exact-match rule. The raw file was preserved. The source extract has no submission-created timestamp, so the report does not claim which copy was submitted first.
+**DQA report wording.** The raw PDM file contains 123 rows and 120 unique submission IDs. Three submission IDs have one additional identical row each. The three extra rows were removed from the analysis copy under a documented exact-match rule. The raw file was preserved. The source extract has no submission-created timestamp, so the report does not claim which copy was submitted first. Compare the 120-row analysis copy with [the PDM DQA log](../tools/data/post_distribution_monitoring_dqa_log.csv) and [the DQA notes](../tools/data/POST_DISTRIBUTION_MONITORING_DQA_NOTES.md). The copy includes provisional and unresolved items; it is not a fully validated truth set.
 
 **Mistakes to avoid.** Deleting rows in the raw file; deduplicating on household_id alone; assuming different submissions from the same household are duplicates; claiming a time order that the available fields cannot demonstrate.
 
@@ -73,10 +73,10 @@ All figures are training results from the repository's CSV files. They are not e
 
 Two examples are:
 
-| household_id | PDM community and date values | Baseline community | What must be checked |
+| household_id | PDM community and household size values | Baseline registration value | What must be checked |
 |---|---|---|---|
-| TUM-BL-0120 | Maji A on 2026-11-16 and Riverbend C on 2026-11-25 | Check baseline source value | Was there a documented household move, an incorrect ID, or a wrong community entry? |
-| TUM-BL-0104 | Maji A on 2026-11-01 and Kijani B on 2026-11-20 | Check baseline source value | Was there a documented household move, an incorrect ID, or a wrong community entry? |
+| TUM-BL-0120 | Maji A, size 3, on 2026-11-16; Riverbend C, size 6, on 2026-11-25 | Riverbend C, size 4 | Was there a documented household move, a household size change, an incorrect ID, or a wrong community entry? |
+| TUM-BL-0104 | Maji A, size 5, on 2026-11-01; Kijani B, size 3, on 2026-11-20 | Kijani B, size 6 | Was there a documented household move, a household size change, an incorrect ID, or a wrong community entry? |
 
 **Steps.**
 
