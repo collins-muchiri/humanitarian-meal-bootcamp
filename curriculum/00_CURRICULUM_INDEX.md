@@ -33,7 +33,7 @@ The datasets use Maji A, Kijani B and Riverbend C as canonical community labels.
 
 ## Using the curriculum with the interactive course website
 
-The interactive website in the `website/` directory is a companion for self-paced preparation and revision. It provides:
+The [live interactive website](https://collins-muchiri.github.io/humanitarian-meal-bootcamp/) in the `website/` directory is a companion for self-paced preparation and revision. It provides:
 
 1. Course dashboard with the four-week journey and local progress.
 2. Daily lessons linked to the session plans, missions and deliverables.
