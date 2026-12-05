@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" viewBox="0 0 1000 180">
+<title id="title">Accountability to Affected Populations conceptual diagram</title>
+<desc id="desc">A left-to-right loop: Channels, Single log, Triage, Act and respond, Close the loop, Quarterly review. Sensitive category 5 records leave the routine path through a safe referral before response.</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#475569"/></marker></defs>
+<rect x="20" y="55" width="140" height="62" rx="9" fill="#eef2ff" stroke="#334155" stroke-width="2"/>
+<text x="90" y="92" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#172554">Channels</text>
+<line x1="162" y1="86" x2="181" y2="86" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="184" y="55" width="140" height="62" rx="9" fill="#eef2ff" stroke="#334155" stroke-width="2"/>
+<text x="254" y="92" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#172554">Single log</text>
+<line x1="326" y1="86" x2="345" y2="86" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="348" y="55" width="140" height="62" rx="9" fill="#eef2ff" stroke="#334155" stroke-width="2"/>
+<text x="418" y="92" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#172554">Triage</text>
+<line x1="490" y1="86" x2="509" y2="86" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="512" y="55" width="140" height="62" rx="9" fill="#eef2ff" stroke="#334155" stroke-width="2"/>
+<text x="582" y="92" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#172554">Act and respond</text>
+<line x1="654" y1="86" x2="673" y2="86" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="676" y="55" width="140" height="62" rx="9" fill="#eef2ff" stroke="#334155" stroke-width="2"/>
+<text x="746" y="92" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#172554">Close the loop</text>
+<line x1="818" y1="86" x2="837" y2="86" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="840" y="55" width="140" height="62" rx="9" fill="#eef2ff" stroke="#334155" stroke-width="2"/>
+<text x="910" y="92" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#172554">Quarterly review</text>
+</svg>

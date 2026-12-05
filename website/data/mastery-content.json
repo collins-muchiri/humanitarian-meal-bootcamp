@@ -194,340 +194,640 @@
       "title": "Indicators",
       "level": "L1",
       "hours": 10,
-      "prerequisites": [],
-      "outcomes": [],
-      "verified_on": "",
-      "sources": [],
-      "datasets_used": [],
+      "prerequisites": [
+        "c03",
+        "c04"
+      ],
+      "outcomes": [
+        "Apply the eight indicator quality tests of unit, numerator, denominator, baseline, target, source, frequency and owner to each Programme A result.",
+        "Choose correctly between absolute numbers, percentages and rates, and state the denominator for every percentage reported.",
+        "Pair leading and lagging indicators into a monitoring rhythm that supports timely management decisions.",
+        "Identify Goodhart risks and attach a verification check to every indicator that could be gamed.",
+        "Register indicators in a PIRS with disaggregation, verification steps and version control."
+      ],
+      "verified_on": "2026-12-05",
+      "sources": [
+        "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html",
+        "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html",
+        "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+      ],
+      "datasets_used": [
+        "plots_transects",
+        "scouts_assessments"
+      ],
       "gate": null,
       "page": "mastery/c05.html",
       "source": "mastery/source/c05.md",
       "quiz": "mastery/quizzes/c05.json",
-      "reading_minutes": null,
-      "available": false
+      "reading_minutes": 10,
+      "available": true
     },
     {
       "id": "c06",
       "title": "Designing the MEAL System",
       "level": "L1",
       "hours": 10,
-      "prerequisites": [],
-      "outcomes": [],
-      "verified_on": "",
-      "sources": [],
+      "prerequisites": [
+        "c05"
+      ],
+      "outcomes": [
+        "Design a MEAL plan from information needs and decisions rather than from tools or donor templates.",
+        "Describe the data flow, roles and responsibilities for one monitoring stream from collection to decision forum.",
+        "Build a consolidated reporting calendar across the three MMT grants and label provisional dates correctly.",
+        "Allocate a MEAL budget inside the 7 percent ceiling of EUR 168,000 with a routine versus periodic cost split."
+      ],
+      "verified_on": "2026-12-05",
+      "sources": [
+        "https://handbook.corehumanitarianstandard.org/en/chs/2024",
+        "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html",
+        "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+      ],
       "datasets_used": [],
       "gate": null,
       "page": "mastery/c06.html",
       "source": "mastery/source/c06.md",
       "quiz": "mastery/quizzes/c06.json",
-      "reading_minutes": null,
-      "available": false
+      "reading_minutes": 9,
+      "available": true
     },
     {
       "id": "c07",
       "title": "Quantitative Methods and Sampling",
       "level": "L1",
       "hours": 12,
-      "prerequisites": [],
-      "outcomes": [],
-      "verified_on": "",
-      "sources": [],
-      "datasets_used": [],
+      "prerequisites": [
+        "c05"
+      ],
+      "outcomes": [
+        "Distinguish population, sampling frame and sample and restrict claims to what the frame supports.",
+        "Compare probability designs (simple random, systematic, stratified, cluster) with non-probability designs and justify a selection.",
+        "Compute indicative sample sizes with stated assumptions for margin of error and design effect, without inventing software outputs.",
+        "Explain panel design, attrition and bias risks using the two-round hh_panel frame of 400 households."
+      ],
+      "verified_on": "2026-12-05",
+      "sources": [
+        "https://www.wfp.org/publications/consolidated-approach-reporting-indicators-food-security-cari",
+        "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html",
+        "https://www.unevaluation.org/2016-Norms-and-Standards"
+      ],
+      "datasets_used": [
+        "hh_panel"
+      ],
       "gate": null,
       "page": "mastery/c07.html",
       "source": "mastery/source/c07.md",
       "quiz": "mastery/quizzes/c07.json",
-      "reading_minutes": null,
-      "available": false
+      "reading_minutes": 10,
+      "available": true
     },
     {
       "id": "c08",
       "title": "Qualitative and Participatory Methods",
       "level": "L1",
       "hours": 10,
-      "prerequisites": [],
-      "outcomes": [],
-      "verified_on": "",
-      "sources": [],
-      "datasets_used": [],
+      "prerequisites": [
+        "c05"
+      ],
+      "outcomes": [
+        "Choose between focus group discussions, key informant interviews and structured observation for a given MMT question and justify the choice.",
+        "Apply the participation spectrum to distinguish genuine influence from attendance in conservancy processes.",
+        "Facilitate a focus group discussion using open questions, probing and balanced participation in the language participants prefer.",
+        "Judge when saturation and triangulation support a credible qualitative finding and state the limits of that judgement.",
+        "Prepare the six synthetic MMT transcripts for analysis, documenting translation and anonymity decisions."
+      ],
+      "verified_on": "2026-12-05",
+      "sources": [
+        "https://handbook.corehumanitarianstandard.org/en/chs/2024",
+        "https://www.unevaluation.org/2016-Norms-and-Standards",
+        "https://www.gida-global.org/care",
+        "https://afrea.org/made-in-africa-evaluation-mae/",
+        "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+      ],
+      "datasets_used": [
+        "fgd_transcripts"
+      ],
       "gate": null,
       "page": "mastery/c08.html",
       "source": "mastery/source/c08.md",
       "quiz": "mastery/quizzes/c08.json",
-      "reading_minutes": null,
-      "available": false
+      "reading_minutes": 10,
+      "available": true
     },
     {
       "id": "c09",
       "title": "Digital Data Collection",
       "level": "L1",
       "hours": 12,
-      "prerequisites": [],
-      "outcomes": [],
-      "verified_on": "",
-      "sources": [],
-      "datasets_used": [],
+      "prerequisites": [
+        "c06"
+      ],
+      "outcomes": [
+        "Specify a digital data collection design for an MMT information need, including identifiers, skip logic and constraints.",
+        "Plan a low-connectivity collection workflow with offline capture, store and forward sync and a paper fallback route.",
+        "Operate a quality flag review workflow for sensor data and state what a flag does and does not prove.",
+        "Map the data flow from device capture to secure storage with owners, checks and version control.",
+        "Prepare a pilot and training plan before any digital rollout."
+      ],
+      "verified_on": "2026-12-05",
+      "sources": [
+        "https://handbook.corehumanitarianstandard.org/en/chs/2024",
+        "https://spherestandards.org/handbook/",
+        "https://www.wfp.org/publications/consolidated-approach-reporting-indicators-food-security-cari",
+        "https://www.odpc.go.ke/",
+        "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+      ],
+      "datasets_used": [
+        "wash_sensors"
+      ],
       "gate": null,
       "page": "mastery/c09.html",
       "source": "mastery/source/c09.md",
       "quiz": "mastery/quizzes/c09.json",
-      "reading_minutes": null,
-      "available": false
+      "reading_minutes": 10,
+      "available": true
     },
     {
       "id": "c10",
       "title": "Data Management, Ethics and Protection",
       "level": "L1",
       "hours": 10,
-      "prerequisites": [],
-      "outcomes": [],
-      "verified_on": "",
-      "sources": [],
-      "datasets_used": [],
+      "prerequisites": [
+        "c08",
+        "c09"
+      ],
+      "outcomes": [
+        "Map the data lifecycle for an MMT collection from planning to deletion, with an owner at every stage.",
+        "Draft consent language and apply minimisation, pseudonymisation and access control to a real collection.",
+        "Handle CFM category 5 records through safe referral without treating a referral as a closure.",
+        "State the safeguarding referral boundary and justify why MEAL staff never investigate allegations.",
+        "Describe a breach response plan and mark Kenya DPA 2019 and GDPR specifics as UNVERIFIED pending current-law checks."
+      ],
+      "verified_on": "2026-12-05",
+      "sources": [
+        "https://www.odpc.go.ke/",
+        "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+        "https://handbook.corehumanitarianstandard.org/en/chs/2024",
+        "https://spherestandards.org/handbook/",
+        "https://iatistandard.org/en/"
+      ],
+      "datasets_used": [
+        "cfm_log"
+      ],
       "gate": "G2",
       "page": "mastery/c10.html",
       "source": "mastery/source/c10.md",
       "quiz": "mastery/quizzes/c10.json",
-      "reading_minutes": null,
-      "available": false
+      "reading_minutes": 10,
+      "available": true
     },
     {
       "id": "c11",
       "title": "Quantitative Analysis",
       "level": "L2",
       "hours": 12,
-      "prerequisites": [],
-      "outcomes": [],
-      "verified_on": "",
-      "sources": [],
-      "datasets_used": [],
+      "prerequisites": [
+        "c07",
+        "c10"
+      ],
+      "outcomes": [
+        "Clean and validate a two-round panel dataset and document every correction in a reproducible log.",
+        "Compute and interpret descriptive statistics by treatment arm and round, including counts, means, spread, outliers and missing data.",
+        "Compute a difference-in-differences estimate and report it with a robust standard error and a 95 percent confidence interval.",
+        "State the assumptions and limits of the design and write an interpretation that does not overclaim causality."
+      ],
+      "verified_on": "2026-12-05",
+      "sources": [
+        "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html",
+        "https://www.unevaluation.org/2016-Norms-and-Standards",
+        "https://www.odpc.go.ke/",
+        "https://www.oecd.org/dac/effectiveness/45827300.pdf"
+      ],
+      "datasets_used": [
+        "hh_panel"
+      ],
       "gate": null,
       "page": "mastery/c11.html",
       "source": "mastery/source/c11.md",
       "quiz": "mastery/quizzes/c11.json",
-      "reading_minutes": null,
-      "available": false
+      "reading_minutes": 10,
+      "available": true
     },
     {
       "id": "c12",
       "title": "Qualitative Analysis",
       "level": "L2",
       "hours": 10,
-      "prerequisites": [],
-      "outcomes": [],
-      "verified_on": "",
-      "sources": [],
-      "datasets_used": [],
+      "prerequisites": [
+        "c08"
+      ],
+      "outcomes": [
+        "Describe the qualitative analysis cycle from field memos and transcription to validated themes and findings.",
+        "Build and apply a code frame to the six MMT transcripts and record every coding decision in an audit trail.",
+        "Plan translation, back-translation and inter-coder checks for multilingual FGD data.",
+        "Write findings that integrate quotes ethically, with anonymity, consent basis and translation status made explicit."
+      ],
+      "verified_on": "2026-12-05",
+      "sources": [
+        "https://www.unevaluation.org/2016-Norms-and-Standards",
+        "https://afrea.org/made-in-africa-evaluation-mae/",
+        "https://www.gida-global.org/care",
+        "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+      ],
+      "datasets_used": [
+        "fgd_transcripts"
+      ],
       "gate": null,
       "page": "mastery/c12.html",
       "source": "mastery/source/c12.md",
       "quiz": "mastery/quizzes/c12.json",
-      "reading_minutes": null,
-      "available": false
+      "reading_minutes": 10,
+      "available": true
     },
     {
       "id": "c13",
       "title": "Monitoring Operations",
       "level": "L2",
       "hours": 12,
-      "prerequisites": [],
-      "outcomes": [],
-      "verified_on": "",
-      "sources": [],
-      "datasets_used": [],
+      "prerequisites": [
+        "c06",
+        "c11"
+      ],
+      "outcomes": [
+        "Design a monthly monitoring routine with named owners, dates and quality assurance steps.",
+        "Apply field data quality assurance through validation rules, spot checks and back-checks.",
+        "Manage exceptions in sensor and field data streams with documented owners, resolutions and annotations.",
+        "Maintain a tracker summary that reports timeliness, completeness and quality flags honestly."
+      ],
+      "verified_on": "2026-12-05",
+      "sources": [
+        "https://handbook.corehumanitarianstandard.org/en/chs/2024",
+        "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html",
+        "https://spherestandards.org/handbook/"
+      ],
+      "datasets_used": [
+        "plots_transects",
+        "wash_sensors"
+      ],
       "gate": null,
       "page": "mastery/c13.html",
       "source": "mastery/source/c13.md",
       "quiz": "mastery/quizzes/c13.json",
-      "reading_minutes": null,
-      "available": false
+      "reading_minutes": 10,
+      "available": true
     },
     {
       "id": "c14",
       "title": "Visualisation, Reporting and Use",
       "level": "L2",
       "hours": 12,
-      "prerequisites": [],
-      "outcomes": [],
-      "verified_on": "",
-      "sources": [],
-      "datasets_used": [],
+      "prerequisites": [
+        "c11",
+        "c12",
+        "c13"
+      ],
+      "outcomes": [
+        "Choose chart forms that match the question, the data type and the audience.",
+        "Apply honesty checks to axes, denominators, disaggregation and uncertainty before any product is published.",
+        "Produce a decision-ready product set: a dashboard view, a two-page brief and a donor report section.",
+        "Run a data use routine that ties each product to a named forum, decision owner and recorded follow-up."
+      ],
+      "verified_on": "2026-12-05",
+      "sources": [
+        "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html",
+        "https://handbook.corehumanitarianstandard.org/en/chs/2024",
+        "https://www.unevaluation.org/2016-Norms-and-Standards"
+      ],
+      "datasets_used": [
+        "hh_panel",
+        "wash_sensors"
+      ],
       "gate": "G3",
       "page": "mastery/c14.html",
       "source": "mastery/source/c14.md",
       "quiz": "mastery/quizzes/c14.json",
-      "reading_minutes": null,
-      "available": false
+      "reading_minutes": 10,
+      "available": true
     },
     {
       "id": "c15",
       "title": "Evaluation Fundamentals and Management",
       "level": "L3",
       "hours": 14,
-      "prerequisites": [],
-      "outcomes": [],
-      "verified_on": "",
-      "sources": [],
+      "prerequisites": [
+        "c14"
+      ],
+      "outcomes": [
+        "Draft evaluation purpose, questions and terms of reference for a mid-term evaluation of MMT Programme A that state users, uses and decisions.",
+        "Apply the six OECD DAC criteria as plain-language evaluation questions without inventing definitions or thresholds.",
+        "Plan evaluator selection, independence safeguards, conflict-of-interest handling and a reference group within the EUR 168,000 MEAL budget ceiling.",
+        "Manage an evaluation from inception report to management response, recording what changes as a result."
+      ],
+      "verified_on": "2026-12-05",
+      "sources": [
+        "https://www.unevaluation.org/2016-Norms-and-Standards",
+        "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html",
+        "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html",
+        "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+      ],
       "datasets_used": [],
       "gate": null,
       "page": "mastery/c15.html",
       "source": "mastery/source/c15.md",
       "quiz": "mastery/quizzes/c15.json",
-      "reading_minutes": null,
-      "available": false
+      "reading_minutes": 10,
+      "available": true
     },
     {
       "id": "c16",
       "title": "Impact Evaluation and Causal Inference",
       "level": "L3",
       "hours": 16,
-      "prerequisites": [],
-      "outcomes": [],
-      "verified_on": "",
-      "sources": [],
-      "datasets_used": [],
+      "prerequisites": [
+        "c07",
+        "c11",
+        "c15"
+      ],
+      "outcomes": [
+        "Explain the counterfactual and classify common internal validity threats in an MMT-style household panel.",
+        "Interpret the hh_panel difference-in-differences estimate of KES 1,510.69 with its HC1 standard error and confidence interval, including what the parallel trends assumption supports and limits.",
+        "Choose among descriptive, before-after, comparison-group and difference-in-differences designs against stated decision needs.",
+        "Write a causal design choice memo that separates what the design supports from what it cannot support."
+      ],
+      "verified_on": "2026-12-05",
+      "sources": [
+        "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html",
+        "https://www.unevaluation.org/2016-Norms-and-Standards",
+        "https://handbook.corehumanitarianstandard.org/en/chs/2024",
+        "https://www.gida-global.org/care"
+      ],
+      "datasets_used": [
+        "hh_panel"
+      ],
       "gate": null,
       "page": "mastery/c16.html",
       "source": "mastery/source/c16.md",
       "quiz": "mastery/quizzes/c16.json",
-      "reading_minutes": null,
-      "available": false
+      "reading_minutes": 10,
+      "available": true
     },
     {
       "id": "c17",
       "title": "Theory-Based and Participatory Evaluation",
       "level": "L3",
       "hours": 14,
-      "prerequisites": [],
-      "outcomes": [],
-      "verified_on": "",
-      "sources": [],
-      "datasets_used": [],
+      "prerequisites": [
+        "c12",
+        "c15"
+      ],
+      "outcomes": [
+        "Plan a theory-based evaluation that tests Programme A pathways and rival explanations using contribution analysis logic.",
+        "Design participatory evaluation steps that shift who frames questions, collects and interprets evidence.",
+        "Apply utilisation-focused and Made in Africa Evaluation considerations to MMT's pastoralist context.",
+        "Facilitate a most significant change style story collection and selection process with documented selection reasons."
+      ],
+      "verified_on": "2026-12-05",
+      "sources": [
+        "https://afrea.org/made-in-africa-evaluation-mae/",
+        "https://www.unevaluation.org/2016-Norms-and-Standards",
+        "https://www.oecd.org/dac/effectiveness/45827300.pdf",
+        "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+      ],
+      "datasets_used": [
+        "fgd_transcripts"
+      ],
       "gate": null,
       "page": "mastery/c17.html",
       "source": "mastery/source/c17.md",
       "quiz": "mastery/quizzes/c17.json",
-      "reading_minutes": null,
-      "available": false
+      "reading_minutes": 10,
+      "available": true
     },
     {
       "id": "c18",
       "title": "Economic Evaluation and Value for Money",
       "level": "L3",
       "hours": 12,
-      "prerequisites": [],
-      "outcomes": [],
-      "verified_on": "",
-      "sources": [],
-      "datasets_used": [],
+      "prerequisites": [
+        "c11",
+        "c15"
+      ],
+      "outcomes": [
+        "Build an ingredient-based cost model for an MMT programme component and compute a defensible cost per output.",
+        "Compute and interpret cost per outcome using the hh_panel DiD result, stating attribution and transferability limits.",
+        "Distinguish economy, efficiency, effectiveness and equity, and apply all four in a value for money judgement.",
+        "Present value for money findings with labelled assumptions, equity analysis and no false precision."
+      ],
+      "verified_on": "2026-12-05",
+      "sources": [
+        "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html",
+        "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html",
+        "https://www.unevaluation.org/2016-Norms-and-Standards"
+      ],
+      "datasets_used": [
+        "hh_panel",
+        "scouts_assessments"
+      ],
       "gate": "G4",
       "page": "mastery/c18.html",
       "source": "mastery/source/c18.md",
       "quiz": "mastery/quizzes/c18.json",
-      "reading_minutes": null,
-      "available": false
+      "reading_minutes": 11,
+      "available": true
     },
     {
       "id": "c19",
       "title": "Accountability to Affected Populations",
       "level": "L4",
       "hours": 14,
-      "prerequisites": [],
-      "outcomes": [],
-      "verified_on": "",
-      "sources": [],
-      "datasets_used": [],
+      "prerequisites": [
+        "c10",
+        "c14"
+      ],
+      "outcomes": [
+        "Design an AAP system for an MMT grant that specifies information provision, participation, feedback channels, response standards and closing-the-loop evidence.",
+        "Analyse the synthetic cfm_log dataset to report closure rates, time to close, channel equity and referral volumes without counting referrals as closures.",
+        "Apply the safe referral boundary for sensitive category 5 records and respect the limits of the MEAL role.",
+        "Evaluate an MMT feedback process against the CHS 2024 accountability definition and prioritise corrective actions with owners and dates."
+      ],
+      "verified_on": "2026-12-05",
+      "sources": [
+        "https://handbook.corehumanitarianstandard.org/en/chs/2024",
+        "https://www.odpc.go.ke/",
+        "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+      ],
+      "datasets_used": [
+        "cfm_log"
+      ],
       "gate": null,
       "page": "mastery/c19.html",
       "source": "mastery/source/c19.md",
       "quiz": "mastery/quizzes/c19.json",
-      "reading_minutes": null,
-      "available": false
+      "reading_minutes": 10,
+      "available": true
     },
     {
       "id": "c20",
       "title": "Learning and Adaptive Management",
       "level": "L4",
       "hours": 12,
-      "prerequisites": [],
-      "outcomes": [],
-      "verified_on": "",
-      "sources": [],
+      "prerequisites": [
+        "c19"
+      ],
+      "outcomes": [
+        "Build a learning and adaptive management plan for MMT Programme A that names learning questions, evidence sources, review cadence, decision forums and adaptation triggers.",
+        "Run an after-action review and a pause-and-reflect cycle that produce decision-log entries with evidence, owners, dates and follow-up checks.",
+        "Distinguish documented adaptation within a results architecture from undocumented target tampering, and explain the governance difference.",
+        "Assess the culture and incentive conditions that determine whether MMT evidence changes practice."
+      ],
+      "verified_on": "2026-12-05",
+      "sources": [
+        "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html",
+        "https://www.oecd.org/dac/effectiveness/45827300.pdf",
+        "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+      ],
       "datasets_used": [],
       "gate": null,
       "page": "mastery/c20.html",
       "source": "mastery/source/c20.md",
       "quiz": "mastery/quizzes/c20.json",
-      "reading_minutes": null,
-      "available": false
+      "reading_minutes": 9,
+      "available": true
     },
     {
       "id": "c21",
       "title": "Sector Playbooks and Biodiversity MRV",
       "level": "L4",
       "hours": 16,
-      "prerequisites": [],
-      "outcomes": [],
-      "verified_on": "",
-      "sources": [],
-      "datasets_used": [],
+      "prerequisites": [
+        "c13",
+        "c19"
+      ],
+      "outcomes": [
+        "Assemble a sector playbook practice note that translates MMT evidence into indicator menus, checklists and referral routes for a chosen sector.",
+        "Design a biodiversity MRV monitoring plan for Programme A using plots_transects indicators, the 3 transects x 100 points line-point intercept method and the defined recovery threshold.",
+        "Integrate the scout certification pipeline, which certifies only when the score is at least 80 AND attendance is at least 80 percent, into the MRV quality assurance chain.",
+        "Mark Kenyan biodiversity policy dependencies for institutions such as KWS and KWCA as UNVERIFIED and apply the verify-current-version rule."
+      ],
+      "verified_on": "2026-12-05",
+      "sources": [
+        "https://www.cbd.int/",
+        "https://www.kws.go.ke/",
+        "https://www.kwca.or.ke/"
+      ],
+      "datasets_used": [
+        "plots_transects",
+        "scouts_assessments"
+      ],
       "gate": "G5",
       "page": "mastery/c21.html",
       "source": "mastery/source/c21.md",
       "quiz": "mastery/quizzes/c21.json",
-      "reading_minutes": null,
-      "available": false
+      "reading_minutes": 10,
+      "available": true
     },
     {
       "id": "c22",
       "title": "Digital and Advanced MEAL",
       "level": "L5",
       "hours": 12,
-      "prerequisites": [],
-      "outcomes": [],
-      "verified_on": "",
-      "sources": [],
-      "datasets_used": [],
+      "prerequisites": [
+        "c09",
+        "c21"
+      ],
+      "outcomes": [
+        "Design an end-to-end digital MEAL data pipeline from field and sensor inputs to a decision-grade dashboard, with validation rules and a quality-flag review workflow.",
+        "Explain interoperability options, including open reporting standards, and mark version-sensitive claims such as IATI for verification before use.",
+        "Evaluate opportunities and risks of AI and automated analytics in a MEAL system, including bias, opacity and Goodhart effects.",
+        "Apply responsible automation, human-in-the-loop safeguards and remote monitoring ethics in a low-connectivity field context."
+      ],
+      "verified_on": "2026-12-05",
+      "sources": [
+        "https://iatistandard.org/en/",
+        "https://www.odpc.go.ke/",
+        "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+        "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+      ],
+      "datasets_used": [
+        "wash_sensors"
+      ],
       "gate": null,
       "page": "mastery/c22.html",
       "source": "mastery/source/c22.md",
       "quiz": "mastery/quizzes/c22.json",
-      "reading_minutes": null,
-      "available": false
+      "reading_minutes": 11,
+      "available": true
     },
     {
       "id": "c23",
       "title": "MEAL Leadership and the Profession",
       "level": "L5",
       "hours": 12,
-      "prerequisites": [],
-      "outcomes": [],
-      "verified_on": "",
-      "sources": [],
+      "prerequisites": [
+        "c20",
+        "c22"
+      ],
+      "outcomes": [
+        "Design a MEAL team structure with roles, decision rights and a supervision rhythm across HQ and field offices within a stated budget ceiling.",
+        "Apply influencing-without-authority strategies, including evidence briefs and decision forums, to protect evidence integrity under organisational pressure.",
+        "Relate MMT practice to professional standards and voluntary evaluation organisations, paraphrasing norms without inventing requirements.",
+        "Articulate the ethics of MEAL leadership, including independence, protection from retaliation and the safeguarding referral boundary."
+      ],
+      "verified_on": "2026-12-05",
+      "sources": [
+        "https://www.unevaluation.org/2016-Norms-and-Standards",
+        "https://afrea.org/made-in-africa-evaluation-mae/",
+        "https://handbook.corehumanitarianstandard.org/en/chs/2024",
+        "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+      ],
       "datasets_used": [],
       "gate": null,
       "page": "mastery/c23.html",
       "source": "mastery/source/c23.md",
       "quiz": "mastery/quizzes/c23.json",
-      "reading_minutes": null,
-      "available": false
+      "reading_minutes": 10,
+      "available": true
     },
     {
       "id": "c24",
       "title": "Capstone: Full MEAL System Defence",
       "level": "L5",
       "hours": 20,
-      "prerequisites": [],
-      "outcomes": [],
-      "verified_on": "",
-      "sources": [],
-      "datasets_used": [],
+      "prerequisites": [
+        "c10",
+        "c14",
+        "c18",
+        "c21",
+        "c22",
+        "c23"
+      ],
+      "outcomes": [
+        "Assemble a complete, internally consistent MMT MEAL system across the six datasets, the charter, logframe, ToC, PIRS, protocols, analysis pack, AAP loop and learning products.",
+        "Present and defend the assembled system to a panel, answering questions with evidence pointers and honest unknowns.",
+        "Apply the track's integrity rules, including denominators, bounded causal claims, category 5 referral handling and UNVERIFIED marking of version-sensitive claims.",
+        "Score the defence against the Capstone rubric and complete a panellist Q&A self-assessment."
+      ],
+      "verified_on": "2026-12-05",
+      "sources": [
+        "https://handbook.corehumanitarianstandard.org/en/chs/2024",
+        "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html",
+        "https://www.unevaluation.org/2016-Norms-and-Standards",
+        "https://www.wfp.org/publications/consolidated-approach-reporting-indicators-food-security-cari",
+        "https://iatistandard.org/en/"
+      ],
+      "datasets_used": [
+        "hh_panel",
+        "plots_transects",
+        "cfm_log",
+        "scouts_assessments",
+        "wash_sensors",
+        "fgd_transcripts"
+      ],
       "gate": "Capstone",
       "page": "mastery/c24.html",
       "source": "mastery/source/c24.md",
       "quiz": "mastery/quizzes/c24.json",
-      "reading_minutes": null,
-      "available": false
+      "reading_minutes": 11,
+      "available": true
     }
   ]
 }

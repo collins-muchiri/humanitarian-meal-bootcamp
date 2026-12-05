@@ -1,0 +1,12 @@
+flowchart TD
+  A[Field schedule] --> B[Data collected on time]
+  B --> C[Validation and QA]
+  C --> D{Quality gate}
+  D -->|pass| E[Tracker dashboard]
+  D -->|review or fail| F[Exception list]
+  F --> G[Resolve or annotate]
+  G --> E
+  E --> H[Management action]
+  H --> I[Decision and follow-up]
+  I --> A
+  M[Missing data log] -. note .-> E

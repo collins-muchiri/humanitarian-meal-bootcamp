@@ -1,0 +1,43 @@
+{
+  "gate": "Capstone",
+  "title": "Full MEAL System Defence",
+  "pass_mark_percent": 70,
+  "critical_failures": [
+    "causal_overclaim",
+    "percentage_without_denominator",
+    "activity_as_outcome",
+    "category5_counted_as_closed",
+    "safeguarding_investigation_by_meal_staff",
+    "unlabelled_version_sensitive_claim"
+  ],
+  "criteria": [
+    {
+      "name": "System coherence",
+      "weight": 20
+    },
+    {
+      "name": "Results and evidence accuracy",
+      "weight": 20
+    },
+    {
+      "name": "Analysis quality and limitations",
+      "weight": 15
+    },
+    {
+      "name": "Accountability and safeguarding",
+      "weight": 15
+    },
+    {
+      "name": "Digital and data governance",
+      "weight": 10
+    },
+    {
+      "name": "Learning and adaptation",
+      "weight": 10
+    },
+    {
+      "name": "Defence performance and Q&A",
+      "weight": 10
+    }
+  ]
+}

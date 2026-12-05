@@ -1,0 +1,360 @@
+{
+  "chapter_id": "c06",
+  "title": "Designing the MEAL System",
+  "pass_mark_percent": 70,
+  "questions": [
+    {
+      "id": "c06-q01",
+      "type": "single",
+      "prompt": "What should come first when designing an MMT MEAL system?",
+      "options": [
+        {
+          "text": "Identify the decisions the system must serve and the information needs of each user.",
+          "correct": true,
+          "why": "The chapter's first principle is design from decisions and information needs; tools follow.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Choose the data collection application first.",
+          "correct": false,
+          "why": "Tools chosen before needs collect what the tool can store rather than what decisions require.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Copy the most demanding donor template.",
+          "correct": false,
+          "why": "Donor templates are obligations to consolidate, not the starting point of the design.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Hire a larger MEAL team.",
+          "correct": false,
+          "why": "Team size does not repair a system that lacks decision links, flow and calendar.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c06-q02",
+      "type": "single",
+      "prompt": "What is the MEAL budget ceiling for Programme A?",
+      "options": [
+        {
+          "text": "7 percent of EUR 2,400,000, a maximum of EUR 168,000 for 2026-2029.",
+          "correct": true,
+          "why": "The ceiling is 7 percent and the programme budget is EUR 2.4 million, giving EUR 168,000 across the programme period.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "EUR 168,000 per year, on top of the programme budget.",
+          "correct": false,
+          "why": "The figure is the whole envelope for 2026-2029, roughly EUR 42,000 per year, not an annual addition.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "7 percent of MMT's income across all three grants.",
+          "correct": false,
+          "why": "The ceiling is defined on Programme A's budget, not on organisation-wide income.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "10 percent, because that is a universal humanitarian standard.",
+          "correct": false,
+          "why": "Programme A's convention is 7 percent, and the chapter treats no share as universal.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c06-q03",
+      "type": "single",
+      "prompt": "Which MMT activity is routine monitoring rather than a periodic assessment?",
+      "options": [
+        {
+          "text": "Seasonal transect measurement on the 96 monitored plots.",
+          "correct": true,
+          "why": "It repeats every season on a fixed schedule, which is the definition of routine monitoring.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "The two-round household panel survey.",
+          "correct": false,
+          "why": "Panel rounds are scheduled, deeper periodic exercises.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "The mid-term evaluation.",
+          "correct": false,
+          "why": "An evaluation is a periodic assessment, not a repeating field routine.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "The organisation-wide donor audit.",
+          "correct": false,
+          "why": "An audit is an episodic external exercise, not part of the routine monitoring rhythm.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c06-q04",
+      "type": "single",
+      "prompt": "In a RACI matrix for the transect stream, who is accountable for validated plot data reaching the MMT database?",
+      "options": [
+        {
+          "text": "The named MEAL officer who validates and stores the data, as fixed in the data flow.",
+          "correct": true,
+          "why": "The matrix makes one named person accountable; shared accountability usually means none.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Whoever happens to enter the data last.",
+          "correct": false,
+          "why": "Accountability must be designed and named, not left to whoever touches the file.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "The donor, as recipient of the report.",
+          "correct": false,
+          "why": "Recipients are informed parties; accountability sits inside the programme.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "No one, because the database does it automatically.",
+          "correct": false,
+          "why": "Automation does not remove the need for a named accountable owner.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        }
+      ]
+    },
+    {
+      "id": "c06-q05",
+      "type": "single",
+      "prompt": "Why does MMT consolidate one reporting calendar across the three grants?",
+      "options": [
+        {
+          "text": "So teams collect once and report many times, avoiding duplicate household visits and missed deadlines.",
+          "correct": true,
+          "why": "One consolidated calendar is the workload and quality tool of the chapter.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Because the donors demand identical report formats.",
+          "correct": false,
+          "why": "The grants have different rhythms; consolidation serves MMT, not format uniformity.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "To merge the three programmes into a single grant.",
+          "correct": false,
+          "why": "The programmes remain separate; only the calendar and collections are consolidated.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Because all three grants share the same deadlines.",
+          "correct": false,
+          "why": "They do not: quarterly dashboards, semi-annual reports and annual reviews fall on different dates.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c06-q06",
+      "type": "multi",
+      "prompt": "Select every component a Programme A MEAL plan should contain.",
+      "options": [
+        {
+          "text": "An indicator matrix linked to the six approved Programme A results.",
+          "correct": true,
+          "why": "The matrix connects each approved result to its definition, source, frequency and owner.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "A data flow with named validation and storage owners.",
+          "correct": true,
+          "why": "Every handoff needs an owner and a check so data reaches decisions reliably.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "A consolidated reporting calendar and a budget allocation inside the 7 percent ceiling.",
+          "correct": true,
+          "why": "The calendar and budget make the plan feasible and honest about trade-offs.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "A separate uncoordinated data system for each grant.",
+          "correct": false,
+          "why": "Parallel systems duplicate collection and break the audit trail.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Software selection made before the information needs are mapped.",
+          "correct": false,
+          "why": "Tools come after decisions, needs, flow and roles are defined.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c06-q07",
+      "type": "single",
+      "prompt": "Two donor audits are due organisation-wide. Which MEAL plan feature most protects MMT?",
+      "options": [
+        {
+          "text": "A documented audit trail: dated file versions, defined sources, validation records and decision logs.",
+          "correct": true,
+          "why": "Traceability from source to reported value is exactly what an auditor tests.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Deleting older file versions to reduce clutter.",
+          "correct": false,
+          "why": "Deleting history destroys the trail an auditor needs to reconstruct a number.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Reporting only favourable results.",
+          "correct": false,
+          "why": "Selective reporting increases credibility and audit risk rather than reducing it.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Keeping the only copy of data on a personal laptop.",
+          "correct": false,
+          "why": "A single unprotected copy fails both security and traceability expectations.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        }
+      ]
+    },
+    {
+      "id": "c06-q08",
+      "type": "predict-output",
+      "prompt": "Programme A is worth EUR 2,400,000 and carries a 7 percent MEAL budget ceiling. What is the maximum total MEAL budget for the programme?",
+      "options": [
+        {
+          "text": "EUR 168,000.",
+          "correct": true,
+          "why": "EUR 2,400,000 multiplied by 0.07 gives EUR 168,000, the whole-envelope maximum for 2026-2029.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "EUR 16,800.",
+          "correct": false,
+          "why": "That is 0.7 percent of the budget; the ceiling is 7 percent.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "EUR 240,000.",
+          "correct": false,
+          "why": "That is 10 percent of the budget, above the stated ceiling.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "EUR 42,000.",
+          "correct": false,
+          "why": "That is roughly the per-year share of the envelope, not the maximum total.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c06-q09",
+      "type": "single",
+      "prompt": "Which statement about Programme B's quarterly dashboard deadline is correct?",
+      "options": [
+        {
+          "text": "The dashboard is due within 15 calendar days of quarter-end, recorded as a PROVISIONAL simulation assumption to check against the signed agreement.",
+          "correct": true,
+          "why": "The chapter states the rule and requires the provisional label until the contract is verified.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "It is due on the last day of the quarter itself.",
+          "correct": false,
+          "why": "The rule allows 15 calendar days after quarter-end, not same-day delivery.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "It is verified contract language needing no further check.",
+          "correct": false,
+          "why": "In this course the day-count is a provisional assumption, not verified text.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Programme B reports only twice a year, on 30 June and 31 December.",
+          "correct": false,
+          "why": "That rhythm belongs to Programme C; Programme B is quarterly.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c06-q10",
+      "type": "multi",
+      "prompt": "Select every practice that reduces the reporting burden of three grants on MMT field teams.",
+      "options": [
+        {
+          "text": "Build one consolidated calendar covering all three grants.",
+          "correct": true,
+          "why": "A single calendar exposes collisions and lets teams plan around every obligation.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Collect once and reuse the data for multiple obligations, with appropriate consent.",
+          "correct": true,
+          "why": "Reuse cuts duplicate visits, provided consent and data protection rules are respected.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Schedule periodic rounds early enough for cleaned data to exist before the report that needs it.",
+          "correct": true,
+          "why": "Lead time between collection and deadline is what makes reporting feasible.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Assign a named owner and a lead time to every calendar item.",
+          "correct": true,
+          "why": "Owned calendar items get done; unowned items become missed deadlines.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Let each grant run its own parallel field schedule.",
+          "correct": false,
+          "why": "Parallel schedules cause duplicate visits and calendar collisions.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c06-q11",
+      "type": "predict-output",
+      "prompt": "Programme B's quarter ends on 30 September. Under the provisional rule of 15 calendar days after quarter-end, by what date must the dashboard be complete?",
+      "options": [
+        {
+          "text": "15 October.",
+          "correct": true,
+          "why": "Counting 15 calendar days from 30 September lands on 15 October.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "30 September.",
+          "correct": false,
+          "why": "That is quarter-end itself; the rule allows days after it.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "5 October.",
+          "correct": false,
+          "why": "That is only 5 days after quarter-end, short of the 15-day window.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "20 October.",
+          "correct": false,
+          "why": "That is 20 days after quarter-end, beyond the 15-day window.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+flowchart LR
+  N[Information needs] --> M[Indicator matrix]
+  M --> P[Protocols and tools]
+  P --> F[Data flow and RACI]
+  F --> Q[Validation and QA]
+  Q --> C[Reporting calendar]
+  C --> D[Decision forums]
+  D --> L[Learning and feedback]
+  L --> N
+  B[MEAL budget ceiling] -. constrains .-> P
+  A[Audit trail] -. protects .-> Q

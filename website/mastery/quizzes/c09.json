@@ -1,0 +1,348 @@
+{
+  "chapter_id": "c09",
+  "title": "Digital Data Collection",
+  "pass_mark_percent": 70,
+  "questions": [
+    {
+      "id": "c09-q01",
+      "type": "single",
+      "prompt": "MMT wants to digitise borehole monitoring for Programme B. According to the chapter, where must the design start?",
+      "options": [
+        {
+          "text": "By writing down the decisions each field serves, who collects and reviews it, and where it must land.",
+          "correct": true,
+          "why": "The lifecycle begins with information needs and owners, and only then moves to form and tool decisions.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "By choosing the most popular mobile data platform.",
+          "correct": false,
+          "why": "Popularity is not a requirement; tool choice follows the defined needs and constraints.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "By buying tablets for every field office.",
+          "correct": false,
+          "why": "Hardware follows design; devices bought before the data flow map often serve the wrong process.",
+          "source": "https://spherestandards.org/handbook/"
+        },
+        {
+          "text": "By copying a form template from another NGO.",
+          "correct": false,
+          "why": "Imported templates embed someone else's decisions and rarely match MMT's fields or protection rules.",
+          "source": "https://spherestandards.org/handbook/"
+        }
+      ]
+    },
+    {
+      "id": "c09-q02",
+      "type": "predict-output",
+      "prompt": "In one quarter, wash_sensors.csv holds 1,260 rows: 1,148 pass, 83 review and 29 fail. What percentage of rows require human attention through the review workflow?",
+      "options": [
+        {
+          "text": "8.9 percent, because 112 of 1,260 rows are flagged review or fail.",
+          "correct": true,
+          "why": "83 plus 29 equals 112 flagged rows, and 112 divided by 1,260 is 8.9 percent.",
+          "source": "https://spherestandards.org/handbook/"
+        },
+        {
+          "text": "6.6 percent, because 83 rows are marked review.",
+          "correct": false,
+          "why": "That counts only review rows and omits the 29 fail rows, understating the workload at 112 rows.",
+          "source": "https://spherestandards.org/handbook/"
+        },
+        {
+          "text": "91.1 percent, because that share passed.",
+          "correct": false,
+          "why": "Pass rows need no human attention; the question asks for the flagged share, not the clean share.",
+          "source": "https://spherestandards.org/handbook/"
+        },
+        {
+          "text": "2.3 percent, because 29 rows failed.",
+          "correct": false,
+          "why": "That counts only fail rows and ignores the 83 review rows that also need checks.",
+          "source": "https://spherestandards.org/handbook/"
+        }
+      ]
+    },
+    {
+      "id": "c09-q03",
+      "type": "single",
+      "prompt": "A form field accepts downtime_hours. Which constraint matches the chapter and the wash_sensors data dictionary?",
+      "options": [
+        {
+          "text": "Accept only values from 0 to 24, rejecting anything else at entry.",
+          "correct": true,
+          "why": "Downtime is hours in a day, so 0 to 24 is the valid range and the constraint catches typos immediately.",
+          "source": "https://spherestandards.org/handbook/"
+        },
+        {
+          "text": "Accept any number and clean outliers after the quarter ends.",
+          "correct": false,
+          "why": "Post-hoc cleaning hides entry problems that a constraint would have prevented at the source.",
+          "source": "https://spherestandards.org/handbook/"
+        },
+        {
+          "text": "Accept only values above 12 to ensure pumps ran all day.",
+          "correct": false,
+          "why": "That inverts the meaning of downtime and would reject legitimate low-downtime days.",
+          "source": "https://spherestandards.org/handbook/"
+        },
+        {
+          "text": "Accept free text so field staff can explain the downtime.",
+          "correct": false,
+          "why": "Free text breaks comparability; explanations belong in a separate notes field with its own rules.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c09-q04",
+      "type": "single",
+      "prompt": "What does skip logic do in a well-designed borehole visit form?",
+      "options": [
+        {
+          "text": "It shows downtime questions only when the functionality answer indicates a problem, keeping visits shorter and answers relevant.",
+          "correct": true,
+          "why": "Skip logic routes the interview so irrelevant questions never appear.",
+          "source": "https://spherestandards.org/handbook/"
+        },
+        {
+          "text": "It lets enumerators skip consent questions when the visit is short.",
+          "correct": false,
+          "why": "Consent is never skippable; skip logic is about relevance, not bypassing ethics.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "It automatically skips records that fail quality checks.",
+          "correct": false,
+          "why": "Failed records enter a review workflow; they are never silently discarded.",
+          "source": "https://spherestandards.org/handbook/"
+        },
+        {
+          "text": "It skips GPS capture to protect privacy in every case.",
+          "correct": false,
+          "why": "The chapter collects one GPS point per borehole where verification requires it; blanket skipping loses that evidence.",
+          "source": "https://www.odpc.go.ke/"
+        }
+      ]
+    },
+    {
+      "id": "c09-q05",
+      "type": "single",
+      "prompt": "A sensor row for BH04 arrives with quality_flag set to review. What does the chapter say this flag means?",
+      "options": [
+        {
+          "text": "A prompt for a duty officer to inspect the reading and record a resolution, not a verdict on the data.",
+          "correct": true,
+          "why": "Flags trigger human checks; they do not by themselves establish or refute the reading.",
+          "source": "https://spherestandards.org/handbook/"
+        },
+        {
+          "text": "Proof that the borehole produced no water that day.",
+          "correct": false,
+          "why": "A review flag says the row needs checking; it makes no claim about yield or downtime.",
+          "source": "https://spherestandards.org/handbook/"
+        },
+        {
+          "text": "An instruction to delete the row before analysis.",
+          "correct": false,
+          "why": "Rows are resolved through a documented workflow, never silently deleted.",
+          "source": "https://spherestandards.org/handbook/"
+        },
+        {
+          "text": "A message that the enumerator made an entry error.",
+          "correct": false,
+          "why": "Telemetry rows have no enumerator; the flag concerns sensor readings, not manual entry.",
+          "source": "https://spherestandards.org/handbook/"
+        }
+      ]
+    },
+    {
+      "id": "c09-q06",
+      "type": "multi",
+      "prompt": "Select every practice the chapter requires when collecting in low-connectivity areas.",
+      "options": [
+        {
+          "text": "Offline-first forms that store completed records on the device and forward them later.",
+          "correct": true,
+          "why": "Store and forward keeps records safe where connectivity is unreliable, as in 40 percent of Programme A areas.",
+          "source": "https://spherestandards.org/handbook/"
+        },
+        {
+          "text": "A visible sync queue reconciled daily by the team leader.",
+          "correct": true,
+          "why": "Visible queues and daily reconciliation make unsynced records a managed risk rather than a surprise.",
+          "source": "https://spherestandards.org/handbook/"
+        },
+        {
+          "text": "A paper fallback protocol with defined transcription and reconciliation steps.",
+          "correct": true,
+          "why": "A defined fallback prevents paper and digital records from silently diverging.",
+          "source": "https://spherestandards.org/handbook/"
+        },
+        {
+          "text": "Holding submissions until connectivity returns, with no local storage on the device.",
+          "correct": false,
+          "why": "Without local storage, a lost connection is a lost record; offline-first capture exists precisely to avoid that.",
+          "source": "https://spherestandards.org/handbook/"
+        }
+      ]
+    },
+    {
+      "id": "c09-q07",
+      "type": "single",
+      "prompt": "A draft form captures GPS coordinates at every household visit and photographs of household members. What does the chapter advise?",
+      "options": [
+        {
+          "text": "Collect the borehole location once, photograph equipment only where consent is given, and keep just the fields a decision needs.",
+          "correct": true,
+          "why": "Minimisation starts at the form: coordinates and media are personal data, so each field must earn its place.",
+          "source": "https://www.odpc.go.ke/"
+        },
+        {
+          "text": "Capture everything now and delete sensitive fields later if problems arise.",
+          "correct": false,
+          "why": "Collecting first and pruning later leaves people exposed while the data exists.",
+          "source": "https://www.odpc.go.ke/"
+        },
+        {
+          "text": "Geotags are anonymous technical values, so no consent or care is needed.",
+          "correct": false,
+          "why": "Coordinates tied to households can identify people, which is why the chapter treats them as personal data.",
+          "source": "https://www.odpc.go.ke/"
+        },
+        {
+          "text": "Photos of people are fine as long as they stay on the enumerator's phone.",
+          "correct": false,
+          "why": "Personal-device storage is exactly the risk; consent and secure, controlled storage are required.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        }
+      ]
+    },
+    {
+      "id": "c09-q08",
+      "type": "single",
+      "prompt": "Which tool characteristic matters most for Programme A, given that 40 percent of its target areas have unreliable connectivity?",
+      "options": [
+        {
+          "text": "Reliable offline capture with store and forward sync.",
+          "correct": true,
+          "why": "Without offline capability, records are lost exactly where the programme works most.",
+          "source": "https://spherestandards.org/handbook/"
+        },
+        {
+          "text": "A modern web interface that requires constant connectivity.",
+          "correct": false,
+          "why": "A connected-only tool fails the programme's core operating condition.",
+          "source": "https://spherestandards.org/handbook/"
+        },
+        {
+          "text": "The largest library of prebuilt dashboards.",
+          "correct": false,
+          "why": "Dashboards are downstream; a tool that cannot collect offline cannot feed them at all.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "The lowest licence price regardless of other features.",
+          "correct": false,
+          "why": "Price matters, but a cheap tool that loses records or data protection controls fails the trade-off.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c09-q09",
+      "type": "multi",
+      "prompt": "Select every element the chapter includes in a responsible rollout before full deployment.",
+      "options": [
+        {
+          "text": "A small pilot in one or two sites that exposes broken skip logic and ambiguous wording.",
+          "correct": true,
+          "why": "Field testing with real collectors finds friction that desk review misses.",
+          "source": "https://spherestandards.org/handbook/"
+        },
+        {
+          "text": "Incrementing the form version after each pilot fix and recording which version captured which records.",
+          "correct": true,
+          "why": "Version control lets analysts interpret records against the exact form that produced them.",
+          "source": "https://spherestandards.org/handbook/"
+        },
+        {
+          "text": "Training that covers device security and consent for media and location alongside operation.",
+          "correct": true,
+          "why": "Operation and ethics are trained together so collectors can protect participants and data.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Skipping the pilot because the platform is widely used by other organisations.",
+          "correct": false,
+          "why": "Platform reputation says nothing about whether MMT's specific form logic works in its sites.",
+          "source": "https://spherestandards.org/handbook/"
+        }
+      ]
+    },
+    {
+      "id": "c09-q10",
+      "type": "single",
+      "prompt": "Programme B must publish its quarterly dashboard within 15 calendar days of quarter-end, a date the course labels PROVISIONAL. What does the chapter draw from this?",
+      "options": [
+        {
+          "text": "Flag review and cleaning must run continuously during the quarter, because they cannot be compressed into the final week.",
+          "correct": true,
+          "why": "Reviewing 112 flagged rows of 1,260 in the last days is unrealistic; the workflow runs all quarter with the deadline marked as an assumption.",
+          "source": "https://spherestandards.org/handbook/"
+        },
+        {
+          "text": "The deadline is contractual and therefore cannot be marked provisional.",
+          "correct": false,
+          "why": "The course treats it as a PROVISIONAL simulation assumption until verified against the signed agreement.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "The deadline justifies skipping quality review when time runs short.",
+          "correct": false,
+          "why": "Publishing unreviewed flags trades the dashboard's credibility for a date.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Sensors remove the need for any deadline management.",
+          "correct": false,
+          "why": "Automation speeds collection but review, cleaning and publication still need owned schedules.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c09-q11",
+      "type": "single",
+      "prompt": "Why does the chapter align the form's quality field to the fixed options pass, review and fail used in wash_sensors.csv?",
+      "options": [
+        {
+          "text": "Controlled vocabularies prevent free-text drift and keep records comparable, linkable and auditable across the quarter.",
+          "correct": true,
+          "why": "Fixed options mirror the dataset and make every row interpretable without cleaning guesses.",
+          "source": "https://spherestandards.org/handbook/"
+        },
+        {
+          "text": "Because three options always fit on a phone screen.",
+          "correct": false,
+          "why": "Screen space is incidental; the reason is data quality and comparability.",
+          "source": "https://spherestandards.org/handbook/"
+        },
+        {
+          "text": "Because quality flags are legally required by Kenyan data protection law.",
+          "correct": false,
+          "why": "No such legal requirement is established in the chapter; the choice is a data quality convention.",
+          "source": "https://www.odpc.go.ke/"
+        },
+        {
+          "text": "Because free text can never be useful in any monitoring form.",
+          "correct": false,
+          "why": "Free text has legitimate uses in notes fields; the rule is to control vocabularies for categorical fields.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    }
+  ]
+}

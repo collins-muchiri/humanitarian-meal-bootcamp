@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102b2a">
+  <meta name="description" content="MEAL Mastery chapter c11: Quantitative Analysis.">
+  <title>Quantitative Analysis | MEAL Mastery</title>
+  <link rel="stylesheet" href="../assets/mastery.css">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+</head>
+<body class="mastery-page">
+  <a class="mastery-skip" href="#mastery-main">Skip to chapter content</a>
+  <div class="mastery-shell">
+    <aside class="mastery-sidebar" aria-label="MEAL Mastery chapter navigation">
+      <a class="mastery-brand" href="index.html">
+        <span class="mastery-brand-mark" aria-hidden="true">M</span>
+        <span><strong>MEAL Mastery</strong><small>From Basics to Masters</small></span>
+      </a>
+      <p class="mastery-side-label">CHAPTERS</p>
+      <nav class="mastery-chapter-nav" aria-label="All chapters">
+        <a class="mastery-sidebar-link" href="c01.html"><span>C01</span><span>What MEAL Is and Why It Exists</span></a>
+<a class="mastery-sidebar-link" href="c02.html"><span>C02</span><span>Programme Cycle and Aid Ecosystem</span></a>
+<a class="mastery-sidebar-link" href="c03.html"><span>C03</span><span>Results Chains and Logframes</span></a>
+<a class="mastery-sidebar-link" href="c04.html"><span>C04</span><span>Theory of Change</span></a>
+<a class="mastery-sidebar-link" href="c05.html"><span>C05</span><span>Indicators</span></a>
+<a class="mastery-sidebar-link" href="c06.html"><span>C06</span><span>Designing the MEAL System</span></a>
+<a class="mastery-sidebar-link" href="c07.html"><span>C07</span><span>Quantitative Methods and Sampling</span></a>
+<a class="mastery-sidebar-link" href="c08.html"><span>C08</span><span>Qualitative and Participatory Methods</span></a>
+<a class="mastery-sidebar-link" href="c09.html"><span>C09</span><span>Digital Data Collection</span></a>
+<a class="mastery-sidebar-link" href="c10.html"><span>C10</span><span>Data Management, Ethics and Protection</span></a>
+<a class="mastery-sidebar-link" href="c11.html" aria-current="page"><span>C11</span><span>Quantitative Analysis</span></a>
+<a class="mastery-sidebar-link" href="c12.html"><span>C12</span><span>Qualitative Analysis</span></a>
+<a class="mastery-sidebar-link" href="c13.html"><span>C13</span><span>Monitoring Operations</span></a>
+<a class="mastery-sidebar-link" href="c14.html"><span>C14</span><span>Visualisation, Reporting and Use</span></a>
+<a class="mastery-sidebar-link" href="c15.html"><span>C15</span><span>Evaluation Fundamentals and Management</span></a>
+<a class="mastery-sidebar-link" href="c16.html"><span>C16</span><span>Impact Evaluation and Causal Inference</span></a>
+<a class="mastery-sidebar-link" href="c17.html"><span>C17</span><span>Theory-Based and Participatory Evaluation</span></a>
+<a class="mastery-sidebar-link" href="c18.html"><span>C18</span><span>Economic Evaluation and Value for Money</span></a>
+<a class="mastery-sidebar-link" href="c19.html"><span>C19</span><span>Accountability to Affected Populations</span></a>
+<a class="mastery-sidebar-link" href="c20.html"><span>C20</span><span>Learning and Adaptive Management</span></a>
+<a class="mastery-sidebar-link" href="c21.html"><span>C21</span><span>Sector Playbooks and Biodiversity MRV</span></a>
+<a class="mastery-sidebar-link" href="c22.html"><span>C22</span><span>Digital and Advanced MEAL</span></a>
+<a class="mastery-sidebar-link" href="c23.html"><span>C23</span><span>MEAL Leadership and the Profession</span></a>
+<a class="mastery-sidebar-link" href="c24.html"><span>C24</span><span>Capstone: Full MEAL System Defence</span></a>
+      </nav>
+      <a class="mastery-return" href="../index.html#overview">Return to two-track hub</a>
+    </aside>
+    <div class="mastery-main-column">
+      <header class="mastery-topbar">
+        <div><span class="mastery-eyebrow">MMT SIMULATION</span><span class="mastery-slash"> / </span><span>Chapter c11</span></div>
+        <a href="index.html">Track overview</a>
+      </header>
+      <main id="mastery-main" class="mastery-content">
+        <div class="mastery-breadcrumb"><a href="index.html">MEAL Mastery</a><span>/</span><span>Chapter c11</span></div>
+        <header class="mastery-chapter-header">
+          <div class="mastery-badges"><span class="mastery-level">L2</span><span class="mastery-hours">12 learning hours</span><span class="mastery-time">10 min read</span></div>
+          <h1>Quantitative Analysis</h1>
+          <p class="mastery-verified">Source verification date recorded in chapter metadata: 2026-12-05</p>
+          <a class="mastery-download" href="source/c11.md" download>Download Markdown source</a>
+        </header>
+        <div class="mastery-reading-layout">
+          <article class="mastery-article">
+            <h1 id="c11-quantitative-analysis">C11: Quantitative Analysis</h1>
+<h2 id="1-why-this-matters-mmt-scenario">1. Why this matters (MMT scenario)</h2>
+<p>MMT's Programme A team has just closed the second round of the 400-household panel survey. The grant manager wants to know whether the grazing-plan package changed household income, and the MEAL Officer is holding a file with 800 rows: 200 treatment and 200 comparison households, each observed at baseline and endline, with income recorded in KES. Without a disciplined analysis routine, three failures are likely. The team reports only endline averages and attributes the whole gap to the programme. A helpful assistant deletes rows with strange values, and no record of the deletion survives. Or the number travels to a county meeting without any statement of uncertainty, and the audience treats a fragile estimate as a fact. This chapter builds the routine that prevents those failures: clean and document, describe before you estimate, estimate with uncertainty, and interpret within the limits of the design.</p>
+<h2 id="2-definitions">2. Definitions</h2>
+<ul>
+<li><strong>Data cleaning:</strong> Documented corrections that make a dataset internally consistent, such as resolving duplicates, impossible values and inconsistent labels.</li>
+<li><strong>Validation check:</strong> A rule the dataset must satisfy, for example that every household appears exactly once per round and income is never negative.</li>
+<li><strong>Descriptive statistic:</strong> A summary such as a mean, median or proportion that describes the observed data without carrying a causal claim.</li>
+<li><strong>Dispersion:</strong> How spread out values are, commonly summarised with a standard deviation or percentiles.</li>
+<li><strong>Outlier:</strong> A value far from the rest of the distribution that may be an error, an extreme but real case, or both; it is investigated, not automatically deleted.</li>
+<li><strong>Missing data:</strong> Values never collected or lost in processing; they are counted and reported, never silently filled.</li>
+<li><strong>Difference-in-differences (DiD):</strong> An estimate that compares the change in an outcome between treatment and comparison groups, so that changes common to both groups cancel out.</li>
+<li><strong>Standard error:</strong> The estimated uncertainty of a statistic across repeated samples; smaller standard errors mean more precise estimates.</li>
+<li><strong>Robust (HC1) standard error:</strong> A standard error calculated so that unequal variance between groups does not make the reported precision misleading.</li>
+<li><strong>95 percent confidence interval:</strong> A range that would cover the true value in about 95 of 100 repeated samples; it communicates precision, not certainty about any single result.</li>
+<li><strong>Analysis plan:</strong> A short document that fixes questions, variables, comparisons and decision rules before results are seen.</li>
+<li><strong>Reproducible log:</strong> The documented sequence of steps and corrections that lets a reviewer re-run the analysis from the raw file to the final number.</li>
+</ul>
+<h2 id="3-core-theory">3. Core theory</h2>
+<h3 id="1-analysis-starts-with-questions-and-a-plan">1. Analysis starts with questions and a plan</h3>
+<p>An estimate is only useful if it answers a named question connected to a decision. Before touching data, write an analysis plan: the question, the variables, the comparison, the rules for excluding records, and the products the analysis will feed. For MMT, the question is whether the grazing-plan package changed household income between rounds, and the decision is whether the county teams extend the package in the next season. Fixing the rules in advance protects the team from quietly searching for a combination that looks good. The plan also records who runs the analysis, who reviews it and where the results will be discussed. This is the same discipline the evaluation norms call credibility: the analysis can be traced, challenged and repeated.</p>
+<h3 id="2-clean-and-validate-before-you-estimate">2. Clean and validate before you estimate</h3>
+<p>Cleaning is not a preliminary chore; it is part of the evidence. Start with structural checks: does every household appear once per round, do the identifiers match across rounds, and do the group sizes match the design? For hh_panel the expected structure is 800 rows covering 400 households, two rounds, and 200 households per treatment by round cell. Then check values: income_kes must be a non-negative number, the round labels must be consistent, and the county and household_head_sex categories must use one spelling each. Every correction goes into a cleaning log that records the rule, the number of rows affected, the action taken and the date. A correction that cannot be reproduced from the raw file is not a correction; it is an edit nobody can audit.</p>
+<h3 id="3-describe-before-you-model">3. Describe before you model</h3>
+<p>Descriptive statistics are the first analytical product, not a skipped formality. They reveal the shape of the data, the size of the raw gap between arms, impossible values and imbalance between groups. Report counts with every mean, because a mean of 200 households and a mean of 23 surviving rows are different kinds of evidence. Report dispersion, because two arms with similar means but very different spread tell different stories. At MMT this discipline pays for itself: the descriptive table by treatment arm and round is the table county staff can read, and it is the table that makes the later estimate believable.</p>
+<h3 id="4-the-difference-in-differences-logic">4. The difference-in-differences logic</h3>
+<p>A before-and-after comparison inside one group confuses programme effects with everything else that changed between rounds: rains, prices, a new market road. The DiD logic uses the comparison group to net out changes common to both arms. Compute the change in the treatment arm, compute the change in the comparison arm, and subtract. The result estimates the additional change associated with the programme, under the assumption that, without the programme, both arms would have moved in parallel. That parallel-trends assumption is the load-bearing wall of the interpretation. It cannot be proved from the outcome variable alone; it is supported by arguing about the two groups' comparability, checking balance at baseline and being honest about anything that hit one arm and not the other, such as a shock localised to one county.</p>
+<h3 id="5-uncertainty-robust-standard-errors-and-intervals">5. Uncertainty: robust standard errors and intervals</h3>
+<p>A point estimate without uncertainty invites over-reading. The standard error describes how much the estimate would move between repeated samples; the 95 percent confidence interval is roughly the estimate plus and minus about 1.96 standard errors. Robust HC1 standard errors are used when the two arms may have different variance, which is common in income data. The interval does two jobs for MMT: it shows management how precise the estimate is, and it shows whether values that would change the decision are compatible with the data. If the interval spans amounts that would and would not justify scaling up, the honest message is that the evidence is informative but not yet decisive.</p>
+<h3 id="6-interpret-within-the-limits-of-the-design">6. Interpret within the limits of the design</h3>
+<p>The hh_panel design supports a specific claim: under the parallel-trends assumption, the average income change associated with the package in the study window, for the households studied. It does not support claims about every household, about indicators the panel never measured, or about effects in conservancies outside the study. Interpretation should name the assumption, name the window, name the population, and state what would change the conclusion. If the interval had included zero, the correct sentence would be that the data cannot distinguish the effect from no effect, not that the programme did nothing. Reporting the estimate, its uncertainty and its limits together is what separates an analysis pack from a talking point.</p>
+<h2 id="4-worked-examples">4. Worked examples</h2>
+<p><strong>Example 1: the hh_panel DiD walkthrough.</strong> The analysis file holds 800 rows for 400 households, with 200 households in each treatment by round cell. The descriptive table shows mean income_kes of KES 8,144.34 for the treatment arm at baseline and KES 9,965.52 at endline, a change of KES 1,821.19. The comparison arm moves from KES 8,317.77 to KES 8,628.27, a change of KES 310.50. The DiD estimate is 1,821.19 minus 310.50, which is KES 1,510.69. It is reported with an HC1 robust standard error of KES 233.02 and a 95 percent confidence interval of KES 1,053.97 to KES 1,967.41, which is the estimate plus and minus about 1.96 times 233.02. The interval excludes zero, so the data are more consistent with a positive effect than with none, under the parallel-trends assumption. The memo states the population (400 panel households), the window (two rounds) and the assumption, and does not claim the package lifted every household by KES 1,510.69.</p>
+<p><strong>Example 2: validation before the estimate.</strong> Before any model, the team runs the structural checks. The file must contain exactly 800 rows; every household_id must appear exactly twice, once at endline 0 and once at endline 1; the treatment and comparison cells must each hold 200 rows at each round; income_kes must be non-negative. The county field takes only Marsabit and Laikipia, and household_head_sex takes only the agreed categories, which exists precisely so that disaggregation practice is possible. Any failed check produces a log entry, not a silent fix. The descriptive table is checked for dispersion too: cell standard deviations sit around KES 1,532 to KES 1,751 in these data, which is the spread that makes the arm-level means sensible to compare. Had a cell contained 187 rows instead of 200, the analysis would stop until the gap was explained and documented.</p>
+<h2 id="5-diagram">5. Diagram</h2>
+<p><img alt="Accessible conceptual diagram for Quantitative Analysis. The visual summarises the analysis pipeline from raw data to interpreted memo; editable Mermaid source is in curriculum/mastery/diagrams/c11.mmd." src="diagrams/c11.svg" /></p>
+<pre><code class="language-mermaid">flowchart LR
+  A[Raw hh_panel export] --&gt; B[Validation checks]
+  B --&gt; C[Clean analysis file]
+  C --&gt; D[Descriptive statistics]
+  D --&gt; E[Means by arm and round]
+  E --&gt; F[DiD estimate]
+  F --&gt; G[SE and confidence interval]
+  G --&gt; H[Interpretation and limits]
+  H --&gt; I[Analysis memo]
+  X[Outliers and missing data] -. document .-&gt; C
+  Q[Analysis questions] -. guide .-&gt; D
+</code></pre>
+<h2 id="6-common-failures">6. Common failures</h2>
+<table>
+<thead>
+<tr>
+<th>Symptom</th>
+<th>Cause</th>
+<th>Fix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Report shows only the endline gap between arms</td>
+<td>Baseline imbalance is mistaken for programme effect.</td>
+<td>Report the double change: the DiD compares changes, not levels.</td>
+</tr>
+<tr>
+<td>Rows disappear and nobody can say why</td>
+<td>Corrections were made by hand with no log.</td>
+<td>Keep a reproducible cleaning log with rule, count, action and date.</td>
+</tr>
+<tr>
+<td>Estimate quoted without SE or interval</td>
+<td>Uncertainty treated as optional decoration.</td>
+<td>Report the HC1 SE and the 95 percent CI beside every estimate.</td>
+</tr>
+<tr>
+<td>Interval read as a 95 percent probability for this study</td>
+<td>The frequentist interval is misinterpreted.</td>
+<td>Explain it covers the true value in about 95 of 100 repeated samples.</td>
+</tr>
+<tr>
+<td>"The programme raised every household's income by KES 1,510.69"</td>
+<td>An average effect is read as a uniform effect.</td>
+<td>State the average, the population and the assumption in one sentence.</td>
+</tr>
+<tr>
+<td>Percentages reported without denominators</td>
+<td>Missing and excluded rows are invisible.</td>
+<td>Report counts beside every percentage and explain missing data.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="7-lab-brief">7. Lab brief</h2>
+<p>Build an hh_panel analysis pack for the 400-household panel. Include a validation and cleaning log; a descriptive table of income_kes by treatment arm and round with counts, means and spread; the difference-in-differences estimate with the HC1 robust standard error of KES 233.02 and the 95 percent confidence interval of KES 1,053.97 to KES 1,967.41; and a half-page limitations memo that names the parallel-trends assumption, plausible confounders such as season and prices, and what the design cannot answer. Every correction must be reproducible from the raw file to the final result, and every percentage must carry its denominator.</p>
+<h2 id="8-ethics-and-safeguards">8. Ethics and safeguards</h2>
+<p>All examples and organisations in this course are fictional. Use synthetic data only. Analysis files must be de-identified before they leave the secure storage environment described in c10, and data protection obligations under the Kenya Data Protection Act 2019 (UNVERIFIED: verify current requirements at use time with the ODPC) apply to any real analysis you later conduct. Do not delete or edit records without a log; a tidy dataset that hides its corrections is a dishonest dataset. Report denominators, missing data and exclusions so readers can see what the numbers rest on. Disaggregate only when cell sizes protect people from re-identification, especially in small conservancy populations. Do not expose households to harm by publishing locations or small-cell results. Do not claim causality beyond the strength of the design, and never present an estimate as more certain than its interval allows.</p>
+<h2 id="9-checkpoint-and-next-step">9. Checkpoint and next step</h2>
+<ul>
+<li>[ ] I can clean and validate a panel dataset and document every correction reproducibly.</li>
+<li>[ ] I can compute and interpret descriptives, a DiD estimate, a robust SE and a 95 percent CI.</li>
+<li>[ ] I can state the parallel-trends assumption and the limits of what the design supports.</li>
+<li>[ ] I have checked the source links and recorded any version-sensitive requirements.</li>
+</ul>
+<p><strong>Next:</strong> c12. Complete the lab before moving on.</p>
+            <nav class="mastery-pagination" aria-label="Chapter navigation">
+              <a class="chapter-step" href="c10.html"><span>Previous</span><strong>Data Management, Ethics and Protection</strong></a>
+              <a class="chapter-step chapter-step-next" href="c12.html"><span>Next</span><strong>Qualitative Analysis</strong></a>
+            </nav>
+          </article>
+          <aside class="mastery-toc" aria-label="On this page">
+            <p>ON THIS PAGE</p>
+            <div class="toc">
+<ul>
+<li><a href="#c11-quantitative-analysis">C11: Quantitative Analysis</a><ul>
+<li><a href="#1-why-this-matters-mmt-scenario">1. Why this matters (MMT scenario)</a></li>
+<li><a href="#2-definitions">2. Definitions</a></li>
+<li><a href="#3-core-theory">3. Core theory</a><ul>
+<li><a href="#1-analysis-starts-with-questions-and-a-plan">1. Analysis starts with questions and a plan</a></li>
+<li><a href="#2-clean-and-validate-before-you-estimate">2. Clean and validate before you estimate</a></li>
+<li><a href="#3-describe-before-you-model">3. Describe before you model</a></li>
+<li><a href="#4-the-difference-in-differences-logic">4. The difference-in-differences logic</a></li>
+<li><a href="#5-uncertainty-robust-standard-errors-and-intervals">5. Uncertainty: robust standard errors and intervals</a></li>
+<li><a href="#6-interpret-within-the-limits-of-the-design">6. Interpret within the limits of the design</a></li>
+</ul>
+</li>
+<li><a href="#4-worked-examples">4. Worked examples</a></li>
+<li><a href="#5-diagram">5. Diagram</a></li>
+<li><a href="#6-common-failures">6. Common failures</a></li>
+<li><a href="#7-lab-brief">7. Lab brief</a></li>
+<li><a href="#8-ethics-and-safeguards">8. Ethics and safeguards</a></li>
+<li><a href="#9-checkpoint-and-next-step">9. Checkpoint and next step</a></li>
+</ul>
+</li>
+</ul>
+</div>
+
+          </aside>
+        </div>
+      </main>
+      <footer class="mastery-footer"><span>MEAL Mastery is a fictional training simulation.</span><a href="https://github.com/collins-muchiri/humanitarian-meal-bootcamp">Source repository</a></footer>
+    </div>
+  </div>
+</body>
+</html>

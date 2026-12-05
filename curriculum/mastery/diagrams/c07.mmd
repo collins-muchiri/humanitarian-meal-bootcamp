@@ -1,0 +1,11 @@
+flowchart LR
+  P[Target population] --> F[Sampling frame]
+  F --> D[Choose design]
+  D --> S[Draw sample]
+  S --> R1[Round 1 baseline]
+  R1 --> R2[Round 2 endline]
+  R2 --> E[Estimate with precision]
+  E --> C[Bias and power checks]
+  C --> O[Report with limits]
+  A[Attrition and bias] -. threatens .-> R2
+  W[Design effect and weights] -. adjust .-> E

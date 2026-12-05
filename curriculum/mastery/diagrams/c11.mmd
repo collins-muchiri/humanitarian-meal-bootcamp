@@ -1,0 +1,11 @@
+flowchart LR
+  A[Raw hh_panel export] --> B[Validation checks]
+  B --> C[Clean analysis file]
+  C --> D[Descriptive statistics]
+  D --> E[Means by arm and round]
+  E --> F[DiD estimate]
+  F --> G[SE and confidence interval]
+  G --> H[Interpretation and limits]
+  H --> I[Analysis memo]
+  X[Outliers and missing data] -. document .-> C
+  Q[Analysis questions] -. guide .-> D

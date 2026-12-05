@@ -1,0 +1,348 @@
+{
+  "chapter_id": "c22",
+  "title": "Digital and Advanced MEAL",
+  "pass_mark_percent": 70,
+  "questions": [
+    {
+      "id": "c22-q01",
+      "type": "single",
+      "prompt": "What ultimately determines whether an MMT dashboard is useful?",
+      "options": [
+        {
+          "text": "Whether a named decision forum uses it on an agreed cadence to make decisions.",
+          "correct": true,
+          "why": "Dashboards are decision instruments; without a forum, cadence and owner, even a beautiful dashboard is unused decoration.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "The number of charts and filters it contains.",
+          "correct": false,
+          "why": "Volume of widgets is not use. Extra charts without owners add maintenance burden and dilute attention.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "The brand of software used to build it.",
+          "correct": false,
+          "why": "Tooling matters less than lineage and decision linkage; the chapter warns against starting with software rather than decisions.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "How frequently it refreshes automatically.",
+          "correct": false,
+          "why": "Refresh speed is worthless if the pipeline behind it is unvalidated and nobody acts on the output.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c22-q02",
+      "type": "single",
+      "prompt": "In the wash_sensors workflow, what does a record flagged review actually mean?",
+      "options": [
+        {
+          "text": "The record enters a human review queue because the sensor-process check raised a question.",
+          "correct": true,
+          "why": "A flag is a workflow state routed to accountable human review; the chapter treats review as triage, not as a verdict.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "The water at that borehole is verified unsafe.",
+          "correct": false,
+          "why": "The DQA note is explicit that the quality flag describes the sensor record, not a verified water safety result.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "The record must be deleted from the raw file.",
+          "correct": false,
+          "why": "Raw files stay immutable; corrections belong in separate derived files with a change log.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "The borehole has permanently failed and should be replaced.",
+          "correct": false,
+          "why": "A single flagged daily record cannot justify an asset decision; disposal happens after human review.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c22-q03",
+      "type": "single",
+      "prompt": "How should MMT treat IATI mapping before publishing to the standard?",
+      "options": [
+        {
+          "text": "Mark the claim UNVERIFIED and verify the current standard version at use time before mapping fields.",
+          "correct": true,
+          "why": "The standard and its publisher guidance evolve, so the chapter requires a version check at iatistandard.org before any field mapping.",
+          "source": "https://iatistandard.org/en/"
+        },
+        {
+          "text": "Copy field definitions from a colleague's older project file.",
+          "correct": false,
+          "why": "Reusing stale definitions is version drift; older files may not match the current standard.",
+          "source": "https://iatistandard.org/en/"
+        },
+        {
+          "text": "Assume the standard never changes once learned.",
+          "correct": false,
+          "why": "Standards evolve, which is exactly why the chapter marks IATI claims UNVERIFIED in this course.",
+          "source": "https://iatistandard.org/en/"
+        },
+        {
+          "text": "Publish first and check the standard only if complaints arrive.",
+          "correct": false,
+          "why": "Publishing unverified mappings risks non-comparable public data and erodes the trust the standard exists to build.",
+          "source": "https://iatistandard.org/en/"
+        }
+      ]
+    },
+    {
+      "id": "c22-q04",
+      "type": "multi",
+      "prompt": "Select every practice that belongs in a responsible automation design.",
+      "options": [
+        {
+          "text": "Automated anomaly detection routes records to a human review queue.",
+          "correct": true,
+          "why": "Detection can be automated while judgement stays human, which is the chapter's core boundary.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Every automated action is logged so auditors can reconstruct what happened.",
+          "correct": true,
+          "why": "Logging is a stated hygiene requirement of responsible automation in the chapter.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Humans confirm or reject suggested complaint categories before any disposition.",
+          "correct": true,
+          "why": "Suggestions are leads, not findings; disposition of feedback records requires an accountable person.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Category 5 referrals are closed automatically after 30 days.",
+          "correct": false,
+          "why": "A referral is never a closure, and no automated process may dispose of safeguarding referrals.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        }
+      ]
+    },
+    {
+      "id": "c22-q05",
+      "type": "single",
+      "prompt": "Why must category 5 CFM records never be auto-closed by a script?",
+      "options": [
+        {
+          "text": "They follow the authorised safeguarding referral pathway, a referral is not a closure, and MEAL staff never investigate allegations.",
+          "correct": true,
+          "why": "This preserves the safeguarding boundary from c10 and the referral semantics of the cfm_log dataset.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Because the script would run too slowly on 340 records.",
+          "correct": false,
+          "why": "Performance is irrelevant; the prohibition is ethical and procedural, not technical.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Because their text fields are too long to process.",
+          "correct": false,
+          "why": "Category 5 narratives are withheld in the dataset; closure is barred by the referral pathway, not by field length.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Because closure dates are optional in the data model.",
+          "correct": false,
+          "why": "Blank closure dates reflect the referral status; they are not the reason automated closure is forbidden.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        }
+      ]
+    },
+    {
+      "id": "c22-q06",
+      "type": "predict-output",
+      "prompt": "The wash_sensors feed contains 1,260 rows: 1,148 pass, 83 review and 29 fail. What share of records requires human review, counting both review and fail flags?",
+      "options": [
+        {
+          "text": "8.9 percent, which is 112 of 1,260 records.",
+          "correct": true,
+          "why": "83 review plus 29 fail equals 112 records; 112 divided by 1,260 gives 8.9 percent.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "6.6 percent, the review share alone.",
+          "correct": false,
+          "why": "6.6 percent counts only the 83 review records and omits the 29 fail records that also need human attention.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "2.3 percent, the fail share alone.",
+          "correct": false,
+          "why": "2.3 percent counts only the 29 fail records and omits the 83 review records.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "91.1 percent, the pass share.",
+          "correct": false,
+          "why": "91.1 percent is the proportion that passes validation and needs no review; it is the complement of the review load.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c22-q07",
+      "type": "single",
+      "prompt": "In the 40 percent low-connectivity areas, what is the main equity risk of a sensor-only monitoring system?",
+      "options": [
+        {
+          "text": "Sites without connectivity disappear from the evidence base, biasing results toward connected places.",
+          "correct": true,
+          "why": "The digital divide chapter section shows that unconnected sites become invisible unless coverage denominators and offline fallbacks are used.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Sensors transmit too quickly for the server to process.",
+          "correct": false,
+          "why": "Throughput is not the risk in question; the risk is systematic absence of unconnected sites.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Dashboards become too expensive to maintain.",
+          "correct": false,
+          "why": "Cost is a real concern generally, but the equity risk named here is coverage bias, not budget.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Field officers must write more donor reports.",
+          "correct": false,
+          "why": "Reporting load is unrelated to the sampling bias created when only connected sites report.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        }
+      ]
+    },
+    {
+      "id": "c22-q08",
+      "type": "single",
+      "prompt": "Which check would catch a silently broken ingestion job?",
+      "options": [
+        {
+          "text": "Comparing daily row counts against the expected grain of 14 boreholes x 90 days and alerting on gaps.",
+          "correct": true,
+          "why": "Freshness and row-count monitoring against the expected 1,260-row grain is the chapter's answer to silent pipeline failure.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Refreshing the dashboard colour scheme.",
+          "correct": false,
+          "why": "Styling changes do not detect missing data; only grain and count checks do.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Trusting the previous quarter's file as a template.",
+          "correct": false,
+          "why": "Reusing an old file hides gaps rather than revealing them.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Deleting yesterday's raw file to save space.",
+          "correct": false,
+          "why": "Deleting raw data destroys lineage and makes silent failure harder, not easier, to detect.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c22-q09",
+      "type": "multi",
+      "prompt": "Select every validation rule appropriate for the raw wash_sensors feed.",
+      "options": [
+        {
+          "text": "Row count equals 1,260 with unique borehole-date pairs.",
+          "correct": true,
+          "why": "This matches the expected grain of 14 boreholes x 90 days stated in the chapter and the data dictionary.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Downtime hours fall between 0 and 24, and yield is non-negative.",
+          "correct": true,
+          "why": "These range checks are the design checks named in the DQA note and the chapter.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Missing days are kept distinct from zero-downtime days.",
+          "correct": true,
+          "why": "A day with no record is not a day with perfect uptime; conflating them corrupts downtime analysis.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Raw records are overwritten in place with corrected values.",
+          "correct": false,
+          "why": "Corrections belong in separate derived files with a change log; overwriting raw data destroys lineage.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c22-q10",
+      "type": "predict-output",
+      "prompt": "BH07 records 142.18 downtime hours across its 90 daily records in the 90-day window. What percentage of the 2,160 elapsed hours was downtime?",
+      "options": [
+        {
+          "text": "6.6 percent.",
+          "correct": true,
+          "why": "142.18 divided by 2,160 elapsed hours gives 6.6 percent, the figure used in the chapter's worked example.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "5.1 percent, which is BH09's share.",
+          "correct": false,
+          "why": "5.1 percent corresponds to BH09's 109.72 hours, not to BH07's 142.18 hours.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "1.4 percent, misreading the 1.39 hour mean daily downtime as a percentage.",
+          "correct": false,
+          "why": "1.39 is the mean daily downtime in hours; BH07's accumulated share of the 2,160 elapsed hours is far higher.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "66 percent.",
+          "correct": false,
+          "why": "This misplaces the decimal; 142.18 hours is a small fraction of 2,160 hours, not two thirds of them.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c22-q11",
+      "type": "single",
+      "prompt": "What is the strongest reason to keep a human reviewer in the quality-flag workflow?",
+      "options": [
+        {
+          "text": "Flag disposition requires accountable judgement, and a script cannot own responsibility for decisions that affect services.",
+          "correct": true,
+          "why": "The chapter's automation boundary is that detection is automated but judgement, and the accountability attached to it, stays with people.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Reviewers are needed to format dashboard colours.",
+          "correct": false,
+          "why": "Formatting is exactly the kind of task that can and should be automated.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Scripts cannot count records accurately.",
+          "correct": false,
+          "why": "Counting is a machine strength; the human role is judgement, not arithmetic.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Human review removes the need for validation rules.",
+          "correct": false,
+          "why": "Validation rules remain necessary; human review complements them rather than replacing them.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        }
+      ]
+    }
+  ]
+}

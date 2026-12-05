@@ -1,0 +1,348 @@
+{
+  "chapter_id": "c11",
+  "title": "Quantitative Analysis",
+  "pass_mark_percent": 70,
+  "questions": [
+    {
+      "id": "c11-q01",
+      "type": "single",
+      "prompt": "What must exist before any estimate is computed from hh_panel?",
+      "options": [
+        {
+          "text": "Validation checks and a reproducible cleaning log recording every correction.",
+          "correct": true,
+          "why": "The chapter makes documented validation part of the evidence; an estimate built on unlogged edits cannot be audited or re-run.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "A quietly deleted set of rows with strange values, to keep the file tidy.",
+          "correct": false,
+          "why": "Silent deletion destroys the audit trail; every correction needs a rule, a count, an action and a date in the log.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "A regression run directly on the raw export, before any checks.",
+          "correct": false,
+          "why": "Modelling before validation lets structural errors and impossible values flow straight into the headline number.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "An updated endline average published to the county forum first.",
+          "correct": false,
+          "why": "Publishing before validation and analysis planning inverts the routine and invites misreading of unclean data.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c11-q02",
+      "type": "single",
+      "prompt": "Which structural statement correctly describes the hh_panel analysis file?",
+      "options": [
+        {
+          "text": "800 rows covering 400 households, two rounds, and 200 households per treatment by round cell.",
+          "correct": true,
+          "why": "This is the expected structure in the chapter: the validation check confirms rows, households, rounds and cell sizes before estimating.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "400 rows covering 400 households, one round each.",
+          "correct": false,
+          "why": "The panel is two-round; a one-round file could not support a change-based DiD comparison.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "800 households observed once, split evenly between arms.",
+          "correct": false,
+          "why": "The file has 400 unique households each appearing twice, which is what makes within-household change measurable.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "200 rows in total, with treatment households only.",
+          "correct": false,
+          "why": "Without the comparison arm there is no counterfactual trend to subtract, and the design collapses to a before-and-after.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c11-q03",
+      "type": "single",
+      "prompt": "What does the difference-in-differences logic remove from the estimate?",
+      "options": [
+        {
+          "text": "The change common to both arms over the period, such as shared price or rainfall movements.",
+          "correct": true,
+          "why": "Subtracting the comparison group's change nets out trends that would have affected both arms, isolating the additional change in the treatment arm.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "All confounding, making further checks unnecessary.",
+          "correct": false,
+          "why": "DiD only removes shared trends; shocks that hit one arm and not the other, such as a localised drought, remain a live threat.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "The need for a comparison group.",
+          "correct": false,
+          "why": "The comparison group is the whole mechanism; without it the estimate is just a before-and-after change.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Measurement error in income_kes.",
+          "correct": false,
+          "why": "DiD does not fix measurement error; that is controlled through instrument design and validation in collection.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c11-q04",
+      "type": "single",
+      "prompt": "Which sentence reports the hh_panel income result correctly?",
+      "options": [
+        {
+          "text": "Under the parallel-trends assumption, average income rose by KES 1,510.69 more in the treatment arm (HC1 robust SE KES 233.02; 95 percent CI KES 1,053.97 to KES 1,967.41).",
+          "correct": true,
+          "why": "It gives the estimate, the uncertainty, and the assumption that limits the claim, which is exactly how the chapter requires results to be reported.",
+          "source": "https://www.oecd.org/dac/effectiveness/45827300.pdf"
+        },
+        {
+          "text": "Household income rose by exactly KES 1,510.69 for every treated household.",
+          "correct": false,
+          "why": "DiD estimates an average change associated with the programme; it says nothing about a uniform gain for each household.",
+          "source": "https://www.oecd.org/dac/effectiveness/45827300.pdf"
+        },
+        {
+          "text": "The 95 percent interval of KES 1,053.97 to KES 1,967.41 means 95 percent of households gained amounts in that range.",
+          "correct": false,
+          "why": "The interval describes precision of the average estimate, not the distribution of individual household gains.",
+          "source": "https://www.oecd.org/dac/effectiveness/45827300.pdf"
+        },
+        {
+          "text": "The estimate is KES 1,510.69, so the evidence alone proves the grazing plans caused the income rise.",
+          "correct": false,
+          "why": "The claim holds only under the parallel-trends assumption within this design; proof language overstates what the design supports.",
+          "source": "https://www.oecd.org/dac/effectiveness/45827300.pdf"
+        }
+      ]
+    },
+    {
+      "id": "c11-q05",
+      "type": "single",
+      "prompt": "Why does the chapter insist on a descriptive table before modelling?",
+      "options": [
+        {
+          "text": "Descriptives reveal cell sizes, spread, impossible values and the raw gap, and give county staff a table they can read.",
+          "correct": true,
+          "why": "The chapter treats descriptives as the first analytical product that makes the later estimate believable and checkable.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Because the model cannot run until means are pasted into it.",
+          "correct": false,
+          "why": "The reason is evidential, not mechanical: descriptives surface structure and imbalance that checks and interpretation depend on.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Because descriptives can replace the estimate when time is short.",
+          "correct": false,
+          "why": "Descriptives describe; they do not net out common trends, so they cannot substitute for the DiD comparison.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Because donors require charts, not estimates.",
+          "correct": false,
+          "why": "The requirement comes from quality discipline, not from a formatting preference.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c11-q06",
+      "type": "multi",
+      "prompt": "Select every item that belongs in the reproducible cleaning log.",
+      "options": [
+        {
+          "text": "The rule that flagged each correction and the reason it was applied.",
+          "correct": true,
+          "why": "A reviewer must be able to see which check fired and why the correction follows from it.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "The number of rows affected and the date of each action.",
+          "correct": true,
+          "why": "Counts and dates let the team verify that the correction did what it claimed and when.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "The version or location of the raw file the corrections start from.",
+          "correct": true,
+          "why": "Reproducibility starts from a named raw source; without it the log cannot be re-run.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "A note that missing incomes were filled with zeros so the file looks complete.",
+          "correct": false,
+          "why": "Silent filling is the opposite of logging; missing data must be counted and reported, never smoothed away invisibly.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        }
+      ]
+    },
+    {
+      "id": "c11-q07",
+      "type": "single",
+      "prompt": "Which assumption does the hh_panel DiD interpretation depend on?",
+      "options": [
+        {
+          "text": "Parallel trends: without the programme, both arms would have moved in similar ways.",
+          "correct": true,
+          "why": "The chapter calls this the load-bearing wall; the double change only equals an effect if the counterfactual trend is shared.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "That income was recorded in KES rather than another currency.",
+          "correct": false,
+          "why": "The currency is a unit, not an identifying assumption; it does not carry the causal interpretation.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "That both arms contain exactly the same number of households.",
+          "correct": false,
+          "why": "Cell balance matters for precision checks, but the identifying assumption is about comparable trends, not equal counts.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "That no household ever moved county during the study.",
+          "correct": false,
+          "why": "Mobility is a data-quality and attrition concern handled in collection and cleaning, not the assumption that identifies the effect.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c11-q08",
+      "type": "single",
+      "prompt": "An assistant finds one household with an implausibly high income value and deletes the two rows without recording anything. What is wrong?",
+      "options": [
+        {
+          "text": "The deletion is an unlogged edit, so the analysis is no longer reproducible and the rule cannot be reviewed.",
+          "correct": true,
+          "why": "Outliers are investigated, not automatically removed, and any removal must enter the log with rule, count, action and date.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "Nothing is wrong, because outliers must always be deleted.",
+          "correct": false,
+          "why": "An extreme value may be an error or a real case; automatic deletion is precisely what the chapter forbids.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "The problem is only that the assistant should have deleted the whole household from earlier rounds too.",
+          "correct": false,
+          "why": "This accepts the unlogged deletion and adds another one; the failure is the absence of a documented rule, not the scope of deletion.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "The problem is that the value should have been changed to the arm mean instead.",
+          "correct": false,
+          "why": "Silently imputing values is a hidden edit; it breaks the audit trail exactly like the deletion.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        }
+      ]
+    },
+    {
+      "id": "c11-q09",
+      "type": "multi",
+      "prompt": "Select every defensible use of the hh_panel result in an MMT management memo.",
+      "options": [
+        {
+          "text": "State that, under the parallel-trends assumption, average income rose about KES 1,510.69 more in the treatment arm.",
+          "correct": true,
+          "why": "This names the estimate, the average and the assumption, which is the sentence pattern the chapter teaches.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Show the 95 percent interval of KES 1,053.97 to KES 1,967.41 so readers see the precision.",
+          "correct": true,
+          "why": "Reporting uncertainty beside the point estimate lets decision-makers judge whether values that change the decision are compatible with the data.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Note the population and window: 400 panel households across two rounds.",
+          "correct": true,
+          "why": "Naming the population and window prevents readers from projecting the result onto people and periods the design never covered.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Claim the package raised Food Consumption Score impact from 41 percent to 60 percent.",
+          "correct": false,
+          "why": "The panel estimate is for income_kes; FCS is a different indicator with its own measurement and cannot inherit this number.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c11-q10",
+      "type": "predict-output",
+      "prompt": "In the hh_panel walkthrough, the treatment arm's mean income_kes moves from KES 8,144.34 at baseline to KES 9,965.52 at endline, while the comparison arm moves from KES 8,317.77 to KES 8,628.27. What is the difference-in-differences estimate in KES?",
+      "options": [
+        {
+          "text": "KES 1,510.69",
+          "correct": true,
+          "why": "The treated change is 1,821.19 and the comparison change is 310.50; 1,821.19 minus 310.50 gives 1,510.69, matching the canonical result.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "KES 1,821.19",
+          "correct": false,
+          "why": "This is the treatment arm's change alone; ignoring the comparison change reintroduces every common trend between rounds.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "KES 310.50",
+          "correct": false,
+          "why": "This is the comparison arm's change, the part the DiD subtracts, not the estimate itself.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "KES 1,337.25",
+          "correct": false,
+          "why": "This is the endline gap between arms; it ignores the baseline gap and therefore is not a double change.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c11-q11",
+      "type": "single",
+      "prompt": "Who should be able to reproduce the MMT analysis pack, and how?",
+      "options": [
+        {
+          "text": "Any reviewer, from the raw file, using the logged rules, steps and dated corrections.",
+          "correct": true,
+          "why": "Reproducibility from the raw source by an independent reviewer is the standard the chapter sets for an analysis pack.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "Only the analyst who remembers which rows were dropped.",
+          "correct": false,
+          "why": "Memory is not documentation; an analysis that depends on one person's recall cannot be audited and fails the credibility norm.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "Anyone with the final spreadsheet, which contains the corrected values.",
+          "correct": false,
+          "why": "A corrected file without the log hides the pathway from raw data to result and cannot be re-run or challenged.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "The donor's audit team only, after the grant closes.",
+          "correct": false,
+          "why": "Waiting for an audit defeats the purpose; reproducibility is an internal discipline that protects the team while decisions are still live.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        }
+      ]
+    }
+  ]
+}

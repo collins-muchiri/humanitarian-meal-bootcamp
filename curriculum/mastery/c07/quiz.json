@@ -1,0 +1,366 @@
+{
+  "chapter_id": "c07",
+  "title": "Quantitative Methods and Sampling",
+  "pass_mark_percent": 70,
+  "questions": [
+    {
+      "id": "c07-q01",
+      "type": "single",
+      "prompt": "Which statement best distinguishes a population from a sample?",
+      "options": [
+        {
+          "text": "The population is every unit the programme wants to describe; the sample is the measured subset selected through a defined procedure.",
+          "correct": true,
+          "why": "This is the chapter's core distinction; claims generalise from sample to population only through that selection procedure.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "They are two names for the same set.",
+          "correct": false,
+          "why": "Confusing them hides selection bias and overstates what the data supports.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "The sample is always the entire population.",
+          "correct": false,
+          "why": "A census is possible but rare; most programme evidence uses samples.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "The population is whatever data already exists.",
+          "correct": false,
+          "why": "Existing records are a frame at best; the population is defined by the question, not by the files on hand.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c07-q02",
+      "type": "single",
+      "prompt": "In the MMT simulation, what role does hh_panel.csv play for the household stream of evidence?",
+      "options": [
+        {
+          "text": "It is the two-round panel frame: 400 households, 200 treatment and 200 comparison, each observed at baseline and endline.",
+          "correct": true,
+          "why": "The chapter presents hh_panel as the frame with 200 households per treatment x round cell and two rounds.",
+          "source": "https://www.wfp.org/publications/consolidated-approach-reporting-indicators-food-security-cari"
+        },
+        {
+          "text": "It is a census of all households in Marsabit and Laikipia.",
+          "correct": false,
+          "why": "400 households are a sample frame, not a census of either county.",
+          "source": "https://www.wfp.org/publications/consolidated-approach-reporting-indicators-food-security-cari"
+        },
+        {
+          "text": "It is a single-round snapshot with no follow-up.",
+          "correct": false,
+          "why": "The file has two rounds, baseline and endline, for the same households.",
+          "source": "https://www.wfp.org/publications/consolidated-approach-reporting-indicators-food-security-cari"
+        },
+        {
+          "text": "It is a donor reporting template.",
+          "correct": false,
+          "why": "It is a synthetic dataset used to practise design and estimation, not a reporting format.",
+          "source": "https://www.wfp.org/publications/consolidated-approach-reporting-indicators-food-security-cari"
+        }
+      ]
+    },
+    {
+      "id": "c07-q03",
+      "type": "single",
+      "prompt": "MMT wants to guarantee that both Marsabit and Laikipia households are represented in the endline. Which design does this most directly?",
+      "options": [
+        {
+          "text": "Stratified sampling with county strata, sampling Marsabit and Laikipia separately.",
+          "correct": true,
+          "why": "Strata guarantee that each county appears in the sample with a known selection probability.",
+          "source": "https://www.wfp.org/publications/consolidated-approach-reporting-indicators-food-security-cari"
+        },
+        {
+          "text": "Convenience sampling at the nearest markets.",
+          "correct": false,
+          "why": "Convenience selection cannot guarantee county representation at all.",
+          "source": "https://www.wfp.org/publications/consolidated-approach-reporting-indicators-food-security-cari"
+        },
+        {
+          "text": "A single systematic pass over the combined list.",
+          "correct": false,
+          "why": "A combined list can underrepresent the smaller stratum by chance.",
+          "source": "https://www.wfp.org/publications/consolidated-approach-reporting-indicators-food-security-cari"
+        },
+        {
+          "text": "One cluster selected in one county.",
+          "correct": false,
+          "why": "A single cluster cannot represent two counties.",
+          "source": "https://www.wfp.org/publications/consolidated-approach-reporting-indicators-food-security-cari"
+        }
+      ]
+    },
+    {
+      "id": "c07-q04",
+      "type": "single",
+      "prompt": "Why might MMT choose cluster sampling given that 40 percent of target areas have unreliable connectivity?",
+      "options": [
+        {
+          "text": "Clusters concentrate fieldwork near sampled settlements, cutting travel and connectivity costs, at the price of wider intervals.",
+          "correct": true,
+          "why": "This is the chapter's trade-off: logistics saved, precision paid through the design effect.",
+          "source": "https://www.wfp.org/publications/consolidated-approach-reporting-indicators-food-security-cari"
+        },
+        {
+          "text": "Clusters remove the need for any sampling frame.",
+          "correct": false,
+          "why": "A frame of clusters, and usually a household list within them, is still required.",
+          "source": "https://www.wfp.org/publications/consolidated-approach-reporting-indicators-food-security-cari"
+        },
+        {
+          "text": "Clusters always give more precision per household.",
+          "correct": false,
+          "why": "Within-cluster similarity raises the design effect and widens intervals instead.",
+          "source": "https://www.wfp.org/publications/consolidated-approach-reporting-indicators-food-security-cari"
+        },
+        {
+          "text": "Clusters eliminate non-response.",
+          "correct": false,
+          "why": "Non-response still occurs inside clusters and must be monitored and documented.",
+          "source": "https://www.wfp.org/publications/consolidated-approach-reporting-indicators-food-security-cari"
+        }
+      ]
+    },
+    {
+      "id": "c07-q05",
+      "type": "single",
+      "prompt": "A colleague selects interviewees at the nearest trading centre and reports the result as a county percentage. What is the core problem?",
+      "options": [
+        {
+          "text": "A non-probability, convenience sample cannot support a percentage claim about the county population.",
+          "correct": true,
+          "why": "Unknown selection chances make the share indicative only, as the chapter states for non-probability designs.",
+          "source": "https://www.wfp.org/publications/consolidated-approach-reporting-indicators-food-security-cari"
+        },
+        {
+          "text": "Trading centres are always representative of their county.",
+          "correct": false,
+          "why": "Market visitors differ systematically from people who do not attend.",
+          "source": "https://www.wfp.org/publications/consolidated-approach-reporting-indicators-food-security-cari"
+        },
+        {
+          "text": "The only problem is the small budget.",
+          "correct": false,
+          "why": "Budget is not the issue; unknown selection probability is.",
+          "source": "https://www.wfp.org/publications/consolidated-approach-reporting-indicators-food-security-cari"
+        },
+        {
+          "text": "Percentages are never legitimate in MEAL.",
+          "correct": false,
+          "why": "Percentages are legitimate when they come from probability-based measurement with a documented design.",
+          "source": "https://www.wfp.org/publications/consolidated-approach-reporting-indicators-food-security-cari"
+        }
+      ]
+    },
+    {
+      "id": "c07-q06",
+      "type": "multi",
+      "prompt": "Select every probability sampling design.",
+      "options": [
+        {
+          "text": "Simple random sampling.",
+          "correct": true,
+          "why": "Every unit has a known, equal chance of selection.",
+          "source": "https://www.wfp.org/publications/consolidated-approach-reporting-indicators-food-security-cari"
+        },
+        {
+          "text": "Systematic sampling with a random start.",
+          "correct": true,
+          "why": "A fixed interval after a random start gives every unit a known chance.",
+          "source": "https://www.wfp.org/publications/consolidated-approach-reporting-indicators-food-security-cari"
+        },
+        {
+          "text": "Stratified sampling.",
+          "correct": true,
+          "why": "Sampling within defined strata keeps selection probabilities known.",
+          "source": "https://www.wfp.org/publications/consolidated-approach-reporting-indicators-food-security-cari"
+        },
+        {
+          "text": "Cluster sampling.",
+          "correct": true,
+          "why": "Random selection of clusters and of units within them remains probability-based.",
+          "source": "https://www.wfp.org/publications/consolidated-approach-reporting-indicators-food-security-cari"
+        },
+        {
+          "text": "Purposive selection of information-rich cases.",
+          "correct": false,
+          "why": "Purposive selection is judgement-based and therefore non-probability.",
+          "source": "https://www.wfp.org/publications/consolidated-approach-reporting-indicators-food-security-cari"
+        },
+        {
+          "text": "Snowball referral from earlier respondents.",
+          "correct": false,
+          "why": "Referral chains have unknown and unequal selection chances.",
+          "source": "https://www.wfp.org/publications/consolidated-approach-reporting-indicators-food-security-cari"
+        }
+      ]
+    },
+    {
+      "id": "c07-q07",
+      "type": "multi",
+      "prompt": "Select every practice that reduces attrition bias in the two-round household panel.",
+      "options": [
+        {
+          "text": "Record tracking consent and contact details at baseline.",
+          "correct": true,
+          "why": "Tracking is only possible if it was prepared for at the first round.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Document the reason for every departure from the panel.",
+          "correct": true,
+          "why": "Reasons show whether departure relates to the outcome, which is the bias channel.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Compare leavers with stayers on baseline characteristics.",
+          "correct": true,
+          "why": "The comparison reveals whether the surviving panel has drifted from the original frame.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Report the retention rate alongside every change estimate.",
+          "correct": true,
+          "why": "Retention rates let readers judge how much weight the change estimate can carry.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Silently drop missing households and move on.",
+          "correct": false,
+          "why": "Silent dropping hides exactly the bias the chapter warns about.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c07-q08",
+      "type": "single",
+      "prompt": "What does a design effect above 1 indicate?",
+      "options": [
+        {
+          "text": "Clustering inflates the variance, so the effective sample size is smaller than the number of respondents.",
+          "correct": true,
+          "why": "The design effect measures the precision cost of within-cluster similarity.",
+          "source": "https://www.wfp.org/publications/consolidated-approach-reporting-indicators-food-security-cari"
+        },
+        {
+          "text": "The sample ended up larger than planned.",
+          "correct": false,
+          "why": "A design effect is about variance, not headcount.",
+          "source": "https://www.wfp.org/publications/consolidated-approach-reporting-indicators-food-security-cari"
+        },
+        {
+          "text": "The design is automatically biased.",
+          "correct": false,
+          "why": "A design effect is a precision property; bias is a separate risk with its own causes.",
+          "source": "https://www.wfp.org/publications/consolidated-approach-reporting-indicators-food-security-cari"
+        },
+        {
+          "text": "The questionnaire is too long.",
+          "correct": false,
+          "why": "Question length affects burden and data quality, not this statistic.",
+          "source": "https://www.wfp.org/publications/consolidated-approach-reporting-indicators-food-security-cari"
+        }
+      ]
+    },
+    {
+      "id": "c07-q09",
+      "type": "predict-output",
+      "prompt": "In the hh_panel simulation, treatment households' mean income moves from about KES 8,144 at baseline to about KES 9,966 at endline, while comparison households move from about KES 8,318 to about KES 8,628. What is the difference-in-differences estimate, approximately?",
+      "options": [
+        {
+          "text": "About KES 1,512, close to the recomputed KES 1,510.69.",
+          "correct": true,
+          "why": "The treatment change of about KES 1,822 minus the comparison change of about KES 310 leaves about KES 1,512.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "About KES 1,822.",
+          "correct": false,
+          "why": "That is the treatment trend alone and ignores what would have happened without the programme.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "About KES 310.",
+          "correct": false,
+          "why": "That is the comparison trend alone, the background movement the DiD subtracts.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "About KES 2,132.",
+          "correct": false,
+          "why": "Adding the two trends double-counts background change instead of removing it.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c07-q10",
+      "type": "predict-output",
+      "prompt": "A survey of 400 households yields a margin of error of about 4.9 percentage points for a proportion near 50 percent at 95 percent confidence. Ignoring clustering, what margin would a survey of 100 households give?",
+      "options": [
+        {
+          "text": "About 9.8 percentage points.",
+          "correct": true,
+          "why": "The margin scales with one over the square root of n, so quartering the sample doubles the margin.",
+          "source": "https://www.wfp.org/publications/consolidated-approach-reporting-indicators-food-security-cari"
+        },
+        {
+          "text": "About 4.9 points, unchanged.",
+          "correct": false,
+          "why": "Precision is not fixed; it depends on the sample size.",
+          "source": "https://www.wfp.org/publications/consolidated-approach-reporting-indicators-food-security-cari"
+        },
+        {
+          "text": "About 2.5 points.",
+          "correct": false,
+          "why": "That wrongly assumes smaller samples are more precise.",
+          "source": "https://www.wfp.org/publications/consolidated-approach-reporting-indicators-food-security-cari"
+        },
+        {
+          "text": "About 19.6 points.",
+          "correct": false,
+          "why": "That assumes the margin grows in proportion to the sample reduction; it grows with the square root relationship instead.",
+          "source": "https://www.wfp.org/publications/consolidated-approach-reporting-indicators-food-security-cari"
+        }
+      ]
+    },
+    {
+      "id": "c07-q11",
+      "type": "single",
+      "prompt": "Which statement about statistical power is correct?",
+      "options": [
+        {
+          "text": "Power is the probability of detecting an effect of a stated size if it exists; it rises with sample size and falls with clustering and attrition.",
+          "correct": true,
+          "why": "This is the chapter's concept-level treatment; designs state power reasoning before fieldwork.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Power proves an effect exists once results arrive.",
+          "correct": false,
+          "why": "Power is a design property set before data collection, not proof afterwards.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Power depends only on the budget line.",
+          "correct": false,
+          "why": "It depends on effect size, variance, sample size and design, not on cost alone.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "A low-power study proves the programme failed.",
+          "correct": false,
+          "why": "Low power means the study may miss real effects; it says nothing about the programme itself.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    }
+  ]
+}

@@ -202,7 +202,10 @@ def check_course_files(complete: bool) -> None:
         source_text = notes.read_text(encoding="utf-8")
         for match in re.findall(r"!\[([^\]]*)\]\([^)]*\)", source_text):
             require(bool(match.strip()), f"{chapter_id} contains an image without alt text")
-        questions = json.loads(quiz.read_text(encoding="utf-8"))
+        bank = json.loads(quiz.read_text(encoding="utf-8"))
+        # The shipped quiz schema is an object with chapter_id, title, pass_mark_percent
+        # and a questions array. A bare question list remains accepted for compatibility.
+        questions = bank.get("questions", []) if isinstance(bank, dict) else bank
         require(isinstance(questions, list) and len(questions) >= 10, f"{chapter_id} quiz must contain at least 10 questions")
         for question_index, question in enumerate(questions, start=1):
             require(question.get("type") in {"single", "multi", "predict-output"}, f"{chapter_id} question {question_index} has an unsupported type")

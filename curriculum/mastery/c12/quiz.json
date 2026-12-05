@@ -1,0 +1,348 @@
+{
+  "chapter_id": "c12",
+  "title": "Qualitative Analysis",
+  "pass_mark_percent": 70,
+  "questions": [
+    {
+      "id": "c12-q01",
+      "type": "single",
+      "prompt": "Where does the qualitative analysis cycle begin?",
+      "options": [
+        {
+          "text": "With field memos written during or immediately after each discussion.",
+          "correct": true,
+          "why": "The chapter opens the cycle in the field: context, energy, silence and early hunches are evidence that never survive transcription.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "When the analyst opens the transcript file a month later.",
+          "correct": false,
+          "why": "Waiting until the file is opened discards tone, hesitation and facilitation observations that only exist in a contemporaneous memo.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "With the final report's structure and headings.",
+          "correct": false,
+          "why": "The report is the output of the cycle, not its start; building headings first forces evidence to fit a pre-written story.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "With a count of how many times each word appears.",
+          "correct": false,
+          "why": "Word counts are not analysis; meaning, context and contradiction are what the cycle is built to capture.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        }
+      ]
+    },
+    {
+      "id": "c12-q02",
+      "type": "single",
+      "prompt": "Why is translating the three Swahili transcripts an analytical act rather than a formatting step?",
+      "options": [
+        {
+          "text": "Because idioms and categories about herding and committees rarely have exact equivalents, and a smooth translation can standardise what people actually said.",
+          "correct": true,
+          "why": "The chapter treats translation as interpretation; the required routine is translation with notes plus back-translation spot checks.",
+          "source": "https://afrea.org/made-in-africa-evaluation-mae/"
+        },
+        {
+          "text": "Because Swahili transcripts should be excluded unless a donor requests them.",
+          "correct": false,
+          "why": "Dropping half the language material would bias the analysis and silence the participants it covers.",
+          "source": "https://afrea.org/made-in-africa-evaluation-mae/"
+        },
+        {
+          "text": "Because only numeric data need quality checks.",
+          "correct": false,
+          "why": "Text carries meaning that can drift at every step; translation checks are exactly the qualitative counterpart of validation rules.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "Because machine translation is always accurate enough for reporting.",
+          "correct": false,
+          "why": "The chapter requires back-translation spot checks precisely because unverified translation can quietly reverse or flatten meaning.",
+          "source": "https://afrea.org/made-in-africa-evaluation-mae/"
+        }
+      ]
+    },
+    {
+      "id": "c12-q03",
+      "type": "single",
+      "prompt": "What is a code frame?",
+      "options": [
+        {
+          "text": "A working set of named codes with written definitions and rules for when each applies.",
+          "correct": true,
+          "why": "Definitions and application rules are what make two coders' work comparable and the frame auditable.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "A frequency table of the most common words in each transcript.",
+          "correct": false,
+          "why": "Word frequencies are not codes; a code marks what a segment is about, under a definition the team shares.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "The outline of the final report.",
+          "correct": false,
+          "why": "The frame organises evidence during analysis; the report structure comes later and should follow the findings, not lead them.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "A fixed list that must never change during analysis.",
+          "correct": false,
+          "why": "The frame starts deductive but must absorb inductive codes; what the chapter requires is that changes are dated, not forbidden.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        }
+      ]
+    },
+    {
+      "id": "c12-q04",
+      "type": "single",
+      "prompt": "In the six MMT transcripts, what strengthens confidence that a theme is real rather than a translation artefact?",
+      "options": [
+        {
+          "text": "The pattern appears in both language pairs, for example the demand that women are consulted before routes are agreed in FGD 01 and FGD 04.",
+          "correct": true,
+          "why": "Cross-language repetition inside the paired transcript set is the check available here; it shows the finding is not an artefact of one translation.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "The statement appears once, in a single Swahili transcript.",
+          "correct": false,
+          "why": "A single appearance in one language is exactly the case where translation drift and sampling limits remain untested.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "The analyst finds the statement convincing.",
+          "correct": false,
+          "why": "Analytical conviction is not evidence; themes are claims supported by passages that others can inspect.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "The facilitator asked about it in every discussion.",
+          "correct": false,
+          "why": "A question being asked everywhere shows the topic was probed, not that participants answered in a patterned way.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        }
+      ]
+    },
+    {
+      "id": "c12-q05",
+      "type": "single",
+      "prompt": "What is the honest use of saturation with only six synthetic discussions?",
+      "options": [
+        {
+          "text": "Report saturation as limited: note when new codes stop appearing, but do not claim the frame is complete.",
+          "correct": true,
+          "why": "Six discussions can generate and stabilise a frame, but the chapter is explicit that saturation must be presented as limited, not achieved.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "Declare saturation reached because six is a standard FGD number.",
+          "correct": false,
+          "why": "No transcript count proves saturation; it is judged from the material, and with six discussions the honest word is limited.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "Avoid the question entirely and present every code as final.",
+          "correct": false,
+          "why": "Omitting the saturation question hides the main sampling limit from the reader.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "Stop coding as soon as three themes are written.",
+          "correct": false,
+          "why": "Theme quotas have no relationship to saturation; the frame is stable when new material stops yielding new codes and objections.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        }
+      ]
+    },
+    {
+      "id": "c12-q06",
+      "type": "multi",
+      "prompt": "Select every element of a defensible inter-coder check.",
+      "options": [
+        {
+          "text": "Two coders independently apply the same frame to the same excerpts.",
+          "correct": true,
+          "why": "Independent coding is the comparison that reveals whether a code means the same thing to different people.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "Disagreements are discussed and definitions tightened rather than imposed.",
+          "correct": true,
+          "why": "Most disagreement is definitional; the fix in the chapter is a tighter written rule, not one coder overriding the other.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "The resolutions and their rationale are dated in the audit trail.",
+          "correct": true,
+          "why": "Recording resolutions keeps early and late coding comparable and lets reviewers retrace the decision.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "The senior coder silently corrects the junior coder's assignments to save time.",
+          "correct": false,
+          "why": "Silent correction defeats the purpose: nothing is learned about the definitions and the trail shows only a changed file.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        }
+      ]
+    },
+    {
+      "id": "c12-q07",
+      "type": "single",
+      "prompt": "Which use of a quotation is ethical under this chapter's rules?",
+      "options": [
+        {
+          "text": "A synthetic participant label, translation status noted, quoted in context to illustrate a theme that the coded passages support.",
+          "correct": true,
+          "why": "This satisfies the quote register requirements: anonymity, language and translation status, consent basis, and fit between quote and theme.",
+          "source": "https://www.gida-global.org/care"
+        },
+        {
+          "text": "The most dramatic sentence in the set, used as a headline without its surrounding context.",
+          "correct": false,
+          "why": "Detaching a quote from its context can reverse its meaning and turns evidence into decoration.",
+          "source": "https://www.gida-global.org/care"
+        },
+        {
+          "text": "A lightly reworded quote, polished so it reads better in English.",
+          "correct": false,
+          "why": "Rewording breaks the evidentiary chain; quotes are reported as said, with translation notes where they were translated.",
+          "source": "https://www.gida-global.org/care"
+        },
+        {
+          "text": "A quote attributed to a real-sounding name reconstructed from the role description.",
+          "correct": false,
+          "why": "In small communities role details can identify people; labels stay synthetic and generic to protect participants.",
+          "source": "https://www.gida-global.org/care"
+        }
+      ]
+    },
+    {
+      "id": "c12-q08",
+      "type": "single",
+      "prompt": "What belongs in the audit trail of a qualitative analysis?",
+      "options": [
+        {
+          "text": "Field memos, code definition changes, translation notes, inter-coder resolutions and dated decisions.",
+          "correct": true,
+          "why": "The trail is the full decision record that lets a reviewer follow raw transcripts to final themes.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "Only the final code counts, kept short for the donor.",
+          "correct": false,
+          "why": "Counts without the reasoning behind them cannot be reviewed, which is exactly the failure the trail exists to prevent.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "A single summary sentence written after the report is approved.",
+          "correct": false,
+          "why": "A retrospective summary is not a trail; the record must accumulate during the analysis to be trustworthy.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "The personal opinions of the analyst about which participants were credible.",
+          "correct": false,
+          "why": "Judgements belong in documented, reviewable notes tied to evidence, not private impressions without a basis.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        }
+      ]
+    },
+    {
+      "id": "c12-q09",
+      "type": "multi",
+      "prompt": "Select every credibility practice the chapter requires.",
+      "options": [
+        {
+          "text": "Search for negative cases that complicate a theme and account for them.",
+          "correct": true,
+          "why": "Negative cases sharpen the claim; the queue example in FGD 02 turns a simple praise theme into a condition about privacy and predictability.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "Triangulate themes with other MMT evidence, such as the c11 panel result, and report where sources disagree.",
+          "correct": true,
+          "why": "Triangulation across evidence types strengthens or qualifies findings and must report disagreement honestly.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "Keep a quote register linking each quote to transcript, label, language, translation status and consent basis.",
+          "correct": true,
+          "why": "The register is the operational tool that makes every quotation traceable and accountable.",
+          "source": "https://www.gida-global.org/care"
+        },
+        {
+          "text": "Present the largest code count as the main finding.",
+          "correct": false,
+          "why": "Frequency is not importance; the chapter states a theme can rest on few vivid, repeated passages and the basis must be stated.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        }
+      ]
+    },
+    {
+      "id": "c12-q10",
+      "type": "predict-output",
+      "prompt": "Two coders independently apply the same frame to the same 60 excerpts from the MMT transcripts. They assign the same code to 54 excerpts and disagree on 6. What is the raw agreement rate, and what must still happen next?",
+      "options": [
+        {
+          "text": "90 percent, followed by a discussion of the 6 disagreements and tightened definitions recorded in the audit trail.",
+          "correct": true,
+          "why": "54 of 60 is 90 percent, and the chapter requires the disagreements to be resolved through definition tightening, not ignored.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "90 percent, which is high enough to skip any discussion of the disagreements.",
+          "correct": false,
+          "why": "A high rate does not remove the obligation to examine disagreements; the 6 cases often expose the weakest definitions.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "10 percent, because only disagreements are counted.",
+          "correct": false,
+          "why": "Agreement rate is the share of matching assignments, 54 of 60, not the share of disagreements.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "96 percent, because the 6 disagreements are removed from the total.",
+          "correct": false,
+          "why": "Removing disagreements from the denominator inflates agreement; all 60 excerpts were coded independently and count.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        }
+      ]
+    },
+    {
+      "id": "c12-q11",
+      "type": "single",
+      "prompt": "How should the qualitative analysis report open?",
+      "options": [
+        {
+          "text": "With the questions, the six discussions and their languages, and the limits of what they can support.",
+          "correct": true,
+          "why": "Stating scope and limits up front lets readers weigh the themes correctly and is consistent with the credibility norms.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "With the strongest available quotation to capture attention.",
+          "correct": false,
+          "why": "Opening with a quote before scope and method is storytelling; evidence is introduced after the reader knows its basis.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "With the code frequency table as the lead finding.",
+          "correct": false,
+          "why": "Counts are intermediate material, not findings; the report leads with claims and their evidence.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "With a promise that the findings are generalisable to all conservancies.",
+          "correct": false,
+          "why": "Six synthetic discussions in one simulation cannot support generalisation, and promising it would overclaim from the start.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        }
+      ]
+    }
+  ]
+}

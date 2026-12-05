@@ -1,0 +1,348 @@
+{
+  "chapter_id": "c18",
+  "title": "Economic Evaluation and Value for Money",
+  "pass_mark_percent": 70,
+  "questions": [
+    {
+      "id": "c18-q01",
+      "type": "single",
+      "prompt": "What does economic evaluation add beyond counting expenditure?",
+      "options": [
+        {
+          "text": "It compares costs with the value of consequences, relative to alternatives.",
+          "correct": true,
+          "why": "Economic evaluation is relational: costs only carry meaning when set against results and against what else the same resources could buy.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        },
+        {
+          "text": "It proves that spending less means performing better.",
+          "correct": false,
+          "why": "Low spend with weak results is poor value; the comparison must include consequences, not just thrift.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        },
+        {
+          "text": "It converts the MEAL budget into a performance score.",
+          "correct": false,
+          "why": "The EUR 168,000 ceiling is a planning constraint on measurement, not a measure of programme value.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "It replaces the need for effectiveness evidence.",
+          "correct": false,
+          "why": "Cost per outcome depends entirely on the causal design behind the outcome; effectiveness evidence cannot be skipped.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        }
+      ]
+    },
+    {
+      "id": "c18-q02",
+      "type": "single",
+      "prompt": "Which value for money component asks whether inputs were acquired at the right quality for the lowest reasonable cost?",
+      "options": [
+        {
+          "text": "Economy.",
+          "correct": true,
+          "why": "Economy concerns the purchase of inputs; efficiency, effectiveness and equity cover conversion, results and distribution respectively.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        },
+        {
+          "text": "Efficiency.",
+          "correct": false,
+          "why": "Efficiency is about converting inputs into outputs and results, not the price paid for inputs.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        },
+        {
+          "text": "Effectiveness.",
+          "correct": false,
+          "why": "Effectiveness asks whether objectives and outcomes are achieved, whatever the inputs cost.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        },
+        {
+          "text": "Equity.",
+          "correct": false,
+          "why": "Equity concerns the distribution of costs and benefits across groups, not input prices.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        }
+      ]
+    },
+    {
+      "id": "c18-q03",
+      "type": "multi",
+      "prompt": "Select every element a defensible unit cost needs.",
+      "options": [
+        {
+          "text": "An ingredient list with quantities, prices and source notes.",
+          "correct": true,
+          "why": "Ingredient-based costing is the chapter's required starting point; totals without ingredients cannot be audited.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        },
+        {
+          "text": "A stated allocation rule for shared costs.",
+          "correct": true,
+          "why": "Shared costs like supervision and MEAL quality assurance must be allocated by a rule fixed in advance, for example by trainee or conservancy.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        },
+        {
+          "text": "A defined denominator and time period.",
+          "correct": true,
+          "why": "A unit cost is a fraction with two definitions to defend: total cost for a stated scope over the count of defined units.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        },
+        {
+          "text": "The cheapest supplier's quote, whatever the quality trade-off.",
+          "correct": false,
+          "why": "Economy is quality-adjusted price, not lowest price; a bargain that fails the certification rule raises the cost per certified scout.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        }
+      ]
+    },
+    {
+      "id": "c18-q04",
+      "type": "predict-output",
+      "prompt": "The scout training package costs EUR 46,200 (PROVISIONAL simulation assumption). Under the certification rule, 47 of the 120 trainees are certified. Predict the cost per certified scout.",
+      "options": [
+        {
+          "text": "EUR 982.98.",
+          "correct": true,
+          "why": "46,200 divided by the certified count of 47 equals 982.98; the programme buys competence, so the certified denominator is the defensible one.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        },
+        {
+          "text": "EUR 385.00.",
+          "correct": false,
+          "why": "That is the cost per trainee started (46,200 divided by 120), which ignores the certification rule and flatters the efficiency claim.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        },
+        {
+          "text": "EUR 577.50.",
+          "correct": false,
+          "why": "That divides by 80, an arbitrary denominator unrelated to the stated rule or the dataset.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        },
+        {
+          "text": "EUR 1,155.00.",
+          "correct": false,
+          "why": "That divides by 40, a denominator that matches no defined count in the certification rule or data.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        }
+      ]
+    },
+    {
+      "id": "c18-q05",
+      "type": "single",
+      "prompt": "What is the difference between cost per output and cost per outcome?",
+      "options": [
+        {
+          "text": "Cost per output divides by produced units such as certified scouts; cost per outcome divides by measured change, so the causal design rides along inside the ratio.",
+          "correct": true,
+          "why": "Output denominators come from delivery counts; outcome denominators come from effect estimates whose validity depends on the design.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        },
+        {
+          "text": "Cost per outcome is always smaller because outcomes matter more.",
+          "correct": false,
+          "why": "Neither magnitude is guaranteed; the two ratios simply use different denominators with different evidential status.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        },
+        {
+          "text": "Cost per output requires a counterfactual and cost per outcome does not.",
+          "correct": false,
+          "why": "It is the reverse: output counts need no causal inference, while outcome change measures do.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        },
+        {
+          "text": "Both use the same denominator, only the currency differs.",
+          "correct": false,
+          "why": "The denominators differ conceptually, not just in units; conflating them is the chapter's first named failure.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        }
+      ]
+    },
+    {
+      "id": "c18-q06",
+      "type": "single",
+      "prompt": "Why does a cost per income outcome for Programme A depend on the difference-in-differences design?",
+      "options": [
+        {
+          "text": "Because the income gain denominator is an estimate that is only as good as the parallel trends assumption, and its caveats must travel with the ratio.",
+          "correct": true,
+          "why": "The measured gain of KES 1,510.69 carries SE KES 233.02, CI KES 1,053.97 to 1,967.41 and the parallel trends caveat; the ratio inherits all of it.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        },
+        {
+          "text": "Because DiD removes the need to state assumptions in cost analysis.",
+          "correct": false,
+          "why": "DiD adds assumptions; the chapter requires the parallel trends caveat to be carried forward, not dropped.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        },
+        {
+          "text": "Because cost analysis only works with randomised designs.",
+          "correct": false,
+          "why": "Cost ratios can be built on any design; what changes is how much caveat the outcome denominator carries.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        },
+        {
+          "text": "Because the DiD estimate sets the programme's budget ceiling.",
+          "correct": false,
+          "why": "The EUR 168,000 ceiling is a grant rule; the effect estimate has no budget-setting role.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c18-q07",
+      "type": "predict-output",
+      "prompt": "Cost per treatment household is EUR 300 (PROVISIONAL). At an assumed KES 135 per euro, this is KES 40,500. The DiD income gain is KES 1,510.69 per year. Predict roughly how many years of the measured annual gain it takes to equal the cost.",
+      "options": [
+        {
+          "text": "About 26.8 years.",
+          "correct": true,
+          "why": "40,500 divided by 1,510.69 is about 26.8; the chapter reports this as a caveat-bearer showing how duration assumptions dominate, not as a verdict.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        },
+        {
+          "text": "About 2.7 years.",
+          "correct": false,
+          "why": "That would require an annual gain near KES 15,000; it reflects a decimal slip rather than the stated figures.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        },
+        {
+          "text": "About 22.2 years.",
+          "correct": false,
+          "why": "That results from dividing 40,500 by the before-after change of KES 1,821.19, which credits background growth to the programme.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        },
+        {
+          "text": "About 30.3 years.",
+          "correct": false,
+          "why": "That results from dividing 40,500 by the after-only gap of KES 1,337.25, which wrongly deducts the baseline level gap.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        }
+      ]
+    },
+    {
+      "id": "c18-q08",
+      "type": "single",
+      "prompt": "In the synthetic scout data, 11 of 30 female trainees are certified and 36 of 90 male trainees are certified. What is the equity-responsible reading before any efficiency ranking?",
+      "options": [
+        {
+          "text": "Female certification is about 36.7 percent versus 40.0 percent for male trainees; investigate why they differ before judging efficiency or recommending scale-up.",
+          "correct": true,
+          "why": "Disaggregation first, judgement second; a ranking that ignores differential access quietly recommends excluding the groups facing higher costs.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        },
+        {
+          "text": "The gap is small, so equity can be ignored in the judgement.",
+          "correct": false,
+          "why": "Even small gaps in access compound through recruitment and pay; the equity E requires the difference to be examined, not waived.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Female trainees should be certified at a lower score threshold to fix the rate.",
+          "correct": false,
+          "why": "Lowering the bar changes the standard and Output 1.2's meaning; the fix is to address access and support, not the rule.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "The certification rule is invalid and must be replaced by attendance alone.",
+          "correct": false,
+          "why": "The rule is a programme convention that defines the output; equity problems call for support and access analysis, not silent rule changes.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        }
+      ]
+    },
+    {
+      "id": "c18-q09",
+      "type": "single",
+      "prompt": "What distinguishes cost-effectiveness analysis from cost-benefit analysis?",
+      "options": [
+        {
+          "text": "Cost-effectiveness compares alternatives on a shared physical outcome, while cost-benefit monetises outcomes as well as costs.",
+          "correct": true,
+          "why": "The chapter's restraint rule: keep physical unit costs visible, and monetise only what the evidence base supports.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        },
+        {
+          "text": "Cost-benefit analysis never involves money.",
+          "correct": false,
+          "why": "Cost-benefit expresses both costs and outcomes in monetary terms, which is exactly the contested step.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        },
+        {
+          "text": "Cost-effectiveness analysis requires a full household survey each year.",
+          "correct": false,
+          "why": "Method requirements follow from the outcome measure, not from the evaluation family; no such rule exists.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        },
+        {
+          "text": "Cost-benefit analysis is always more accurate.",
+          "correct": false,
+          "why": "Monetisation adds valuation choices and dispute risk; a bigger summary number is not a truer one.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        }
+      ]
+    },
+    {
+      "id": "c18-q10",
+      "type": "multi",
+      "prompt": "Select every practice the chapter requires in an audit-ready value for money statement.",
+      "options": [
+        {
+          "text": "Label every invented price and rate as a PROVISIONAL simulation assumption.",
+          "correct": true,
+          "why": "Unlabelled assumptions invite audit failure; labels make the evidence status of each input visible.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        },
+        {
+          "text": "Carry the DiD assumptions and interval into the cost per outcome figure.",
+          "correct": true,
+          "why": "The outcome denominator inherits KES 1,510.69, SE KES 233.02, CI KES 1,053.97 to 1,967.41 and the parallel trends caveat.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        },
+        {
+          "text": "Disaggregate results by sex and conservancy before recommending scale-up.",
+          "correct": true,
+          "why": "Equity is one of the four Es; a scale-up recommendation built only on averages can quietly exclude costly groups.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Report the ratio to two decimal places as a settled verdict.",
+          "correct": false,
+          "why": "False precision is the chapter's signature failure; a two-decimal ratio on labelled assumptions is not a verdict.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        }
+      ]
+    },
+    {
+      "id": "c18-q11",
+      "type": "single",
+      "prompt": "In a board discussion, a member says: 'Our MEAL budget is only EUR 168,000 out of EUR 2.4 million, so we clearly deliver value for money.' What is the chapter's assessment?",
+      "options": [
+        {
+          "text": "The claim confuses a planning constraint on measurement with evidence about results; value for money needs the four Es, not a small share.",
+          "correct": true,
+          "why": "The 7 percent ceiling governs MEAL spending; a cheap measurement function around weak results is not good value.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "The claim is correct because low overhead proves efficiency.",
+          "correct": false,
+          "why": "Overhead share says nothing about conversion of programme resources into outcomes.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        },
+        {
+          "text": "The claim is correct if the audit reports are clean.",
+          "correct": false,
+          "why": "Audits test compliance and control, not value for money; the two judgements use different evidence.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "The claim becomes correct once the MEAL budget is cut further.",
+          "correct": false,
+          "why": "Cutting measurement degrades the evidence on which any value for money judgement depends, worsening rather than improving it.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        }
+      ]
+    }
+  ]
+}

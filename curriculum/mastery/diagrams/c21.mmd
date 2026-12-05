@@ -1,0 +1,10 @@
+flowchart LR
+  A[Playbook note] --> B[Indicator menu]
+  B --> C[Field plots 96]
+  C --> D[Scout QA]
+  D --> E[Threshold check]
+  E --> F[Conservancy review]
+  F --> G[MRV report]
+  G --> B
+  H[Certification rule] -. gates .-> D
+  I[Policy UNVERIFIED] -. localise .-> A

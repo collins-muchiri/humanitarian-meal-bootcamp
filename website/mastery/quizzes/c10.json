@@ -1,0 +1,348 @@
+{
+  "chapter_id": "c10",
+  "title": "Data Management, Ethics and Protection",
+  "pass_mark_percent": 70,
+  "questions": [
+    {
+      "id": "c10-q01",
+      "type": "single",
+      "prompt": "What is the purpose of a data management plan in the MMT MEAL system?",
+      "options": [
+        {
+          "text": "To record what data exists, why it is collected, where it is stored, who may access it and when it is deleted.",
+          "correct": true,
+          "why": "The plan makes every lifecycle stage explicit and auditable, which matters with two donor audits due.",
+          "source": "https://spherestandards.org/handbook/"
+        },
+        {
+          "text": "To replace the indicator registration sheet.",
+          "correct": false,
+          "why": "The plan manages data care; indicator definitions remain a separate c05 artefact.",
+          "source": "https://spherestandards.org/handbook/"
+        },
+        {
+          "text": "To list every software licence the organisation owns.",
+          "correct": false,
+          "why": "Licences are procurement records; the plan concerns data itself across the lifecycle.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "To satisfy auditors without changing daily practice.",
+          "correct": false,
+          "why": "A plan that does not govern storage, access and deletion is decoration, not management.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        }
+      ]
+    },
+    {
+      "id": "c10-q02",
+      "type": "single",
+      "prompt": "MMT wants to reuse an FGD transcript, collected for programme learning, as a public case study. What does the consent principle require?",
+      "options": [
+        {
+          "text": "Renewed consent, because consent covers a specific purpose and a new use needs fresh agreement.",
+          "correct": true,
+          "why": "Consent is informed, specific and voluntary; silent purpose creep breaks all three.",
+          "source": "https://www.odpc.go.ke/"
+        },
+        {
+          "text": "Nothing, because the transcript was already collected once.",
+          "correct": false,
+          "why": "One consent event does not licence unlimited future uses of the material.",
+          "source": "https://www.odpc.go.ke/"
+        },
+        {
+          "text": "Approval from the donor instead of the participants.",
+          "correct": false,
+          "why": "Donor permission governs funding, not participants' rights over their own words.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Anonymising the quotes, which removes any further consent need.",
+          "correct": false,
+          "why": "Small conservancy communities can re-identify people; a new use still requires new consent.",
+          "source": "https://www.odpc.go.ke/"
+        }
+      ]
+    },
+    {
+      "id": "c10-q03",
+      "type": "predict-output",
+      "prompt": "The cfm_log quarter holds 340 records: 208 closed, 57 in progress, 33 open and 42 referred, all category 5. Which closure rate should the dashboard report?",
+      "options": [
+        {
+          "text": "69.8 percent, computed as 208 closed of the 298 records in categories 1 to 4, with referrals reported separately.",
+          "correct": true,
+          "why": "The 42 referred cases are a distinct pipeline, so the closure rate uses only the 298 closable records.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "61.2 percent, computed as 208 closed of all 340 records.",
+          "correct": false,
+          "why": "Mixing referred cases into the denominator recasts safeguarding referrals as unresolved backlog.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "88.9 percent, counting the 57 in-progress cases as closed alongside the 208.",
+          "correct": false,
+          "why": "In-progress means not yet resolved; 265 of 298 overstates achievement.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "100 percent, because all 42 category 5 cases were referred and are therefore resolved.",
+          "correct": false,
+          "why": "A referral is not a closure; referred cases remain the responsibility of the response pathway.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        }
+      ]
+    },
+    {
+      "id": "c10-q04",
+      "type": "single",
+      "prompt": "In cfm_log.csv, every category 5 record has status referred and a blank closed date, and the narratives are withheld from the file. What does this design encode?",
+      "options": [
+        {
+          "text": "That safeguarding referrals follow a separate, restricted pathway and are never counted as closures.",
+          "correct": true,
+          "why": "The dataset models the protection boundary: sensitive cases are owned by the response pathway, not MEAL.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "That category 5 cases are administrative errors awaiting correction.",
+          "correct": false,
+          "why": "They are a legitimate, deliberately separate pipeline with their own owner and status.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "That the data entry team forgot to fill the closed dates.",
+          "correct": false,
+          "why": "The blank dates are systematic across all 42 records, which is design, not error.",
+          "source": "https://spherestandards.org/handbook/"
+        },
+        {
+          "text": "That complainants in category 5 withdrew their complaints.",
+          "correct": false,
+          "why": "Nothing in the file supports that inference, and the withheld narratives exist precisely to prevent speculation.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        }
+      ]
+    },
+    {
+      "id": "c10-q05",
+      "type": "single",
+      "prompt": "During a focus group, a participant begins describing abuse by a staff member. What must the MEAL facilitator do?",
+      "options": [
+        {
+          "text": "Pause the topic, follow the authorised survivor-centred referral pathway, and restrict the record to authorised personnel.",
+          "correct": true,
+          "why": "MEAL staff receive and safely refer; they never investigate safeguarding allegations themselves.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Question the participant in detail so the file contains complete evidence.",
+          "correct": false,
+          "why": "Investigation belongs to trained responders; deeper questioning can retraumatise and contaminate the case.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Confront the accused staff member the same day.",
+          "correct": false,
+          "why": "Confrontation risks retaliation and evidence loss; it violates the referral boundary.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Enter the full narrative into the routine CFM tracker for follow-up.",
+          "correct": false,
+          "why": "Sensitive narratives stay out of routine trackers and restricted to authorised personnel.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        }
+      ]
+    },
+    {
+      "id": "c10-q06",
+      "type": "multi",
+      "prompt": "Select every practice the chapter treats as part of minimisation and de-identification.",
+      "options": [
+        {
+          "text": "Replacing names with codes such as P01 while keeping the key controlled.",
+          "correct": true,
+          "why": "That is pseudonymisation, which reduces exposure while retaining analysis value.",
+          "source": "https://www.odpc.go.ke/"
+        },
+        {
+          "text": "Withholding category 5 narratives from the analytical file, as cfm_log does.",
+          "correct": true,
+          "why": "Keeping sensitive narratives out of routine files protects people while dashboards still work.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Checking small-cell cuts before publishing disaggregated tables.",
+          "correct": true,
+          "why": "Small cells can re-identify people even from aggregate tables.",
+          "source": "https://www.odpc.go.ke/"
+        },
+        {
+          "text": "Treating any dataset as fully anonymous once names are deleted.",
+          "correct": false,
+          "why": "True anonymisation is hard to guarantee; combinations of remaining fields can still identify people.",
+          "source": "https://www.odpc.go.ke/"
+        }
+      ]
+    },
+    {
+      "id": "c10-q07",
+      "type": "single",
+      "prompt": "A colleague writes: Kenya's Data Protection Act 2019 requires breach notification within 72 hours. How should this claim be handled in course materials?",
+      "options": [
+        {
+          "text": "Mark it UNVERIFIED and verify the current law at use time; the course has not confirmed the exact provision or deadline.",
+          "correct": true,
+          "why": "Specific legal provisions and timelines must be checked against current authoritative sources before use.",
+          "source": "https://www.odpc.go.ke/"
+        },
+        {
+          "text": "Keep it, because the 72-hour figure is widely repeated in training decks.",
+          "correct": false,
+          "why": "Repetition is not verification; the course refuses unverified legal figures.",
+          "source": "https://www.odpc.go.ke/"
+        },
+        {
+          "text": "Keep it, since the GDPR and the Kenyan act are identical.",
+          "correct": false,
+          "why": "The laws are separate instruments; this course verifies each, and neither is treated as a copy of the other.",
+          "source": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+        },
+        {
+          "text": "Replace it with an invented deadline so the protocol looks complete.",
+          "correct": false,
+          "why": "Inventing legal clauses is explicitly prohibited; uncertainty is marked, not papered over.",
+          "source": "https://www.odpc.go.ke/"
+        }
+      ]
+    },
+    {
+      "id": "c10-q08",
+      "type": "single",
+      "prompt": "Why does the chapter require a role-based access control matrix before the donor audits?",
+      "options": [
+        {
+          "text": "Because reviewers will ask who could read or export each dataset, and the matrix is itself evidence of control.",
+          "correct": true,
+          "why": "Access governance is auditable proof, not just internal hygiene.",
+          "source": "https://spherestandards.org/handbook/"
+        },
+        {
+          "text": "Because the matrix replaces the need for encryption.",
+          "correct": false,
+          "why": "Access rules and encryption protect different risks and are used together.",
+          "source": "https://spherestandards.org/handbook/"
+        },
+        {
+          "text": "Because every staff member must be able to export everything during an audit.",
+          "correct": false,
+          "why": "Broad access during audits is the opposite of control; rights stay role-based.",
+          "source": "https://www.odpc.go.ke/"
+        },
+        {
+          "text": "Because the matrix is only needed for the household panel.",
+          "correct": false,
+          "why": "All personal and sensitive collections need defined access, not one privileged dataset.",
+          "source": "https://spherestandards.org/handbook/"
+        }
+      ]
+    },
+    {
+      "id": "c10-q09",
+      "type": "multi",
+      "prompt": "Select every step the chapter's breach response plan includes.",
+      "options": [
+        {
+          "text": "Contain the incident, for example revoking access and assessing what was stored.",
+          "correct": true,
+          "why": "Containment limits ongoing exposure before any communication.",
+          "source": "https://spherestandards.org/handbook/"
+        },
+        {
+          "text": "Assess the risk of harm to affected people.",
+          "correct": true,
+          "why": "Harm assessment drives both notification decisions and corrective priorities.",
+          "source": "https://www.odpc.go.ke/"
+        },
+        {
+          "text": "Notify the regulator and affected people where current law requires, and record the incident in the breach log.",
+          "correct": true,
+          "why": "Notification duties exist, with timelines UNVERIFIED in this course and checked at use time.",
+          "source": "https://www.odpc.go.ke/"
+        },
+        {
+          "text": "Delete the affected files quietly so no report is ever needed.",
+          "correct": false,
+          "why": "Concealment destroys the audit trail and compounds the harm.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        }
+      ]
+    },
+    {
+      "id": "c10-q10",
+      "type": "single",
+      "prompt": "When should MMT set the retention period for FGD recordings?",
+      "options": [
+        {
+          "text": "Before collection, tied to purpose and to donor requirements verified against the signed agreement.",
+          "correct": true,
+          "why": "Retention is a design-time decision; contractual retention must be verified, not assumed.",
+          "source": "https://spherestandards.org/handbook/"
+        },
+        {
+          "text": "Years later, once storage costs become noticeable.",
+          "correct": false,
+          "why": "By then the data has sat unmanaged for years; indefinite retention is unmanaged risk.",
+          "source": "https://spherestandards.org/handbook/"
+        },
+        {
+          "text": "Never, because evaluation evidence must be kept forever.",
+          "correct": false,
+          "why": "Archiving applies to what retains value under a documented rationale, not to everything indefinitely.",
+          "source": "https://www.odpc.go.ke/"
+        },
+        {
+          "text": "After the first donor audit, to match whatever reviewers ask for.",
+          "correct": false,
+          "why": "Requirements come from the agreement and law, verified in advance, not improvised after review.",
+          "source": "https://spherestandards.org/handbook/"
+        }
+      ]
+    },
+    {
+      "id": "c10-q11",
+      "type": "single",
+      "prompt": "MMT considers publishing grant data through an open standard such as IATI. What does the chapter require first?",
+      "options": [
+        {
+          "text": "Minimisation and an access review, so transparency never outruns protection.",
+          "correct": true,
+          "why": "Open publishing is balanced deliberately against the risks of re-identification and exposure.",
+          "source": "https://iatistandard.org/en/"
+        },
+        {
+          "text": "Publish everything, because open data has no risks.",
+          "correct": false,
+          "why": "Publication can expose people; the balance must be designed, not assumed away.",
+          "source": "https://iatistandard.org/en/"
+        },
+        {
+          "text": "Publish only category 5 narratives, since they are the most important stories.",
+          "correct": false,
+          "why": "Category 5 narratives are withheld from routine files and never published.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Wait for the regulator to order publication before doing anything.",
+          "correct": false,
+          "why": "Responsible sharing is an internal decision made under current standards, not a response to orders.",
+          "source": "https://www.odpc.go.ke/"
+        }
+      ]
+    }
+  ]
+}

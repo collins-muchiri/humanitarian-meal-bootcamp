@@ -1,0 +1,39 @@
+{
+  "gate": "G5",
+  "title": "Accountability and Learning",
+  "pass_mark_percent": 70,
+  "critical_failures": [
+    "referral_counted_as_closure",
+    "no_safe_referral_boundary",
+    "sensitive_data_exposure",
+    "undocumented_target_change",
+    "unverified_policy_claim",
+    "causal_overclaim"
+  ],
+  "criteria": [
+    {
+      "name": "AAP system design quality",
+      "weight": 20
+    },
+    {
+      "name": "CFM analysis accuracy",
+      "weight": 20
+    },
+    {
+      "name": "Learning plan and decision log",
+      "weight": 20
+    },
+    {
+      "name": "Playbook applicability and localisation",
+      "weight": 15
+    },
+    {
+      "name": "MRV plan technical quality",
+      "weight": 15
+    },
+    {
+      "name": "Communication, ethics and auditability",
+      "weight": 10
+    }
+  ]
+}

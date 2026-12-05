@@ -1,0 +1,13 @@
+flowchart LR
+  N[Information needs] --> T[Tool choice]
+  T --> F[Design form and logic]
+  F --> P[Pilot and revise]
+  P --> R[Train collectors]
+  R --> C[Collect offline queue]
+  C --> S[Sync when connected]
+  S --> Q[Review quality flags]
+  Q --> X[Resolve exceptions]
+  Q --> V[Validate and clean]
+  V --> D[Secure storage]
+  D --> U[Use within deadline]
+  U -. feedback .-> N

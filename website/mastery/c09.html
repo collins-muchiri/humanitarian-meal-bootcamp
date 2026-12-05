@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102b2a">
+  <meta name="description" content="MEAL Mastery chapter c09: Digital Data Collection.">
+  <title>Digital Data Collection | MEAL Mastery</title>
+  <link rel="stylesheet" href="../assets/mastery.css">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+</head>
+<body class="mastery-page">
+  <a class="mastery-skip" href="#mastery-main">Skip to chapter content</a>
+  <div class="mastery-shell">
+    <aside class="mastery-sidebar" aria-label="MEAL Mastery chapter navigation">
+      <a class="mastery-brand" href="index.html">
+        <span class="mastery-brand-mark" aria-hidden="true">M</span>
+        <span><strong>MEAL Mastery</strong><small>From Basics to Masters</small></span>
+      </a>
+      <p class="mastery-side-label">CHAPTERS</p>
+      <nav class="mastery-chapter-nav" aria-label="All chapters">
+        <a class="mastery-sidebar-link" href="c01.html"><span>C01</span><span>What MEAL Is and Why It Exists</span></a>
+<a class="mastery-sidebar-link" href="c02.html"><span>C02</span><span>Programme Cycle and Aid Ecosystem</span></a>
+<a class="mastery-sidebar-link" href="c03.html"><span>C03</span><span>Results Chains and Logframes</span></a>
+<a class="mastery-sidebar-link" href="c04.html"><span>C04</span><span>Theory of Change</span></a>
+<a class="mastery-sidebar-link" href="c05.html"><span>C05</span><span>Indicators</span></a>
+<a class="mastery-sidebar-link" href="c06.html"><span>C06</span><span>Designing the MEAL System</span></a>
+<a class="mastery-sidebar-link" href="c07.html"><span>C07</span><span>Quantitative Methods and Sampling</span></a>
+<a class="mastery-sidebar-link" href="c08.html"><span>C08</span><span>Qualitative and Participatory Methods</span></a>
+<a class="mastery-sidebar-link" href="c09.html" aria-current="page"><span>C09</span><span>Digital Data Collection</span></a>
+<a class="mastery-sidebar-link" href="c10.html"><span>C10</span><span>Data Management, Ethics and Protection</span></a>
+<a class="mastery-sidebar-link" href="c11.html"><span>C11</span><span>Quantitative Analysis</span></a>
+<a class="mastery-sidebar-link" href="c12.html"><span>C12</span><span>Qualitative Analysis</span></a>
+<a class="mastery-sidebar-link" href="c13.html"><span>C13</span><span>Monitoring Operations</span></a>
+<a class="mastery-sidebar-link" href="c14.html"><span>C14</span><span>Visualisation, Reporting and Use</span></a>
+<a class="mastery-sidebar-link" href="c15.html"><span>C15</span><span>Evaluation Fundamentals and Management</span></a>
+<a class="mastery-sidebar-link" href="c16.html"><span>C16</span><span>Impact Evaluation and Causal Inference</span></a>
+<a class="mastery-sidebar-link" href="c17.html"><span>C17</span><span>Theory-Based and Participatory Evaluation</span></a>
+<a class="mastery-sidebar-link" href="c18.html"><span>C18</span><span>Economic Evaluation and Value for Money</span></a>
+<a class="mastery-sidebar-link" href="c19.html"><span>C19</span><span>Accountability to Affected Populations</span></a>
+<a class="mastery-sidebar-link" href="c20.html"><span>C20</span><span>Learning and Adaptive Management</span></a>
+<a class="mastery-sidebar-link" href="c21.html"><span>C21</span><span>Sector Playbooks and Biodiversity MRV</span></a>
+<a class="mastery-sidebar-link" href="c22.html"><span>C22</span><span>Digital and Advanced MEAL</span></a>
+<a class="mastery-sidebar-link" href="c23.html"><span>C23</span><span>MEAL Leadership and the Profession</span></a>
+<a class="mastery-sidebar-link" href="c24.html"><span>C24</span><span>Capstone: Full MEAL System Defence</span></a>
+      </nav>
+      <a class="mastery-return" href="../index.html#overview">Return to two-track hub</a>
+    </aside>
+    <div class="mastery-main-column">
+      <header class="mastery-topbar">
+        <div><span class="mastery-eyebrow">MMT SIMULATION</span><span class="mastery-slash"> / </span><span>Chapter c09</span></div>
+        <a href="index.html">Track overview</a>
+      </header>
+      <main id="mastery-main" class="mastery-content">
+        <div class="mastery-breadcrumb"><a href="index.html">MEAL Mastery</a><span>/</span><span>Chapter c09</span></div>
+        <header class="mastery-chapter-header">
+          <div class="mastery-badges"><span class="mastery-level">L1</span><span class="mastery-hours">12 learning hours</span><span class="mastery-time">10 min read</span></div>
+          <h1>Digital Data Collection</h1>
+          <p class="mastery-verified">Source verification date recorded in chapter metadata: 2026-12-05</p>
+          <a class="mastery-download" href="source/c09.md" download>Download Markdown source</a>
+        </header>
+        <div class="mastery-reading-layout">
+          <article class="mastery-article">
+            <h1 id="c09-digital-data-collection">C09: Digital Data Collection</h1>
+<h2 id="1-why-this-matters-mmt-scenario">1. Why this matters (MMT scenario)</h2>
+<p>MMT’s Programme B must deliver a quarterly WASH dashboard within 15 calendar days of quarter-end, a date treated in this simulation as a PROVISIONAL assumption, for a set of monitored boreholes. Programme A meanwhile reports that 40 percent of its target areas have unreliable connectivity, so a digital form that assumes constant internet will silently lose records in exactly the places where evidence matters most. The synthetic dataset wash_sensors.csv shows the second face of digital collection: automated telemetry. It holds 1,260 rows covering 14 boreholes over 90 days from 1 July 2026 to 28 September 2026, with daily yield_litres, downtime_hours and a quality_flag of pass, review or fail. In this quarter, 1,148 rows pass, 83 are flagged for review and 29 fail. A dashboard built on unreviewed flags is a dashboard built on unverified claims. This chapter teaches the digital collection lifecycle from information needs to secure storage: choosing tools, designing forms with skip logic and constraints, collecting offline, reviewing sensor flags, and testing and training before rollout.</p>
+<h2 id="2-definitions">2. Definitions</h2>
+<ul>
+<li><strong>Digital data collection:</strong> Capturing programme data through electronic forms, devices or automated sensors rather than manual paper aggregation.</li>
+<li><strong>Offline-first design:</strong> A form and platform built to capture, save and queue records without connectivity, syncing when a connection is available.</li>
+<li><strong>Store and forward:</strong> The pattern in which completed records are held safely on the device and forwarded to a server later, without losing order or duplicates.</li>
+<li><strong>Skip logic:</strong> Form rules that show later questions only when earlier answers make them relevant.</li>
+<li><strong>Constraint:</strong> A validation rule that rejects impossible or out-of-range values at the point of entry.</li>
+<li><strong>Controlled vocabulary:</strong> A fixed list of permitted answers, such as pass, review or fail, that prevents free-text drift.</li>
+<li><strong>Unique identifier:</strong> A code that names each case once, such as a borehole_id, so records can be linked and audited.</li>
+<li><strong>Geotag:</strong> A GPS coordinate attached to a record, useful for verification and maps but also personal data that needs care.</li>
+<li><strong>Media capture:</strong> Photos, audio or video collected with a form, each requiring its own consent decision.</li>
+<li><strong>Sensor telemetry:</strong> Automated machine readings, such as daily borehole yield and downtime, delivered without a person present.</li>
+<li><strong>Quality flag:</strong> A system-generated category marking a sensor row as pass, review or fail, prompting human checks rather than replacing them.</li>
+<li><strong>Form versioning:</strong> Controlled tracking of form changes so records can be interpreted against the exact version that captured them.</li>
+</ul>
+<h2 id="3-core-theory">3. Core theory</h2>
+<h3 id="1-the-lifecycle-starts-with-information-needs-not-software">1. The lifecycle starts with information needs, not software</h3>
+<p>Chapter c06 established that MEAL systems begin with decisions and information needs. Digital collection inherits that discipline. Before any tool is discussed, the team writes down what decision each field serves, who collects it, who reviews it and where it must land. Only then does form design begin, and only after form design does tool selection make sense. The reverse order produces a familiar failure: a well-configured platform collecting fields nobody uses, while the borehole downtime that Programme B managers actually decide on sits in a WhatsApp thread.</p>
+<h3 id="2-tool-choice-is-a-managed-trade-off">2. Tool choice is a managed trade-off</h3>
+<p>Tools should be compared against criteria the team defines: offline capture capability, licensing and data bundle costs, staff and partner skills, data protection features such as encryption and access control, export formats that fit the storage plan, version control, and the support ecosystem available in Nairobi, Marsabit and Lodwar. A tool that works brilliantly online but poorly offline fails Programme A’s constraint. A tool that cannot restrict who sees sensitive records fails c10 requirements before they begin. Whatever is chosen, one coherent collection architecture should serve the three grants rather than three incompatible systems, with differences documented where definitions genuinely differ.</p>
+<h3 id="3-form-design-skip-logic-constraints-vocabularies-and-identifiers">3. Form design: skip logic, constraints, vocabularies and identifiers</h3>
+<p>Good forms make errors hard and corrections visible. Skip logic shows downtime questions only when a functionality question indicates a problem, keeping visits shorter and answers relevant. Constraints catch impossible values at entry: downtime_hours must fall between 0 and 24, yield_litres must be 0 or more, and a date must lie within the reporting window. Controlled vocabularies stop free-text drift: a quality field offers exactly pass, review and fail, mirroring the wash_sensors dataset. Unique identifiers such as borehole_id link each record to the case without exposing names. Every rule is documented, because a constraint nobody can explain becomes a work-around nobody reports.</p>
+<h3 id="4-gps-media-and-the-first-line-of-data-protection">4. GPS, media and the first line of data protection</h3>
+<p>Geotags verify that a borehole visit happened where claimed and power location maps, but coordinates are personal data in household contexts and must be collected only where a decision needs them. Media capture follows the same logic: a photo of a broken pump stand is useful evidence; a photo including identifiable people needs informed consent and careful storage. The minimisation principle from c10 starts here, at the form: capture the location once per borehole rather than per visit, restrict media to what the verification rule requires, and state in the consent script what is recorded and why.</p>
+<h3 id="5-collecting-in-low-connectivity-areas">5. Collecting in low-connectivity areas</h3>
+<p>Where 40 percent of target areas have unreliable connectivity, offline-first design is not optional. Completed records are stored on the device and forwarded when a connection appears, with a visible queue so enumerators know what has synced. Routines matter: attempt sync at known connectivity points, confirm record counts at handover, and carry a paper fallback protocol with a defined transcription and reconciliation step so paper and digital never silently diverge. Team leaders check the sync queue daily. A record that exists only on one phone is a record one theft or accident away from disappearing.</p>
+<h3 id="6-sensors-and-the-quality-flag-review-workflow">6. Sensors and the quality flag review workflow</h3>
+<p>Sensor data arrives without a person present, so quality checks must be designed into the pipeline. The wash_sensors dataset models this: for the 90 days from 1 July 2026, each of the 14 boreholes has daily rows with downtime_hours within 0 to 24 and yield_litres of 0 or more, and a quality_flag of pass, review or fail. Flags are prompts, not verdicts. A review row, 83 in this quarter, or a fail row, 29 in this quarter, triggers a duty officer to inspect the raw readings, contact the field team and record a resolution. Flag patterns also locate trouble: BH04 shows 11 review days in its 90, about 12.2 percent, a signal to check that sensor before trusting its trend. Downtime averages about 1.39 hours per day across the quarter, and mean yield is about 10,694 litres per day, but every such statistic inherits the quality of the flag handling behind it.</p>
+<h3 id="7-testing-training-and-the-path-to-storage">7. Testing, training and the path to storage</h3>
+<p>No form reaches the field untested. A small pilot with real collectors in one or two sites exposes broken skip logic, ambiguous wording and constraint friction, and each fix increments the form version. Training covers operation and ethics together: how the device stores records, what consent means for each question, how to refuse improper requests, and what to do when a participant declines. The data flow map then names every hop: device, sync server, validation checks, secure storage, dashboard, with an owner and a check at each hop. For Programme B’s 15-day dashboard deadline, PROVISIONAL in this simulation, the practical implication is that flag review and cleaning run continuously during the quarter, because they cannot be compressed into the final week.</p>
+<h2 id="4-worked-examples">4. Worked examples</h2>
+<p>Worked example 1: the sensor flag review workflow. Programme B’s quarter covers 1,260 daily rows across 14 boreholes. Flags split into 1,148 pass (91.1 percent), 83 review (6.6 percent) and 29 fail (2.3 percent), so 112 rows, or 8.9 percent, need human attention. The duty officer works through them weekly: for each review row, inspect the raw yield and downtime pattern; for each fail row, schedule a field check. BH04’s 11 review days, 12.2 percent of its quarter, prompt a sensor inspection rather than a silent average. The dashboard publishes mean downtime of 1.39 hours and mean yield of 10,694 litres per day alongside flag coverage, so readers know how much of the picture was machine-verified. Reviewing during the quarter, not at deadline, is what makes the 15-day turnaround feasible.</p>
+<p>Worked example 2: a form specification for borehole visits. The form opens with borehole_id chosen from the controlled list of 14, then a functionality question. If the pump is not functional, skip logic reveals downtime_hours with a constraint of 0 to 24, and yield_litres carries a constraint of 0 or more. GPS is captured once at the borehole, not per household nearby. A photo of the pump is optional and only taken where consent has been given. Records queue offline and sync at the office connection each evening; the team leader reconciles queue counts at handover and logs any paper fallback for transcription. Every rule traces to a field in the wash_sensors data dictionary or a c10 protection requirement.</p>
+<h2 id="5-diagram">5. Diagram</h2>
+<p><img alt="Accessible conceptual diagram for Digital Data Collection. The visual summarises the chapter framework; editable Mermaid source is in curriculum/mastery/diagrams/c09.mmd." src="diagrams/c09.svg" /></p>
+<pre><code class="language-mermaid">flowchart LR
+  N[Information needs] --&gt; T[Tool choice]
+  T --&gt; F[Design form and logic]
+  F --&gt; P[Pilot and revise]
+  P --&gt; R[Train collectors]
+  R --&gt; C[Collect offline queue]
+  C --&gt; S[Sync when connected]
+  S --&gt; Q[Review quality flags]
+  Q --&gt; X[Resolve exceptions]
+  Q --&gt; V[Validate and clean]
+  V --&gt; D[Secure storage]
+  D --&gt; U[Use within deadline]
+  U -. feedback .-&gt; N
+</code></pre>
+<h2 id="6-common-failures">6. Common failures</h2>
+<table>
+<thead>
+<tr>
+<th>Symptom</th>
+<th>Cause</th>
+<th>Fix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Categories typed as free text</td>
+<td>No controlled vocabularies were defined in the form.</td>
+<td>Offer fixed options such as pass, review and fail.</td>
+</tr>
+<tr>
+<td>Impossible values reach reports</td>
+<td>Constraints were skipped to speed up form building.</td>
+<td>Enforce ranges such as downtime 0 to 24 at entry.</td>
+</tr>
+<tr>
+<td>Records vanish in low-connectivity areas</td>
+<td>The form was designed as if connectivity were constant.</td>
+<td>Use offline-first capture, visible sync queues and a paper fallback protocol.</td>
+</tr>
+<tr>
+<td>Sensor flags ignored until the deadline</td>
+<td>No review workflow or owner was assigned.</td>
+<td>Review flags weekly and record a resolution for each exception.</td>
+</tr>
+<tr>
+<td>Every visit geotags people and homes</td>
+<td>Location was collected because it was easy, not needed.</td>
+<td>Capture coordinates once per borehole and justify each media field.</td>
+</tr>
+<tr>
+<td>Two form versions mixed in one dataset</td>
+<td>No version control after pilot fixes.</td>
+<td>Increment versions, record them and interpret records against their version.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="7-lab-brief">7. Lab brief</h2>
+<p>Produce a digital data collection design pack for Programme B borehole monitoring. Include a form specification with identifiers, controlled vocabularies, skip logic and constraints aligned to the wash_sensors fields; a low-connectivity protocol covering offline capture, sync routines and paper fallback; a quality flag review workflow with named roles and resolution records; a pilot and training outline; and a data flow map from device to secure storage. Mark the 15-day dashboard deadline and any invented schedule as a PROVISIONAL simulation assumption.</p>
+<h2 id="8-ethics-and-safeguards">8. Ethics and safeguards</h2>
+<p>All examples and organisations in this course are fictional. Use synthetic data only. Do not place real beneficiary information, identifiable complaints or safeguarding disclosures in routine MEAL trackers or learning exercises. MEAL staff do not investigate safeguarding allegations; follow the authorised survivor-centred referral pathway and restrict access to authorised personnel. Obtain informed consent before capturing media or location data, collect the minimum fields a decision requires, and secure devices with encryption and access controls rather than personal accounts. Do not expose people to retaliation through disaggregation or small-cell reporting. Report denominators alongside percentages and explain missing or flagged data. Do not claim causality beyond the strength of the design and evidence. Treat community knowledge with respect and agree how it may be documented, stored, interpreted and shared.</p>
+<h2 id="9-checkpoint-and-next-step">9. Checkpoint and next step</h2>
+<ul>
+<li>[ ] I can explain the chapter concepts without relying on the acronym alone.</li>
+<li>[ ] I can produce the lab artefact and defend its assumptions.</li>
+<li>[ ] I can identify at least one limitation and explain how it affects a decision.</li>
+<li>[ ] I have checked the source links and recorded any version-sensitive requirements.</li>
+</ul>
+<p><strong>Next:</strong> c10. Complete the lab before moving on.</p>
+            <nav class="mastery-pagination" aria-label="Chapter navigation">
+              <a class="chapter-step" href="c08.html"><span>Previous</span><strong>Qualitative and Participatory Methods</strong></a>
+              <a class="chapter-step chapter-step-next" href="c10.html"><span>Next</span><strong>Data Management, Ethics and Protection</strong></a>
+            </nav>
+          </article>
+          <aside class="mastery-toc" aria-label="On this page">
+            <p>ON THIS PAGE</p>
+            <div class="toc">
+<ul>
+<li><a href="#c09-digital-data-collection">C09: Digital Data Collection</a><ul>
+<li><a href="#1-why-this-matters-mmt-scenario">1. Why this matters (MMT scenario)</a></li>
+<li><a href="#2-definitions">2. Definitions</a></li>
+<li><a href="#3-core-theory">3. Core theory</a><ul>
+<li><a href="#1-the-lifecycle-starts-with-information-needs-not-software">1. The lifecycle starts with information needs, not software</a></li>
+<li><a href="#2-tool-choice-is-a-managed-trade-off">2. Tool choice is a managed trade-off</a></li>
+<li><a href="#3-form-design-skip-logic-constraints-vocabularies-and-identifiers">3. Form design: skip logic, constraints, vocabularies and identifiers</a></li>
+<li><a href="#4-gps-media-and-the-first-line-of-data-protection">4. GPS, media and the first line of data protection</a></li>
+<li><a href="#5-collecting-in-low-connectivity-areas">5. Collecting in low-connectivity areas</a></li>
+<li><a href="#6-sensors-and-the-quality-flag-review-workflow">6. Sensors and the quality flag review workflow</a></li>
+<li><a href="#7-testing-training-and-the-path-to-storage">7. Testing, training and the path to storage</a></li>
+</ul>
+</li>
+<li><a href="#4-worked-examples">4. Worked examples</a></li>
+<li><a href="#5-diagram">5. Diagram</a></li>
+<li><a href="#6-common-failures">6. Common failures</a></li>
+<li><a href="#7-lab-brief">7. Lab brief</a></li>
+<li><a href="#8-ethics-and-safeguards">8. Ethics and safeguards</a></li>
+<li><a href="#9-checkpoint-and-next-step">9. Checkpoint and next step</a></li>
+</ul>
+</li>
+</ul>
+</div>
+
+          </aside>
+        </div>
+      </main>
+      <footer class="mastery-footer"><span>MEAL Mastery is a fictional training simulation.</span><a href="https://github.com/collins-muchiri/humanitarian-meal-bootcamp">Source repository</a></footer>
+    </div>
+  </div>
+</body>
+</html>
