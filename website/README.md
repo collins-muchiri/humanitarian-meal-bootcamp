@@ -32,6 +32,10 @@ The five CSV files in `data/` are static copies of the canonical synthetic datas
 
 The PDM analysis copy is not a gold-standard truth set. Read the canonical DQA notes and log before changing it.
 
+## Decision-first notes
+
+The public course page [Decision-first MEAL notes](decision-first-notes.html) contains 24 MEAL Mastery chapter cards and 20 Project TUMAINI day cards. The canonical Markdown source is `../curriculum/DECISION_FIRST_NOTES.md`. All figures in these examples are synthetic training data.
+
 ## Tests
 
 Run:
