@@ -1,0 +1,348 @@
+{
+  "chapter_id": "c24",
+  "title": "Capstone: Full MEAL System Defence",
+  "pass_mark_percent": 70,
+  "questions": [
+    {
+      "id": "c24-q01",
+      "type": "single",
+      "prompt": "What does the Capstone defence assess?",
+      "options": [
+        {
+          "text": "The whole MEAL system built across the track from c01 to c24, defended as one integrated MMT system.",
+          "correct": true,
+          "why": "The Capstone is a graduation defence of the assembled system, not a test of isolated chapters.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Only the statistical content of c11 and c16.",
+          "correct": false,
+          "why": "Analysis is one layer; the defence also covers governance, accountability, digital systems and learning.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Only the notes of the final chapter.",
+          "correct": false,
+          "why": "The defence integrates the entire track; c24 is the assembly and rehearsal chapter, not the whole syllabus.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "General knowledge of development vocabulary.",
+          "correct": false,
+          "why": "The defence is a performance assessment of a specific system with specific numbers, not a vocabulary test.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c24-q02",
+      "type": "multi",
+      "prompt": "Select every artefact that belongs in the integrated system dossier.",
+      "options": [
+        {
+          "text": "MEAL charter.",
+          "correct": true,
+          "why": "The charter is the governance foundation of the dossier, carrying purpose, users, decision rights and accountability commitments.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Programme A logframe and Theory of Change.",
+          "correct": true,
+          "why": "The results architecture and its causal explanation are core dossier layers that must agree with each other.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "PIRS and field protocols.",
+          "correct": true,
+          "why": "The indicator register and the field methods, including the line-point intercept protocol, make results measurable and reproducible.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Unredacted personal data files to prove authenticity.",
+          "correct": false,
+          "why": "Real personal data is forbidden; the defence uses synthetic MMT data with protection boundaries intact.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        }
+      ]
+    },
+    {
+      "id": "c24-q03",
+      "type": "single",
+      "prompt": "Which dataset is the verification source for Outcome 1, monitored plots meeting the recovery threshold?",
+      "options": [
+        {
+          "text": "plots_transects, 96 plots across 2 seasons.",
+          "correct": true,
+          "why": "Outcome 1 is measured on the plot monitoring data at its grain of 96 unique plots x 2 seasons.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "cfm_log, the 340 feedback records.",
+          "correct": false,
+          "why": "cfm_log supports the AAP loop, not ecological outcome measurement.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "wash_sensors, the borehole records.",
+          "correct": false,
+          "why": "wash_sensors supports Programme B's WASH monitoring, not rangeland plots.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "fgd_transcripts, the six discussions.",
+          "correct": false,
+          "why": "Transcripts provide qualitative depth and interpretation, not the Outcome 1 measurement.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c24-q04",
+      "type": "single",
+      "prompt": "In the AAP loop, how must category 5 CFM records be reported?",
+      "options": [
+        {
+          "text": "As referred, never as closed, with the safeguarding boundary stated.",
+          "correct": true,
+          "why": "Category 5 records follow the authorised safeguarding referral pathway; a referral is not a closure.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "As closed once 30 days pass.",
+          "correct": false,
+          "why": "Time does not convert a referral into a closure; status stays referred in the dataset.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "As anonymous statistics only, never reported at all.",
+          "correct": false,
+          "why": "Reporting the referral count, correctly labelled, is part of accountability; hiding it is not required.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "As closed when the complainant stops calling.",
+          "correct": false,
+          "why": "Silence is not closure; the referral pathway and status semantics govern the record.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        }
+      ]
+    },
+    {
+      "id": "c24-q05",
+      "type": "predict-output",
+      "prompt": "The hh_panel DiD estimate is KES 1,510.69 with an HC1 robust standard error of KES 233.02. Which 95 percent confidence interval should you state in the defence?",
+      "options": [
+        {
+          "text": "KES 1,053.97 to KES 1,967.41.",
+          "correct": true,
+          "why": "This is the canonical interval for the estimate, reported throughout the track's analysis chapters.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "KES 1,277.67 to KES 1,743.71, one standard error each side.",
+          "correct": false,
+          "why": "One standard error each side approximates a 68 percent interval, not a 95 percent interval.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "KES 0 to KES 3,021.22.",
+          "correct": false,
+          "why": "This invented range is far wider than the canonical interval and misstates the estimate's precision.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "KES 1,510.69 exactly, with no interval.",
+          "correct": false,
+          "why": "Reporting a point estimate without its interval conceals uncertainty, which the analysis pack forbids.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c24-q06",
+      "type": "predict-output",
+      "prompt": "A plot records bare ground of 17 percent and perennial grass cover of 36 percent. The recovery threshold is bare ground below 20 percent AND perennial grass cover at least 35 percent. Does the plot qualify?",
+      "options": [
+        {
+          "text": "Yes: both conditions are met.",
+          "correct": true,
+          "why": "17 percent is below 20 percent and 36 percent is at least 35 percent, so the conjunctive threshold is satisfied.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "No: bare ground must be below 15 percent.",
+          "correct": false,
+          "why": "The programme convention sets the bare ground condition at below 20 percent, not 15 percent.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "No: grass must exceed 40 percent.",
+          "correct": false,
+          "why": "The grass condition is at least 35 percent, so 36 percent already qualifies.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Cannot be determined without rainfall data.",
+          "correct": false,
+          "why": "The threshold is defined solely by the two vegetation conditions measured through line-point intercept.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c24-q07",
+      "type": "multi",
+      "prompt": "Select every integrity rule you must follow in the defence presentation.",
+      "options": [
+        {
+          "text": "Show the denominator with every percentage.",
+          "correct": true,
+          "why": "Percentages without denominators are a critical failure under the Capstone rubric.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "Mark version-sensitive claims, such as IATI details, UNVERIFIED.",
+          "correct": true,
+          "why": "Version-sensitive standards must be flagged and verified at use time, never asserted from memory.",
+          "source": "https://iatistandard.org/en/"
+        },
+        {
+          "text": "State the limits of the DiD design before interpreting the estimate.",
+          "correct": true,
+          "why": "Causal claims must stay within what the two-round design and parallel-trends assumption support.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "Attribute the FCS gain directly to grazing plans without design support.",
+          "correct": false,
+          "why": "Attribution requires a design that supports it; this overclaim is a listed critical failure.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        }
+      ]
+    },
+    {
+      "id": "c24-q08",
+      "type": "single",
+      "prompt": "What is the grain of the wash_sensors dataset in the digital pack?",
+      "options": [
+        {
+          "text": "1,260 rows, 14 boreholes x 90 days from 1 July 2026, a simulation assumption.",
+          "correct": true,
+          "why": "This matches the dataset design, with the 90-day window labelled as a simulation assumption.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "340 records of community feedback.",
+          "correct": false,
+          "why": "340 is the cfm_log grain, not the sensor data grain.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "400 households over two rounds.",
+          "correct": false,
+          "why": "That describes hh_panel, not wash_sensors.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "120 trainee assessments.",
+          "correct": false,
+          "why": "That describes scouts_assessments, not wash_sensors.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c24-q09",
+      "type": "single",
+      "prompt": "How is the qualitative evidence pack framed in the defence?",
+      "options": [
+        {
+          "text": "Six synthetic transcripts, 3 English and 3 Swahili, with translation and coding steps documented.",
+          "correct": true,
+          "why": "This matches the fgd_transcripts pack and the c12 requirement to document translation and coding.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Six transcripts treated as statistically representative of all households.",
+          "correct": false,
+          "why": "Six discussions cannot support statistical generalisation; the pack states interpretation limits instead.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Only the English transcripts, with the others discarded.",
+          "correct": false,
+          "why": "Discarding the Swahili transcripts biases the evidence and breaks the documented translation workflow.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Quotes edited to fit the presentation narrative.",
+          "correct": false,
+          "why": "Altering quotes breaches the ethical use of qualitative evidence taught in c12.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        }
+      ]
+    },
+    {
+      "id": "c24-q10",
+      "type": "single",
+      "prompt": "What happens immediately after the panellist Q&A stage?",
+      "options": [
+        {
+          "text": "Panellists score the defence against the Capstone rubric using the pass rule of 70 percent overall and no critical failure.",
+          "correct": true,
+          "why": "Scoring follows the seven-criterion rubric, and passing requires both the mark threshold and absence of critical failures.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "The candidate self-awards the final grade.",
+          "correct": false,
+          "why": "The self-assessment informs reflection but does not set the final score.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "All artefacts are destroyed for confidentiality.",
+          "correct": false,
+          "why": "Artefacts remain the auditable record of the defence; they are versioned, not destroyed.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "The defence is repeated until a perfect score is reached.",
+          "correct": false,
+          "why": "There is one defended attempt governed by the pass rule, not unlimited retries.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        }
+      ]
+    },
+    {
+      "id": "c24-q11",
+      "type": "single",
+      "prompt": "Which of the following would be a critical failure in the Capstone?",
+      "options": [
+        {
+          "text": "Counting category 5 referrals as closed complaints in the AAP results.",
+          "correct": true,
+          "why": "This is a listed critical failure because it misstates safeguarding accountability.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Listing unresolved questions honestly.",
+          "correct": false,
+          "why": "Honest unknowns are expected and rewarded; they are the opposite of a critical failure.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Reporting a plot below the threshold as not meeting it.",
+          "correct": false,
+          "why": "Accurate negative reporting follows the threshold definition exactly.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Citing EUR 168,000 as the Programme A MEAL ceiling.",
+          "correct": false,
+          "why": "That is the canonical figure; citing it correctly demonstrates accuracy.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,348 @@
+{
+  "chapter_id": "c15",
+  "title": "Evaluation Fundamentals and Management",
+  "pass_mark_percent": 70,
+  "questions": [
+    {
+      "id": "c15-q01",
+      "type": "single",
+      "prompt": "What best distinguishes an evaluation from routine monitoring?",
+      "options": [
+        {
+          "text": "It assesses an intervention against explicit questions and criteria for a defined purpose, producing judgement rather than only description.",
+          "correct": true,
+          "why": "Evaluation is commissioned work with stated users, criteria and deliberate design; monitoring tracks implementation continuously.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "It uses numbers instead of qualitative data.",
+          "correct": false,
+          "why": "Both evaluation and monitoring can be quantitative or qualitative; the difference lies in purpose, design and judgement.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "It is always carried out by an external consultant.",
+          "correct": false,
+          "why": "Evaluations can be internal, external or participatory; independence is about managing conflicts of interest, not about the contract type alone.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "It happens only after a programme ends.",
+          "correct": false,
+          "why": "Mid-term, formative and real-time evaluations occur during implementation; timing follows the purpose.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        }
+      ]
+    },
+    {
+      "id": "c15-q02",
+      "type": "single",
+      "prompt": "Which element should come first in a usable terms of reference?",
+      "options": [
+        {
+          "text": "The purpose, naming who commissioned the evaluation, who will use it and which decisions it informs.",
+          "correct": true,
+          "why": "Users and uses anchor everything else; methods and scope follow from the decisions the evaluation must serve.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "The consultant payment schedule.",
+          "correct": false,
+          "why": "Payment logistics belong in the budget and contracting section; starting there hides the missing purpose and decision analysis.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "The full list of field sites.",
+          "correct": false,
+          "why": "Scope matters, but scope only makes sense once the purpose and questions are fixed.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        },
+        {
+          "text": "The evaluator's preferred methods.",
+          "correct": false,
+          "why": "Methods are proposed by evaluators against the ToR and confirmed at inception, not written before the purpose exists.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        }
+      ]
+    },
+    {
+      "id": "c15-q03",
+      "type": "multi",
+      "prompt": "Select every element that belongs in the Programme A evaluation ToR.",
+      "options": [
+        {
+          "text": "Evaluation questions grouped under the six DAC criteria.",
+          "correct": true,
+          "why": "Questions organised by recognised criteria make judgement traceable and defensible.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        },
+        {
+          "text": "Ethics and safeguarding requirements, including the referral boundary that evaluation staff do not investigate allegations.",
+          "correct": true,
+          "why": "Silent ethics requirements produce fieldwork that risks harm; the ToR is the place to fix them.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Deliverables with dates, including an inception report before fieldwork.",
+          "correct": true,
+          "why": "Deliverables and gates are the manager's levers for quality before and during the work.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "Instructions to adjust the logframe targets if findings look weak.",
+          "correct": false,
+          "why": "Moving targets after seeing evidence undermines credibility and independence; adaptation happens through the management response, not the ToR.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        }
+      ]
+    },
+    {
+      "id": "c15-q04",
+      "type": "single",
+      "prompt": "Which three norms does the UNEG Norms and Standards reference in the chapter as a working system for evaluation quality?",
+      "options": [
+        {
+          "text": "Utility, credibility and independence.",
+          "correct": true,
+          "why": "The chapter frames these three as interdependent: designed for users, professionally defensible, and protected from interference. The current UNEG version contains additional norms and standards, so verify current version at use time.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "Speed, cost and brevity.",
+          "correct": false,
+          "why": "These are management pressures, not evaluation norms; optimising for them produces fast, cheap reports nobody trusts.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "Sampling, coding and triangulation.",
+          "correct": false,
+          "why": "These are method techniques inside a design; the norms govern how the whole evaluation is commissioned, governed and used.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "Ownership, alignment and harmonisation.",
+          "correct": false,
+          "why": "These come from the aid-effectiveness agenda, not from evaluation norms; they shape context, not evaluation quality tests.",
+          "source": "https://www.oecd.org/dac/effectiveness/45827300.pdf"
+        }
+      ]
+    },
+    {
+      "id": "c15-q05",
+      "type": "single",
+      "prompt": "An evaluator asks whether MMT's grazing-plan work fits with county rangeland policies and other organisations' water and livestock projects in the same conservancies. Which DAC criterion is being exercised?",
+      "options": [
+        {
+          "text": "Coherence.",
+          "correct": true,
+          "why": "Coherence asks how well the intervention fits and interacts with other interventions and policies, avoiding duplication or contradiction; the chapter describes it in plain language this way.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        },
+        {
+          "text": "Effectiveness.",
+          "correct": false,
+          "why": "Effectiveness is about whether objectives are achieved, not about fit with the surrounding policy and programme landscape.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        },
+        {
+          "text": "Sustainability.",
+          "correct": false,
+          "why": "Sustainability concerns whether benefits continue after the intervention ends; fit with other actors is a different question.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        },
+        {
+          "text": "Impact.",
+          "correct": false,
+          "why": "Impact concerns the difference the intervention makes, including unintended effects; the question here is about contextual fit, not effect.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        }
+      ]
+    },
+    {
+      "id": "c15-q06",
+      "type": "single",
+      "prompt": "The mid-term evaluation asks whether conservancy committees could keep publishing quarterly revenue postings after MMT support ends. Which DAC criterion does this question serve?",
+      "options": [
+        {
+          "text": "Sustainability.",
+          "correct": true,
+          "why": "Sustainability asks whether benefits are likely to continue after the intervention ends; Output 2.1 (8 conservancies publishing quarterly revenue postings) is the relevant evidence base.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        },
+        {
+          "text": "Efficiency.",
+          "correct": false,
+          "why": "Efficiency compares resources to results; the question here is about durability of the practice, not conversion of inputs.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        },
+        {
+          "text": "Relevance.",
+          "correct": false,
+          "why": "Relevance asks whether the intervention responds to needs and priorities; continuation of a practice after exit is a sustainability question.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        },
+        {
+          "text": "Coherence.",
+          "correct": false,
+          "why": "Coherence concerns fit with other interventions and policies; the question is about institutional durability, not fit.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        }
+      ]
+    },
+    {
+      "id": "c15-q07",
+      "type": "predict-output",
+      "prompt": "MMT's Programme A grant is EUR 2.4 million with a MEAL budget ceiling of 7 percent. Predict the ceiling in euros.",
+      "options": [
+        {
+          "text": "EUR 168,000.",
+          "correct": true,
+          "why": "7 percent of EUR 2,400,000 is EUR 168,000; this is the canonical MMT MEAL ceiling that all evaluation costs must fit alongside routine monitoring.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "EUR 144,000.",
+          "correct": false,
+          "why": "EUR 144,000 would be 6 percent of the grant; the canonical MMT ceiling is 7 percent.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "EUR 240,000.",
+          "correct": false,
+          "why": "EUR 240,000 would be 10 percent of the grant; that exceeds the stated ceiling and would breach the 7 percent rule.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "EUR 70,000.",
+          "correct": false,
+          "why": "This figure confuses the ceiling with a single evaluation line item; the ceiling covers the whole MEAL function for the grant.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c15-q08",
+      "type": "single",
+      "prompt": "A bidding firm previously designed Programme A's grazing-plan package and wants to evaluate it. What should the evaluation manager do?",
+      "options": [
+        {
+          "text": "Treat this as a conflict of interest, require declarations and assess whether independence can be protected before considering the bid.",
+          "correct": true,
+          "why": "Judging your own design undermines independence and credibility; the chapter requires declarations and action on them at procurement.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "Award the contract because institutional knowledge saves money.",
+          "correct": false,
+          "why": "Efficiency gains do not neutralise a conflict of interest; the evaluator would assess their own work, which damages credibility.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "Reject the bid and remove any record of the decision.",
+          "correct": false,
+          "why": "The decision itself should be transparent and documented; hiding it weakens the audit trail that the two donor audits will examine.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Let the firm evaluate but tell it to be neutral.",
+          "correct": false,
+          "why": "Asking for neutrality does not remove the structural conflict; safeguards are procedural, not rhetorical.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        }
+      ]
+    },
+    {
+      "id": "c15-q09",
+      "type": "single",
+      "prompt": "The mid-term evaluation finds that member-reported transparency rose from 34 percent to 52 percent against a 75 percent end target. What does a strong management response contain?",
+      "options": [
+        {
+          "text": "Accepted and rejected points with reasons, named owners, deadlines and a tracker for completion.",
+          "correct": true,
+          "why": "A management response is the commissioning organisation's documented answer with owners, timelines and tracked completion; without it the report lands and nothing changes.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "A short note thanking the evaluators.",
+          "correct": false,
+          "why": "Courtesy is not a response; without owners and dates the findings drift with no accountability for follow-up.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "A revised end target of 52 percent justified by the finding.",
+          "correct": false,
+          "why": "Resetting targets after results are known treats the measure as the goal; the gap calls for diagnosis of the governance pathway instead.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "A confidential annex filed where no staff can read it.",
+          "correct": false,
+          "why": "Locking the response away prevents the teams who must act from using it and removes internal accountability.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        }
+      ]
+    },
+    {
+      "id": "c15-q10",
+      "type": "multi",
+      "prompt": "Select every practice that protects the credibility of the MMT mid-term evaluation.",
+      "options": [
+        {
+          "text": "Holding the evaluator to an inception report that fixes methods before fieldwork.",
+          "correct": true,
+          "why": "Inception discipline forces method choices into the open when changes are still cheap and visible.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "Including conservancy committee members, including women, in the reference group.",
+          "correct": true,
+          "why": "A reference group with affected stakeholders improves access, interpretation and trust, especially where female representation is low.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Checking that every conclusion in the draft traces to a finding and an evidence source.",
+          "correct": true,
+          "why": "Traceability from findings to conclusions to recommendations is the quality gate the manager runs before acceptance.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "Changing evaluation questions after fieldwork once the data's direction is known.",
+          "correct": false,
+          "why": "Shifting questions post hoc invites selective reporting and destroys the audit trail on which credibility rests.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        }
+      ]
+    },
+    {
+      "id": "c15-q11",
+      "type": "predict-output",
+      "prompt": "At mid-term, the Outcome 2 survey shows members reporting transparent conservancy revenue distribution has moved from the 34 percent baseline to 52 percent, against the 75 percent end target. Which DAC criterion does this evidence primarily inform?",
+      "options": [
+        {
+          "text": "Effectiveness.",
+          "correct": true,
+          "why": "Effectiveness asks whether objectives are being achieved and to what degree; progress on the Outcome 2 indicator against its target is the canonical effectiveness evidence at mid-term.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        },
+        {
+          "text": "Efficiency.",
+          "correct": false,
+          "why": "Efficiency needs the resources spent to produce the result; a percentage movement alone says nothing about the cost side.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        },
+        {
+          "text": "Impact.",
+          "correct": false,
+          "why": "Impact concerns higher-level and unintended differences; a monitored outcome moving toward target is effectiveness evidence and makes no causal claim by itself.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        },
+        {
+          "text": "Relevance.",
+          "correct": false,
+          "why": "Relevance asks whether objectives respond to needs and priorities; the movement described concerns achievement, not responsiveness.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        }
+      ]
+    }
+  ]
+}

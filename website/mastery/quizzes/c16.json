@@ -1,0 +1,348 @@
+{
+  "chapter_id": "c16",
+  "title": "Impact Evaluation and Causal Inference",
+  "pass_mark_percent": 70,
+  "questions": [
+    {
+      "id": "c16-q01",
+      "type": "single",
+      "prompt": "What is the counterfactual in an impact evaluation?",
+      "options": [
+        {
+          "text": "The unobserved outcome treated units would have shown had they not received the treatment.",
+          "correct": true,
+          "why": "Every causal estimate is an attempt to approximate this missing comparison; designs differ in how they build the stand-in.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        },
+        {
+          "text": "The outcome of the comparison group after the intervention, used without assumptions.",
+          "correct": false,
+          "why": "Comparison-group outcomes are a stand-in for the counterfactual, not the counterfactual itself, and using them requires assumptions such as comparability.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        },
+        {
+          "text": "The baseline level of the treated group before the programme started.",
+          "correct": false,
+          "why": "The treated group's own past is a before-after benchmark, not a counterfactual; it mixes background change with programme effect.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        },
+        {
+          "text": "A statistical model output that proves causation.",
+          "correct": false,
+          "why": "No model output proves causation on its own; validity comes from the design and its assumptions.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        }
+      ]
+    },
+    {
+      "id": "c16-q02",
+      "type": "single",
+      "prompt": "Why does the chapter reject a before-after comparison as the headline impact claim for Programme A?",
+      "options": [
+        {
+          "text": "Because background growth between rounds is credited to the programme alongside any real effect.",
+          "correct": true,
+          "why": "The treatment group's income change of KES 1,821.19 includes the KES 310.50 movement seen in the comparison group; the before-after design cannot separate them.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        },
+        {
+          "text": "Because before-after designs always produce estimates that are too small.",
+          "correct": false,
+          "why": "Background trends can inflate or deflate the change; the direction of bias is not fixed, which is exactly why the design cannot be trusted.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        },
+        {
+          "text": "Because two data rounds are never enough for any analysis.",
+          "correct": false,
+          "why": "Two rounds are precisely what a difference-in-differences uses; the problem is the before-after logic, not the round count itself.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        },
+        {
+          "text": "Because the donor forbids reporting any change over time.",
+          "correct": false,
+          "why": "Change over time is legitimate monitoring evidence; the rule concerns labelling it a causal programme effect.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        }
+      ]
+    },
+    {
+      "id": "c16-q03",
+      "type": "single",
+      "prompt": "What does the parallel trends assumption claim in the hh_panel design?",
+      "options": [
+        {
+          "text": "Absent the programme, treated and comparison incomes would have followed the same path over time.",
+          "correct": true,
+          "why": "This is the assumption that licenses the DiD estimate of KES 1,510.69; it cannot be verified directly because the treated group's untreated path is unobserved.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        },
+        {
+          "text": "That treated and comparison incomes were identical at baseline.",
+          "correct": false,
+          "why": "DiD does not require equal levels, only parallel paths; the baseline gap of KES 173.44 is exactly what the design adjusts away.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        },
+        {
+          "text": "That income growth in both groups equals zero without treatment.",
+          "correct": false,
+          "why": "The comparison group grew by KES 310.50; parallel trends allows common growth, it only rules out different growth paths.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        },
+        {
+          "text": "That the confidence interval contains the true value with certainty.",
+          "correct": false,
+          "why": "Confidence intervals quantify estimation uncertainty; the parallel trends assumption is a separate identification assumption about the world.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        }
+      ]
+    },
+    {
+      "id": "c16-q04",
+      "type": "multi",
+      "prompt": "Select every internal validity threat the chapter treats as important for the MMT impact question.",
+      "options": [
+        {
+          "text": "Spillover, because grazing plans shift pressure onto comparison areas.",
+          "correct": true,
+          "why": "In a commons system the comparison group can absorb programme effects, typically pushing the DiD estimate toward zero.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        },
+        {
+          "text": "Differential attrition, because mobile households are hard to follow.",
+          "correct": true,
+          "why": "Households most exposed to grazing restrictions are also most mobile; unequal loss between arms distorts the comparison.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        },
+        {
+          "text": "Time-varying confounders such as rainfall or market prices.",
+          "correct": true,
+          "why": "Factors that move incomes differently across sites during the study window threaten the parallel trends logic.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        },
+        {
+          "text": "Small sample size, because a larger sample automatically fixes validity.",
+          "correct": false,
+          "why": "Sample size reduces random error, not bias; a bigger biased sample is still biased.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        }
+      ]
+    },
+    {
+      "id": "c16-q05",
+      "type": "predict-output",
+      "prompt": "From the hh_panel file, the treatment group's income change between rounds is KES 1,821.19 and the comparison group's change is KES 310.50. Predict the difference-in-differences estimate.",
+      "options": [
+        {
+          "text": "KES 1,510.69.",
+          "correct": true,
+          "why": "1,821.19 minus 310.50 equals 1,510.69, the canonical recomputed DiD on income_kes, which removes shared background growth.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        },
+        {
+          "text": "KES 1,821.19.",
+          "correct": false,
+          "why": "That is the raw before-after change, which credits background growth to the programme instead of adjusting for it.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        },
+        {
+          "text": "KES 1,337.25.",
+          "correct": false,
+          "why": "That is the after-only gap between arms, which wrongly deducts the KES 173.44 baseline level difference.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        },
+        {
+          "text": "KES 310.50.",
+          "correct": false,
+          "why": "That is the comparison group's change, the background growth component, not the treatment effect estimate.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        }
+      ]
+    },
+    {
+      "id": "c16-q06",
+      "type": "single",
+      "prompt": "The DiD estimate is KES 1,510.69 with HC1 robust SE KES 233.02 and 95 percent CI KES 1,053.97 to KES 1,967.41. What is the correct reading of the interval?",
+      "options": [
+        {
+          "text": "The data are consistent with effects anywhere from about KES 1,054 to about KES 1,967, all conditional on the design assumptions holding.",
+          "correct": true,
+          "why": "The interval expresses estimation uncertainty around the average effect; every value in it remains conditional on parallel trends and no spillover.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        },
+        {
+          "text": "The true effect is exactly KES 1,510.69 because it sits inside the interval.",
+          "correct": false,
+          "why": "A point estimate is not a guarantee; the interval exists precisely because the estimate carries sampling uncertainty.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        },
+        {
+          "text": "95 percent of households gained between KES 1,053.97 and KES 1,967.41.",
+          "correct": false,
+          "why": "The interval is about the average effect estimate, not the distribution of individual household gains.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        },
+        {
+          "text": "The interval proves the parallel trends assumption is true.",
+          "correct": false,
+          "why": "Statistical uncertainty and identification assumptions are different things; a narrow interval does not validate the assumption.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        }
+      ]
+    },
+    {
+      "id": "c16-q07",
+      "type": "single",
+      "prompt": "Comparison households near a treated conservancy adopt similar seasonal rest because herders redirect grazing pressure toward them. What does the chapter say this does to the DiD estimate?",
+      "options": [
+        {
+          "text": "It contaminates the comparison and typically pushes the estimate toward zero, so a null result may hide a real total effect.",
+          "correct": true,
+          "why": "When the comparison group moves in the same direction as treatment, the measured contrast understates the effect; interpretation must be net of contamination.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        },
+        {
+          "text": "It makes the estimate more precise because more units changed.",
+          "correct": false,
+          "why": "Precision and bias are different; contamination creates bias even if measured change is larger.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        },
+        {
+          "text": "It makes the parallel trends assumption verifiable.",
+          "correct": false,
+          "why": "Spillover violates the spirit of the untreated comparison; it does not create evidence for the assumption.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        },
+        {
+          "text": "It breaks randomisation and therefore invalidates the dataset.",
+          "correct": false,
+          "why": "The hh_panel is not a randomised dataset; the relevant issue is comparability of the comparison group, not the loss of randomisation.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        }
+      ]
+    },
+    {
+      "id": "c16-q08",
+      "type": "single",
+      "prompt": "The programme director wants to announce that the package will raise incomes across all Kenyan rangeland counties. What does the chapter advise?",
+      "options": [
+        {
+          "text": "Write the external validity argument first; without it, restrict the claim to the studied sample, sites and period.",
+          "correct": true,
+          "why": "External validity is an argument about resemblance that must be made, not a default; the estimate covers the studied sample and period.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        },
+        {
+          "text": "Announce it, since one positive DiD estimate generalises automatically.",
+          "correct": false,
+          "why": "A single average effect on one sample does not transfer across different ecologies, institutions and populations without argument.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        },
+        {
+          "text": "Announce it but double the estimate for safety.",
+          "correct": false,
+          "why": "Inflating an estimate is fabrication and would not survive the donor audits MMT faces.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Announce it, replacing the estimate with the confidence interval's upper bound.",
+          "correct": false,
+          "why": "Selecting the most favourable interval value as the headline is selective reporting, not generalisation.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        }
+      ]
+    },
+    {
+      "id": "c16-q09",
+      "type": "single",
+      "prompt": "Which check most strengthens a two-round DiD design when an earlier monitoring round becomes available?",
+      "options": [
+        {
+          "text": "Testing whether treated and comparison incomes moved together in the pre-programme period.",
+          "correct": true,
+          "why": "Pre-trend examination is the chapter's primary plausibility check for parallel trends; with only one pre-period the assumption stays an assumption.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        },
+        {
+          "text": "Increasing the sample size in the endline round only.",
+          "correct": false,
+          "why": "Additional cross-sections do not reveal how the groups trended before the programme; the needed evidence is temporal.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        },
+        {
+          "text": "Removing comparison households whose incomes look unusual.",
+          "correct": false,
+          "why": "Dropping inconvenient comparison units after seeing results is selective pruning that biases the contrast.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "Reporting the estimate to more decimal places.",
+          "correct": false,
+          "why": "Precision of display does not address the identification assumption; KES 1,510.69 is already the canonical recomputed figure.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        }
+      ]
+    },
+    {
+      "id": "c16-q10",
+      "type": "multi",
+      "prompt": "Select every reporting practice the chapter requires for the income finding.",
+      "options": [
+        {
+          "text": "Report the standard error and confidence interval alongside the estimate.",
+          "correct": true,
+          "why": "The estimate KES 1,510.69 is meaningless without its uncertainty: SE KES 233.02 and CI KES 1,053.97 to KES 1,967.41.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        },
+        {
+          "text": "State that DiD estimates are only as good as the parallel trends assumption.",
+          "correct": true,
+          "why": "The chapter requires this limitation to be carried into every report, and meant rather than recited.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        },
+        {
+          "text": "Name the population, period and outcome the estimate covers.",
+          "correct": true,
+          "why": "The estimate is an average for the studied sample and period; scope statements prevent silent generalisation.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "Use the word proved when the estimate is statistically significant.",
+          "correct": false,
+          "why": "Significance does not convert an assumption-dependent estimate into proof; the claim must match the design.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        }
+      ]
+    },
+    {
+      "id": "c16-q11",
+      "type": "predict-output",
+      "prompt": "A colleague reports the treatment group's before-after income change of KES 1,821.19 as the programme effect. The DiD estimate is KES 1,510.69. Predict how much of the before-after change is attributable to background growth shared with the comparison group.",
+      "options": [
+        {
+          "text": "KES 310.50.",
+          "correct": true,
+          "why": "The comparison group's change of KES 310.50 is the shared background growth; subtracting it from 1,821.19 yields the design-adjusted 1,510.69.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        },
+        {
+          "text": "KES 233.02.",
+          "correct": false,
+          "why": "That figure is the HC1 robust standard error, an uncertainty measure, not a component of the before-after change.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        },
+        {
+          "text": "KES 173.44.",
+          "correct": false,
+          "why": "That figure is the baseline level gap between arms, which the after-only comparison mishandles; it is not the shared growth component.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        },
+        {
+          "text": "KES 1,967.41.",
+          "correct": false,
+          "why": "That figure is the upper bound of the 95 percent confidence interval, not a decomposition component of the change.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        }
+      ]
+    }
+  ]
+}

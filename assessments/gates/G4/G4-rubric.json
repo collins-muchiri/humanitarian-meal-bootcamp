@@ -1,0 +1,38 @@
+{
+  "gate": "G4",
+  "title": "Evaluator Gate",
+  "pass_mark_percent": 70,
+  "critical_failures": [
+    "causal_claim_exceeds_design",
+    "invented_dac_definitions",
+    "no_independence_or_coi_safeguard",
+    "vfm_cost_only_judgement",
+    "unlabelled_financial_assumptions"
+  ],
+  "criteria": [
+    {
+      "name": "ToR quality and evaluation management",
+      "weight": 20
+    },
+    {
+      "name": "Design-claim fit and assumption honesty",
+      "weight": 25
+    },
+    {
+      "name": "Theory-based and participatory rigour",
+      "weight": 20
+    },
+    {
+      "name": "Value for money analysis quality",
+      "weight": 20
+    },
+    {
+      "name": "Ethics, independence and equity",
+      "weight": 10
+    },
+    {
+      "name": "Communication and auditability",
+      "weight": 5
+    }
+  ]
+}

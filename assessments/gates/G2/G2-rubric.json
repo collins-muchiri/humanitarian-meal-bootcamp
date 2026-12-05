@@ -1,0 +1,40 @@
+{
+  "gate": "G2",
+  "title": "Practitioner Core Gate",
+  "pass_mark_percent": 70,
+  "critical_failures": [
+    "activity_as_outcome",
+    "percentage_without_denominator",
+    "budget_over_ceiling",
+    "unjustified_nonprobability_sample",
+    "consent_missing_for_collection",
+    "meal_investigates_safeguarding",
+    "category5_marked_closed"
+  ],
+  "criteria": [
+    {
+      "name": "Indicator registration quality",
+      "weight": 20
+    },
+    {
+      "name": "MEAL plan and budget coherence",
+      "weight": 20
+    },
+    {
+      "name": "Sampling rigour",
+      "weight": 20
+    },
+    {
+      "name": "Qualitative and digital collection quality",
+      "weight": 20
+    },
+    {
+      "name": "Data protection and safeguarding",
+      "weight": 15
+    },
+    {
+      "name": "Communication and auditability",
+      "weight": 5
+    }
+  ]
+}

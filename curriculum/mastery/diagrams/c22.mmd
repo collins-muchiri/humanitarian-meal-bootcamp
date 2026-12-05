@@ -1,0 +1,10 @@
+flowchart LR
+  S[Field and sensor data] --> V[Validation and quality flags]
+  V --> R[Review queue]
+  R --> P[Clean analysis store]
+  P --> D[Dashboard and reports]
+  D --> U[Decision forum]
+  U --> F[Feedback and adaptation]
+  F --> S
+  A[Automated alerts] --> R
+  E[Ethics and guardrails] -. constrains .-> A

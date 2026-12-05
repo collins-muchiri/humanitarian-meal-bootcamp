@@ -1,0 +1,38 @@
+{
+  "gate": "G3",
+  "title": "Analyst Gate",
+  "pass_mark_percent": 70,
+  "critical_failures": [
+    "causal_overclaim",
+    "estimate_without_uncertainty",
+    "misleading_axis_or_denominator",
+    "unmanaged_exceptions",
+    "unethical_quote_use"
+  ],
+  "criteria": [
+    {
+      "name": "Analysis pack integrity",
+      "weight": 25
+    },
+    {
+      "name": "Interpretation and causal discipline",
+      "weight": 20
+    },
+    {
+      "name": "Qualitative rigour and ethics",
+      "weight": 15
+    },
+    {
+      "name": "Monitoring QA and exception management",
+      "weight": 15
+    },
+    {
+      "name": "Visualisation honesty and audience fit",
+      "weight": 15
+    },
+    {
+      "name": "Communication and auditability",
+      "weight": 10
+    }
+  ]
+}

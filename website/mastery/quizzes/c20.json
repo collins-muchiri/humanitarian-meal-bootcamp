@@ -1,0 +1,348 @@
+{
+  "chapter_id": "c20",
+  "title": "Learning and Adaptive Management",
+  "pass_mark_percent": 70,
+  "questions": [
+    {
+      "id": "c20-q01",
+      "type": "single",
+      "prompt": "Which statement best describes learning in a MEAL system?",
+      "options": [
+        {
+          "text": "A deliberate process of interpreting evidence and experience, then changing a decision, practice, assumption or design.",
+          "correct": true,
+          "why": "This is the working definition the course has used since c01, and it makes a changed decision the test of learning.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "A lessons-learned annex attached to the donor report.",
+          "correct": false,
+          "why": "An annex is a document; unless it changed something and the change is traceable, the chapter counts it as writing rather than learning.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "A workshop where staff share opinions about the programme.",
+          "correct": false,
+          "why": "Opinion exchange without evidence, decision and owner produces no accountable change and often no record at all.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "The annual audit of financial statements.",
+          "correct": false,
+          "why": "Audit is an accountability control over finances; it neither interprets programme evidence nor adapts practice.",
+          "source": "https://www.oecd.org/dac/effectiveness/45827300.pdf"
+        }
+      ]
+    },
+    {
+      "id": "c20-q02",
+      "type": "single",
+      "prompt": "What must every decision-log entry contain under the chapter standard?",
+      "options": [
+        {
+          "text": "Date, evidence reviewed, options considered, decision, owner, due date and follow-up check.",
+          "correct": true,
+          "why": "These fields let any stakeholder trace which evidence produced which change, which is what makes the log the spine of adaptation.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "The date and the names of meeting attendees.",
+          "correct": false,
+          "why": "Attendance proves people met, not that evidence was used or that anyone is accountable for implementation.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "A revised target for every indicator in the logframe.",
+          "correct": false,
+          "why": "Target changes require documented amendment and donor agreement; they are not a routine field of every log entry.",
+          "source": "https://www.oecd.org/dac/effectiveness/45827300.pdf"
+        },
+        {
+          "text": "A narrative paragraph describing the meeting atmosphere.",
+          "correct": false,
+          "why": "Atmosphere is not traceable evidence, and the chapter requires corrections to be appended, not impressions recorded.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        }
+      ]
+    },
+    {
+      "id": "c20-q03",
+      "type": "single",
+      "prompt": "Programme A's Outcome 1 target is 55 percent of monitored plots meeting the recovery threshold by 2029. Progress is slow and a manager proposes lowering it to 40 percent in the spreadsheet. What does the chapter require?",
+      "options": [
+        {
+          "text": "A documented amendment with justification, evidence, ToC implications and donor agreement, recorded outside the routine log.",
+          "correct": true,
+          "why": "Committed targets change only through transparent governance, never through a quiet spreadsheet edit.",
+          "source": "https://www.oecd.org/dac/effectiveness/45827300.pdf"
+        },
+        {
+          "text": "Nothing; managers own the targets and may adjust them when morale needs it.",
+          "correct": false,
+          "why": "This is target tampering, which destroys horizontal logic and invites the Goodhart gaming risks covered in c05.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Keep two versions and report whichever is more flattering.",
+          "correct": false,
+          "why": "Selective reporting is falsification and would be surfaced by the two donor audits due organisation-wide.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Recode plots that narrowly miss the threshold so they count as meeting it.",
+          "correct": false,
+          "why": "Changing indicator definitions or data to hit a number corrupts the measurement system instead of adapting the programme.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c20-q04",
+      "type": "single",
+      "prompt": "Which cadence correctly anchors a pause-and-reflect cycle for Programme B under the simulation assumptions?",
+      "options": [
+        {
+          "text": "A quarterly evidence review aligned to the dashboard due within 15 calendar days of quarter-end.",
+          "correct": true,
+          "why": "The chapter attaches reflection to existing grant rhythms, and this dashboard cycle is Programme B's anchor, labelled a PROVISIONAL simulation assumption.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "A weekly review tied to the payroll cycle.",
+          "correct": false,
+          "why": "Payroll has no evidential rhythm, and a ritual this frequent would decay into a tick-box meeting.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "A six-month review on 30 June and 31 December.",
+          "correct": false,
+          "why": "Those dates belong to Programme C's progress reports, not Programme B's quarterly dashboard cycle.",
+          "source": "https://www.oecd.org/dac/effectiveness/45827300.pdf"
+        },
+        {
+          "text": "A single annual review after the external evaluation.",
+          "correct": false,
+          "why": "One annual moment cannot support adaptation for a quarterly dashboard, and evaluation alone is not a substitute for routine reflection.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        }
+      ]
+    },
+    {
+      "id": "c20-q05",
+      "type": "multi",
+      "prompt": "Select every feature of a useful after-action review.",
+      "options": [
+        {
+          "text": "It compares intended with actual results soon after the event.",
+          "correct": true,
+          "why": "Proximity to the event keeps memories fresh and makes the intended-versus-actual comparison honest.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "It produces decision-log entries with owners and dates.",
+          "correct": true,
+          "why": "Without entries, an AAR is conversation; the chapter requires each AAR to leave accountable commitments behind.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "It is blame-free so staff can describe what really happened.",
+          "correct": true,
+          "why": "Psychological safety is the precondition for honest analysis; blame converts the AAR into a disciplinary exercise.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "It ranks individual staff performance for HR purposes.",
+          "correct": false,
+          "why": "Mixing HR scoring into the review destroys the safety that produces candour and corrupts the learning record.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c20-q06",
+      "type": "multi",
+      "prompt": "Which of the following are adaptation triggers as the chapter defines them?",
+      "options": [
+        {
+          "text": "A pre-agreed condition, such as fewer than 4 enforced grazing plans by end of season 2, that opens an options review.",
+          "correct": true,
+          "why": "The trigger is agreed in advance, tied to named evidence and connected to a forum, which is exactly the definition.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "A pattern in feedback or monitoring data that contradicts a Theory of Change assumption.",
+          "correct": true,
+          "why": "Contradicted assumptions are the classic trigger: the causal explanation needs re-examination before delivery continues unchanged.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "A context change, such as a drought or a policy shift, that alters feasibility.",
+          "correct": true,
+          "why": "External context conditions are legitimate triggers because they change what is possible regardless of programme performance.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Any month in which the team misses an output target.",
+          "correct": false,
+          "why": "Not every variance is a trigger; without pre-agreement, routine misses would fire endless reviews and invite gaming of the measure.",
+          "source": "https://www.oecd.org/dac/effectiveness/45827300.pdf"
+        }
+      ]
+    },
+    {
+      "id": "c20-q07",
+      "type": "single",
+      "prompt": "What distinguishes an adaptation trigger from a staff task in the plan?",
+      "options": [
+        {
+          "text": "A trigger is an evidence or context condition with a named response; a task is an action under programme control.",
+          "correct": true,
+          "why": "This is the chapter's distinction: triggers fire from evidence or outside events, while tasks are simply scheduled work.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Triggers belong in the logframe; tasks belong in the budget.",
+          "correct": false,
+          "why": "The distinction is about control and pre-agreement, not about which document holds the line.",
+          "source": "https://www.oecd.org/dac/effectiveness/45827300.pdf"
+        },
+        {
+          "text": "Triggers are always quantitative; tasks are always qualitative.",
+          "correct": false,
+          "why": "Triggers can be contextual or qualitative, and many tasks carry numeric targets, so this split does not hold.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "There is no difference; both are workplan lines.",
+          "correct": false,
+          "why": "Collapsing the difference is how management tasks creep into assumption registers, an error c04 warned against.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        }
+      ]
+    },
+    {
+      "id": "c20-q08",
+      "type": "single",
+      "prompt": "Why do culture and incentives decide whether MMT evidence changes practice?",
+      "options": [
+        {
+          "text": "Staff surface bad news and act on it only when leadership treats evidence as a management duty and failure as information.",
+          "correct": true,
+          "why": "The chapter argues that blame-free reviews, protected messengers and rewards for accurate diagnosis are the operating conditions for learning.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Dashboards automatically change behaviour once they are published.",
+          "correct": false,
+          "why": "Publication without a forum, owner and decision is exactly the unused-dashboard failure the course warns about.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Donor audits force organisations to learn.",
+          "correct": false,
+          "why": "Audits create pressure to document, and under fear they often produce curated success rather than honest adaptation.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "The MEAL team owns all programme decisions.",
+          "correct": false,
+          "why": "Decision rights sit with programme management; a MEAL team that owns decisions would break the role boundaries taught in c01.",
+          "source": "https://www.oecd.org/dac/effectiveness/45827300.pdf"
+        }
+      ]
+    },
+    {
+      "id": "c20-q09",
+      "type": "single",
+      "prompt": "A learning product states: 'Communities support seasonal rest.' Why is this below the chapter standard?",
+      "options": [
+        {
+          "text": "It is unbounded; a learning claim must specify who, where, what evidence supports it and what would change it.",
+          "correct": true,
+          "why": "This mirrors the c04 rule that vague propositions cannot be tested, and learning questions must be bounded to be answered.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "It should have been written by the donor.",
+          "correct": false,
+          "why": "Donor authorship is not the issue; the problem is that the claim carries no evidence, scope or falsification condition.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "It is too short to store in the decision log.",
+          "correct": false,
+          "why": "Length is not the standard; a short claim with evidence, scope and a named decision would be acceptable.",
+          "source": "https://www.oecd.org/dac/effectiveness/45827300.pdf"
+        },
+        {
+          "text": "It is an outcome statement and must be expressed as a percentage.",
+          "correct": false,
+          "why": "Not every learning product is an indicator; the flaw here is vagueness, not the absence of a metric.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c20-q10",
+      "type": "single",
+      "prompt": "In the AAR for a failed county negotiation over grazing-plan enforcement, what should the facilitator do first?",
+      "options": [
+        {
+          "text": "Set blame-free ground rules and structure the session around intended versus actual outcomes and their causes.",
+          "correct": true,
+          "why": "Safety first, then the intended-versus-actual discipline; this ordering is what makes the AAR produce usable entries.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Ask who leaked information to the county.",
+          "correct": false,
+          "why": "Opening with suspicion destroys psychological safety and turns a learning review into an interrogation.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Assign responsibility to the most junior field officer present.",
+          "correct": false,
+          "why": "Pre-assigned blame contradicts the ground rules and guarantees the real causes stay unspoken.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Write the minutes as a disciplinary record for HR.",
+          "correct": false,
+          "why": "A disciplinary framing suppresses disclosure and violates the rule that learning records never become personnel files.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c20-q11",
+      "type": "predict-output",
+      "prompt": "Programme A's Output 1.1 target is 8 conservancies with approved and enforced seasonal grazing plans, from a baseline of 0. At mid-year review, 3 conservancies qualify as approved and enforced, and 2 more have approved plans that are not enforced. The pre-agreed trigger states that fewer than 4 enforced plans at end of season 2 opens an options review. Compute the correct status and trigger position for the decision log.",
+      "options": [
+        {
+          "text": "3 of 8 enforced plans, one below the trigger line of 4 and five below the target, with the review armed only if season 2 ends below 4.",
+          "correct": true,
+          "why": "Approved-but-unenforced plans do not count for Output 1.1, so the status is 3 and the trigger has not yet fired.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "5 of 8 enforced plans, counting the two approved-but-unenforced conservancies as compliant.",
+          "correct": false,
+          "why": "Output 1.1 requires approved AND enforced; counting the two unenforced plans inflates the result by two conservancies.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "8 of 8 on track, because all plans are drafted or approved somewhere.",
+          "correct": false,
+          "why": "Drafting and approval are process steps; the output measures enforced plans, so this claim overstates progress by five conservancies.",
+          "source": "https://www.oecd.org/dac/effectiveness/45827300.pdf"
+        },
+        {
+          "text": "0 percent progress, because the target of 8 has not been reached.",
+          "correct": false,
+          "why": "The baseline is 0 and 3 conservancies now qualify, so progress exists; declaring none erases real, verifiable movement.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102b2a">
+  <meta name="description" content="MEAL Mastery chapter c10: Data Management, Ethics and Protection.">
+  <title>Data Management, Ethics and Protection | MEAL Mastery</title>
+  <link rel="stylesheet" href="../assets/mastery.css">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+</head>
+<body class="mastery-page">
+  <a class="mastery-skip" href="#mastery-main">Skip to chapter content</a>
+  <div class="mastery-shell">
+    <aside class="mastery-sidebar" aria-label="MEAL Mastery chapter navigation">
+      <a class="mastery-brand" href="index.html">
+        <span class="mastery-brand-mark" aria-hidden="true">M</span>
+        <span><strong>MEAL Mastery</strong><small>From Basics to Masters</small></span>
+      </a>
+      <p class="mastery-side-label">CHAPTERS</p>
+      <nav class="mastery-chapter-nav" aria-label="All chapters">
+        <a class="mastery-sidebar-link" href="c01.html"><span>C01</span><span>What MEAL Is and Why It Exists</span></a>
+<a class="mastery-sidebar-link" href="c02.html"><span>C02</span><span>Programme Cycle and Aid Ecosystem</span></a>
+<a class="mastery-sidebar-link" href="c03.html"><span>C03</span><span>Results Chains and Logframes</span></a>
+<a class="mastery-sidebar-link" href="c04.html"><span>C04</span><span>Theory of Change</span></a>
+<a class="mastery-sidebar-link" href="c05.html"><span>C05</span><span>Indicators</span></a>
+<a class="mastery-sidebar-link" href="c06.html"><span>C06</span><span>Designing the MEAL System</span></a>
+<a class="mastery-sidebar-link" href="c07.html"><span>C07</span><span>Quantitative Methods and Sampling</span></a>
+<a class="mastery-sidebar-link" href="c08.html"><span>C08</span><span>Qualitative and Participatory Methods</span></a>
+<a class="mastery-sidebar-link" href="c09.html"><span>C09</span><span>Digital Data Collection</span></a>
+<a class="mastery-sidebar-link" href="c10.html" aria-current="page"><span>C10</span><span>Data Management, Ethics and Protection</span></a>
+<a class="mastery-sidebar-link" href="c11.html"><span>C11</span><span>Quantitative Analysis</span></a>
+<a class="mastery-sidebar-link" href="c12.html"><span>C12</span><span>Qualitative Analysis</span></a>
+<a class="mastery-sidebar-link" href="c13.html"><span>C13</span><span>Monitoring Operations</span></a>
+<a class="mastery-sidebar-link" href="c14.html"><span>C14</span><span>Visualisation, Reporting and Use</span></a>
+<a class="mastery-sidebar-link" href="c15.html"><span>C15</span><span>Evaluation Fundamentals and Management</span></a>
+<a class="mastery-sidebar-link" href="c16.html"><span>C16</span><span>Impact Evaluation and Causal Inference</span></a>
+<a class="mastery-sidebar-link" href="c17.html"><span>C17</span><span>Theory-Based and Participatory Evaluation</span></a>
+<a class="mastery-sidebar-link" href="c18.html"><span>C18</span><span>Economic Evaluation and Value for Money</span></a>
+<a class="mastery-sidebar-link" href="c19.html"><span>C19</span><span>Accountability to Affected Populations</span></a>
+<a class="mastery-sidebar-link" href="c20.html"><span>C20</span><span>Learning and Adaptive Management</span></a>
+<a class="mastery-sidebar-link" href="c21.html"><span>C21</span><span>Sector Playbooks and Biodiversity MRV</span></a>
+<a class="mastery-sidebar-link" href="c22.html"><span>C22</span><span>Digital and Advanced MEAL</span></a>
+<a class="mastery-sidebar-link" href="c23.html"><span>C23</span><span>MEAL Leadership and the Profession</span></a>
+<a class="mastery-sidebar-link" href="c24.html"><span>C24</span><span>Capstone: Full MEAL System Defence</span></a>
+      </nav>
+      <a class="mastery-return" href="../index.html#overview">Return to two-track hub</a>
+    </aside>
+    <div class="mastery-main-column">
+      <header class="mastery-topbar">
+        <div><span class="mastery-eyebrow">MMT SIMULATION</span><span class="mastery-slash"> / </span><span>Chapter c10</span></div>
+        <a href="index.html">Track overview</a>
+      </header>
+      <main id="mastery-main" class="mastery-content">
+        <div class="mastery-breadcrumb"><a href="index.html">MEAL Mastery</a><span>/</span><span>Chapter c10</span></div>
+        <header class="mastery-chapter-header">
+          <div class="mastery-badges"><span class="mastery-level">L1</span><span class="mastery-hours">10 learning hours</span><span class="mastery-time">10 min read</span></div>
+          <h1>Data Management, Ethics and Protection</h1>
+          <p class="mastery-verified">Source verification date recorded in chapter metadata: 2026-12-05</p>
+          <a class="mastery-download" href="source/c10.md" download>Download Markdown source</a>
+        </header>
+        <div class="mastery-reading-layout">
+          <article class="mastery-article">
+            <h1 id="c10-data-management-ethics-and-protection">C10: Data Management, Ethics and Protection</h1>
+<h2 id="1-why-this-matters-mmt-scenario">1. Why this matters (MMT scenario)</h2>
+<p>MMT now runs digital forms and sensor feeds from c09, focus group recordings from c08, a household panel, and a complaint and feedback mechanism whose log holds 340 records across five categories. Two donor audits are due organisation-wide, so every file must be findable, traceable and access-controlled. More is at stake than tidiness. The synthetic cfm_log dataset models a protection boundary: category 5, the sensitive category, contains 42 records, every one of them with status referred and no closed date, and their narratives are withheld from the file entirely. A colleague who reports a 61.2 percent closure rate has quietly reclassified 42 safeguarding referrals as unresolved backlog; a referral is not a closure. Kenya’s Data Protection Act 2019 and the EU General Data Protection Regulation apply to organisations like MMT, but this course has not verified their exact provisions: every specific legal claim in this chapter is marked UNVERIFIED and must be checked against current law at use time. This chapter teaches the data lifecycle, consent, minimisation, secure storage, retention, the category 5 referral protocol and breach response as one operating system.</p>
+<h2 id="2-definitions">2. Definitions</h2>
+<ul>
+<li><strong>Data lifecycle:</strong> The managed stages of a collection: plan, collect, process, store, use and share, archive, and delete or destroy.</li>
+<li><strong>Data management plan:</strong> A document that records what data exists, why it is collected, where it is stored, who may access it, how it is protected and when it is deleted.</li>
+<li><strong>Informed consent:</strong> A voluntary, specific and understandable agreement to collect and use data for stated purposes, renewable when purposes change.</li>
+<li><strong>Data minimisation:</strong> Collecting and keeping only the fields a defined decision requires, nothing more.</li>
+<li><strong>Personal data:</strong> Any information that relates to an identifiable person, directly or in combination with other information.</li>
+<li><strong>Sensitive data:</strong> Categories of personal data needing stricter handling because misuse can cause harm, such as safeguarding disclosures.</li>
+<li><strong>Pseudonymisation:</strong> Replacing identifying details with codes while a key still exists, so re-identification remains possible.</li>
+<li><strong>Anonymisation:</strong> Altering data so individuals can no longer be identified by any reasonably available means; true anonymity is hard to guarantee.</li>
+<li><strong>Access control:</strong> Rules and technology that limit who can read, edit or export each dataset, recorded in an access matrix.</li>
+<li><strong>Retention schedule:</strong> An agreed period after which each data class is archived or destroyed, set before collection begins.</li>
+<li><strong>Data breach:</strong> Any event that exposes personal data to unauthorised access, loss, alteration or disclosure.</li>
+<li><strong>Referral:</strong> The documented handover of a case to the authorised, survivor-centred response pathway; in cfm_log, a distinct status that is never counted as closed.</li>
+</ul>
+<h2 id="3-core-theory">3. Core theory</h2>
+<h3 id="1-the-data-lifecycle-is-a-meal-responsibility">1. The data lifecycle is a MEAL responsibility</h3>
+<p>Every collection MMT runs, from wash_sensors telemetry to FGD transcripts to the complaint log, moves through the same stages: plan what is needed and under what consent, collect the minimum, process and validate, store securely, use and share for stated purposes, archive what has lasting value, and delete on schedule. A data management plan records each stage: purpose, fields, storage location, access rules, retention and deletion. With two donor audits due, the test is simple: can a reviewer find the file, see who touched it and confirm it was lawfully and ethically collected? Unmanaged data is not neutral; it is a liability growing quietly in someone’s downloads folder.</p>
+<h3 id="2-consent-and-lawful-basis">2. Consent and lawful basis</h3>
+<p>Consent is informed, specific and voluntary: people understand what is collected, why, by whom, for how long, and what they may decline. Consent covers a purpose, so a transcript collected for programme learning cannot silently become a public case study without renewed agreement. Kenya’s Data Protection Act 2019 and the EU General Data Protection Regulation (GDPR) both frame obligations around lawful processing of personal data, with concepts such as lawful bases and data subject rights. UNVERIFIED: this course has not verified the exact provisions, thresholds or timelines of either law; verify current law at use time, starting from the Office of the Data Protection Commissioner in Kenya and the consolidated GDPR text. Do not invent clauses, deadlines or citations, and do not treat a training chapter as legal advice.</p>
+<h3 id="3-minimisation-confidentiality-and-de-identification">3. Minimisation, confidentiality and de-identification</h3>
+<p>Collecting less is the cheapest protection. Each field must earn its place against a decision, as c09 practised for GPS and media. Confidentiality then controls who can see what: the cfm_log dataset models this by keeping message_text generic and withholding category 5 narratives entirely, so the analytical file can be used for dashboards without exposing the people behind sensitive cases. De-identification has two levels: pseudonymisation, where codes like P01 stand in for identities but a key exists, and anonymisation, where identification is no longer reasonably possible, which is harder to guarantee than it sounds. Report aggregates carefully: 25 of 340 records, about 7.4 percent, have sex recorded as Not stated, and small-cell cuts can re-identify people even from aggregated tables.</p>
+<h3 id="4-secure-storage-and-access-control">4. Secure storage and access control</h3>
+<p>Secure storage means devices and servers are protected against loss and intrusion: encryption on devices and in transit, backups that are themselves protected, and a register of data assets so nothing lives only on one laptop. Access control assigns rights by role, recorded in an access matrix: an enumerator submits records, a MEAL officer validates them, a duty officer sees flagged sensor rows, and only named authorised roles see sensitive narratives. For audit readiness, the matrix and the register are themselves evidence: reviewers will ask who could export the household panel and why. Access is reviewed periodically and revoked promptly when roles change.</p>
+<h3 id="5-retention-archiving-and-deletion">5. Retention, archiving and deletion</h3>
+<p>A retention schedule is agreed before collection, not negotiated after a breach. Each data class gets a period tied to its purpose and to donor contractual requirements, which must be verified against the signed agreement rather than assumed. At the end of the period, data is archived where it retains value, for example under a documented evaluation, or destroyed with a deletion record noting what was removed, when and by whom. Indefinite retention is not prudence; it is unmanaged risk. The same discipline applies to paper fallbacks from c09 and to recordings governed by the consent terms from c08.</p>
+<h3 id="6-category-5-and-the-safeguarding-referral-boundary">6. Category 5 and the safeguarding referral boundary</h3>
+<p>The cfm_log dataset encodes MMT’s most important boundary. Of 340 records, 42 fall in category 5, the sensitive category. Every one of those 42 has status referred and a blank closed date, and their narratives are withheld from the dataset. The design lesson: a referral is not a closure. MEAL staff who receive a safeguarding disclosure do not investigate, verify, confront or mediate; they pause, follow the authorised survivor-centred referral pathway, hand the case to trained responders and restrict the record to authorised personnel. Counting referred cases as open backlog pressures staff to close cases that must never be closed by MEAL, so dashboards report the referral pipeline separately with its own responsible owner.</p>
+<h3 id="7-breach-response-and-cross-border-transfer">7. Breach response and cross-border transfer</h3>
+<p>When something goes wrong, speed and honesty limit harm. A breach plan names who is told first, who contains the incident, who assesses risk to affected people, who notifies the regulator and affected individuals where the law requires, and how lessons are recorded. Notification timelines and thresholds differ across laws and are UNVERIFIED here: verify current Kenyan and EU requirements at use time. Cross-border transfers deserve the same caution; before data leaves the country, check the current transfer rules rather than assuming a cloud region is safe. Publish data externally, for example under open standards such as IATI, only after minimisation and access review, because transparency and protection must be balanced deliberately.</p>
+<h2 id="4-worked-examples">4. Worked examples</h2>
+<p>Worked example 1: reporting the CFM pipeline honestly. The cfm_log quarter holds 340 records: 208 closed, 57 in progress, 33 open and 42 referred. A naive closure rate of 208 divided by 340, about 61.2 percent, mixes the referral pipeline into the denominator and implies safeguarding cases are stuck. The correct dashboard separates the 298 records in categories 1 to 4, of which 208 are closed, a closure rate of about 69.8 percent, from the 42 category 5 referrals, 12.4 percent of all records, each tracked by the response pathway with its own owner and status. The report states that category 5 narratives are withheld by design and that referral status is never counted as closure.</p>
+<p>Worked example 2: consent to storage for FGD recordings. A Marsabit discussion recorded under c08 consent terms is transferred from the device the same day, pseudonymised into labels such as P01, and stored encrypted in the programme drive. The access matrix grants the original audio to exactly two named roles; transcripts follow the c08 translation protocol; quotations in reports stay anonymised and within the consented purpose. The retention schedule destroys the audio after transcription per the consent terms, a PROVISIONAL simulation assumption whose real period is set in the signed protocol, and keeps pseudonymised transcripts for the agreed analysis period with a deletion record at the end.</p>
+<p>Worked example 3: a breach rehearsal. A staff laptop holding a household panel file of 800 rows for 400 households across 2 rounds, synthetic in training but treated as real, is stolen. The plan runs: report to the data protection lead within hours, contain by revoking access and assessing what was stored, assess harm to data subjects, notify the regulator and affected people where current law requires, with timelines UNVERIFIED and checked at use time, then fix the cause, device encryption becomes mandatory, and record the incident in the breach log for the donor audits.</p>
+<h2 id="5-diagram">5. Diagram</h2>
+<p><img alt="Accessible conceptual diagram for Data Management, Ethics and Protection. The visual summarises the chapter framework; editable Mermaid source is in curriculum/mastery/diagrams/c10.mmd." src="diagrams/c10.svg" /></p>
+<pre><code class="language-mermaid">flowchart LR
+  P[Plan data and consent] --&gt; C[Collect minimum needed]
+  C --&gt; S[Store securely]
+  S --&gt; A[Control access]
+  A --&gt; U[Use and share safely]
+  U --&gt; R[Retain per schedule]
+  R --&gt; D[Delete or archive]
+  S -. breach .-&gt; B[Contain, assess, notify]
+  U -. category 5 .-&gt; F[Refer safely, never investigate]
+  F -. tracked as referred .-&gt; U
+</code></pre>
+<h2 id="6-common-failures">6. Common failures</h2>
+<table>
+<thead>
+<tr>
+<th>Symptom</th>
+<th>Cause</th>
+<th>Fix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Consent buried in a general programme sign-up sheet</td>
+<td>Consent was treated as paperwork, not a purpose-specific agreement.</td>
+<td>Write consent per collection and purpose, with renewal when purposes change.</td>
+</tr>
+<tr>
+<td>Every field collected “just in case”</td>
+<td>No minimisation test against decisions.</td>
+<td>Keep a field only when a named decision or obligation requires it.</td>
+</tr>
+<tr>
+<td>Category 5 cases closed to improve closure rates</td>
+<td>Referral is misread as backlog.</td>
+<td>Report referred cases separately; a referral is not a closure.</td>
+</tr>
+<tr>
+<td>Safeguarding disclosure investigated by MEAL staff</td>
+<td>The referral boundary was never trained.</td>
+<td>Pause, refer through the survivor-centred pathway, restrict the record.</td>
+</tr>
+<tr>
+<td>Files found on personal laptops during audit</td>
+<td>No data register, encryption or access matrix.</td>
+<td>Register assets, encrypt devices and assign role-based access.</td>
+</tr>
+<tr>
+<td>Retention decided years after collection</td>
+<td>No schedule existed at design time.</td>
+<td>Set retention per data class before collection and log deletions.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="7-lab-brief">7. Lab brief</h2>
+<p>Build a data protection protocol pack for MMT. Include a data map across the three grants with fields, purposes and storage locations; consent language for each collection type; an access control matrix; a retention schedule with deletion records; the CFM category 5 handling protocol with the referral boundary; and a breach response plan. Mark every Kenya DPA 2019 and GDPR specific as UNVERIFIED with a note to verify current law at use time.</p>
+<h2 id="8-ethics-and-safeguards">8. Ethics and safeguards</h2>
+<p>All examples and organisations in this course are fictional. Use synthetic data only. Do not place real beneficiary information, identifiable complaints or safeguarding disclosures in routine MEAL trackers or learning exercises. MEAL staff do not investigate safeguarding allegations; follow the authorised, survivor-centred referral pathway and restrict access to authorised personnel. Make participation voluntary and accessible, obtain specific informed consent, and collect the minimum data a decision requires. Do not expose people to retaliation through disaggregation or small-cell reporting. Report denominators alongside percentages and explain missing data. Do not claim causality beyond the strength of the design and evidence, and do not quote unverified legal provisions as fact. Treat community knowledge with respect and agree how it may be documented, stored, interpreted and shared.</p>
+<h2 id="9-checkpoint-and-next-step">9. Checkpoint and next step</h2>
+<ul>
+<li>[ ] I can explain the chapter concepts without relying on the acronym alone.</li>
+<li>[ ] I can produce the lab artefact and defend its assumptions.</li>
+<li>[ ] I can identify at least one limitation and explain how it affects a decision.</li>
+<li>[ ] I have checked the source links and recorded any version-sensitive requirements.</li>
+</ul>
+<p><strong>Next:</strong> G2. Complete the lab before moving on.</p>
+            <nav class="mastery-pagination" aria-label="Chapter navigation">
+              <a class="chapter-step" href="c09.html"><span>Previous</span><strong>Digital Data Collection</strong></a>
+              <a class="chapter-step chapter-step-next" href="c11.html"><span>Next</span><strong>Quantitative Analysis</strong></a>
+            </nav>
+          </article>
+          <aside class="mastery-toc" aria-label="On this page">
+            <p>ON THIS PAGE</p>
+            <div class="toc">
+<ul>
+<li><a href="#c10-data-management-ethics-and-protection">C10: Data Management, Ethics and Protection</a><ul>
+<li><a href="#1-why-this-matters-mmt-scenario">1. Why this matters (MMT scenario)</a></li>
+<li><a href="#2-definitions">2. Definitions</a></li>
+<li><a href="#3-core-theory">3. Core theory</a><ul>
+<li><a href="#1-the-data-lifecycle-is-a-meal-responsibility">1. The data lifecycle is a MEAL responsibility</a></li>
+<li><a href="#2-consent-and-lawful-basis">2. Consent and lawful basis</a></li>
+<li><a href="#3-minimisation-confidentiality-and-de-identification">3. Minimisation, confidentiality and de-identification</a></li>
+<li><a href="#4-secure-storage-and-access-control">4. Secure storage and access control</a></li>
+<li><a href="#5-retention-archiving-and-deletion">5. Retention, archiving and deletion</a></li>
+<li><a href="#6-category-5-and-the-safeguarding-referral-boundary">6. Category 5 and the safeguarding referral boundary</a></li>
+<li><a href="#7-breach-response-and-cross-border-transfer">7. Breach response and cross-border transfer</a></li>
+</ul>
+</li>
+<li><a href="#4-worked-examples">4. Worked examples</a></li>
+<li><a href="#5-diagram">5. Diagram</a></li>
+<li><a href="#6-common-failures">6. Common failures</a></li>
+<li><a href="#7-lab-brief">7. Lab brief</a></li>
+<li><a href="#8-ethics-and-safeguards">8. Ethics and safeguards</a></li>
+<li><a href="#9-checkpoint-and-next-step">9. Checkpoint and next step</a></li>
+</ul>
+</li>
+</ul>
+</div>
+
+          </aside>
+        </div>
+      </main>
+      <footer class="mastery-footer"><span>MEAL Mastery is a fictional training simulation.</span><a href="https://github.com/collins-muchiri/humanitarian-meal-bootcamp">Source repository</a></footer>
+    </div>
+  </div>
+</body>
+</html>

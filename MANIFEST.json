@@ -4,6 +4,10 @@
     "bytes": 2449
   },
   {
+    "path": "BATCH3_README.md",
+    "bytes": 4282
+  },
+  {
     "path": "assessments/gates/G1/G1-brief.md",
     "bytes": 4736
   },
@@ -90,5 +94,685 @@
   {
     "path": "website/mastery/diagrams/c04.svg",
     "bytes": 2021
+  },
+  {
+    "path": "curriculum/mastery/c05/notes.md",
+    "bytes": 14670
+  },
+  {
+    "path": "curriculum/mastery/c05/lab.md",
+    "bytes": 2799
+  },
+  {
+    "path": "curriculum/mastery/c05/quiz.json",
+    "bytes": 21015
+  },
+  {
+    "path": "curriculum/mastery/diagrams/c05.mmd",
+    "bytes": 302
+  },
+  {
+    "path": "website/mastery/diagrams/c05.svg",
+    "bytes": 2339
+  },
+  {
+    "path": "website/mastery/c05.html",
+    "bytes": 21890
+  },
+  {
+    "path": "website/mastery/quizzes/c05.json",
+    "bytes": 21015
+  },
+  {
+    "path": "website/mastery/source/c05.md",
+    "bytes": 14670
+  },
+  {
+    "path": "curriculum/mastery/c06/notes.md",
+    "bytes": 13384
+  },
+  {
+    "path": "curriculum/mastery/c06/lab.md",
+    "bytes": 2727
+  },
+  {
+    "path": "curriculum/mastery/c06/quiz.json",
+    "bytes": 19967
+  },
+  {
+    "path": "curriculum/mastery/diagrams/c06.mmd",
+    "bytes": 330
+  },
+  {
+    "path": "website/mastery/diagrams/c06.svg",
+    "bytes": 2334
+  },
+  {
+    "path": "website/mastery/c06.html",
+    "bytes": 20659
+  },
+  {
+    "path": "website/mastery/quizzes/c06.json",
+    "bytes": 19967
+  },
+  {
+    "path": "website/mastery/source/c06.md",
+    "bytes": 13384
+  },
+  {
+    "path": "curriculum/mastery/c07/notes.md",
+    "bytes": 14746
+  },
+  {
+    "path": "curriculum/mastery/c07/lab.md",
+    "bytes": 3152
+  },
+  {
+    "path": "curriculum/mastery/c07/quiz.json",
+    "bytes": 19618
+  },
+  {
+    "path": "curriculum/mastery/diagrams/c07.mmd",
+    "bytes": 354
+  },
+  {
+    "path": "website/mastery/diagrams/c07.svg",
+    "bytes": 2349
+  },
+  {
+    "path": "website/mastery/c07.html",
+    "bytes": 22172
+  },
+  {
+    "path": "website/mastery/quizzes/c07.json",
+    "bytes": 19618
+  },
+  {
+    "path": "website/mastery/source/c07.md",
+    "bytes": 14746
+  },
+  {
+    "path": "curriculum/mastery/c08/notes.md",
+    "bytes": 15052
+  },
+  {
+    "path": "curriculum/mastery/c08/lab.md",
+    "bytes": 2773
+  },
+  {
+    "path": "curriculum/mastery/c08/quiz.json",
+    "bytes": 18528
+  },
+  {
+    "path": "curriculum/mastery/diagrams/c08.mmd",
+    "bytes": 395
+  },
+  {
+    "path": "website/mastery/diagrams/c08.svg",
+    "bytes": 2043
+  },
+  {
+    "path": "website/mastery/c08.html",
+    "bytes": 22572
+  },
+  {
+    "path": "website/mastery/quizzes/c08.json",
+    "bytes": 18528
+  },
+  {
+    "path": "website/mastery/source/c08.md",
+    "bytes": 15052
+  },
+  {
+    "path": "curriculum/mastery/c09/notes.md",
+    "bytes": 14214
+  },
+  {
+    "path": "curriculum/mastery/c09/lab.md",
+    "bytes": 2896
+  },
+  {
+    "path": "curriculum/mastery/c09/quiz.json",
+    "bytes": 17348
+  },
+  {
+    "path": "curriculum/mastery/diagrams/c09.mmd",
+    "bytes": 379
+  },
+  {
+    "path": "website/mastery/diagrams/c09.svg",
+    "bytes": 2358
+  },
+  {
+    "path": "website/mastery/c09.html",
+    "bytes": 21751
+  },
+  {
+    "path": "website/mastery/quizzes/c09.json",
+    "bytes": 17348
+  },
+  {
+    "path": "website/mastery/source/c09.md",
+    "bytes": 14214
+  },
+  {
+    "path": "curriculum/mastery/c10/notes.md",
+    "bytes": 14788
+  },
+  {
+    "path": "curriculum/mastery/c10/lab.md",
+    "bytes": 2637
+  },
+  {
+    "path": "curriculum/mastery/c10/quiz.json",
+    "bytes": 16413
+  },
+  {
+    "path": "curriculum/mastery/diagrams/c10.mmd",
+    "bytes": 349
+  },
+  {
+    "path": "website/mastery/diagrams/c10.svg",
+    "bytes": 2387
+  },
+  {
+    "path": "website/mastery/c10.html",
+    "bytes": 22381
+  },
+  {
+    "path": "website/mastery/quizzes/c10.json",
+    "bytes": 16413
+  },
+  {
+    "path": "website/mastery/source/c10.md",
+    "bytes": 14788
+  },
+  {
+    "path": "curriculum/mastery/c11/notes.md",
+    "bytes": 14104
+  },
+  {
+    "path": "curriculum/mastery/c11/lab.md",
+    "bytes": 3012
+  },
+  {
+    "path": "curriculum/mastery/c11/quiz.json",
+    "bytes": 20661
+  },
+  {
+    "path": "curriculum/mastery/diagrams/c11.mmd",
+    "bytes": 374
+  },
+  {
+    "path": "website/mastery/diagrams/c11.svg",
+    "bytes": 1994
+  },
+  {
+    "path": "website/mastery/c11.html",
+    "bytes": 21429
+  },
+  {
+    "path": "website/mastery/quizzes/c11.json",
+    "bytes": 20661
+  },
+  {
+    "path": "website/mastery/source/c11.md",
+    "bytes": 14104
+  },
+  {
+    "path": "curriculum/mastery/c12/notes.md",
+    "bytes": 14570
+  },
+  {
+    "path": "curriculum/mastery/c12/lab.md",
+    "bytes": 2820
+  },
+  {
+    "path": "curriculum/mastery/c12/quiz.json",
+    "bytes": 17727
+  },
+  {
+    "path": "curriculum/mastery/diagrams/c12.mmd",
+    "bytes": 349
+  },
+  {
+    "path": "website/mastery/diagrams/c12.svg",
+    "bytes": 1982
+  },
+  {
+    "path": "website/mastery/c12.html",
+    "bytes": 21978
+  },
+  {
+    "path": "website/mastery/quizzes/c12.json",
+    "bytes": 17727
+  },
+  {
+    "path": "website/mastery/source/c12.md",
+    "bytes": 14570
+  },
+  {
+    "path": "curriculum/mastery/c13/notes.md",
+    "bytes": 14063
+  },
+  {
+    "path": "curriculum/mastery/c13/lab.md",
+    "bytes": 2911
+  },
+  {
+    "path": "curriculum/mastery/c13/quiz.json",
+    "bytes": 21659
+  },
+  {
+    "path": "curriculum/mastery/diagrams/c13.mmd",
+    "bytes": 343
+  },
+  {
+    "path": "website/mastery/diagrams/c13.svg",
+    "bytes": 1988
+  },
+  {
+    "path": "website/mastery/c13.html",
+    "bytes": 21632
+  },
+  {
+    "path": "website/mastery/quizzes/c13.json",
+    "bytes": 21659
+  },
+  {
+    "path": "website/mastery/source/c13.md",
+    "bytes": 14063
+  },
+  {
+    "path": "curriculum/mastery/c14/notes.md",
+    "bytes": 13958
+  },
+  {
+    "path": "curriculum/mastery/c14/lab.md",
+    "bytes": 3050
+  },
+  {
+    "path": "curriculum/mastery/c14/quiz.json",
+    "bytes": 20468
+  },
+  {
+    "path": "curriculum/mastery/diagrams/c14.mmd",
+    "bytes": 327
+  },
+  {
+    "path": "website/mastery/diagrams/c14.svg",
+    "bytes": 1994
+  },
+  {
+    "path": "website/mastery/c14.html",
+    "bytes": 21404
+  },
+  {
+    "path": "website/mastery/quizzes/c14.json",
+    "bytes": 20468
+  },
+  {
+    "path": "website/mastery/source/c14.md",
+    "bytes": 13958
+  },
+  {
+    "path": "curriculum/mastery/c15/notes.md",
+    "bytes": 15963
+  },
+  {
+    "path": "curriculum/mastery/c15/lab.md",
+    "bytes": 3007
+  },
+  {
+    "path": "curriculum/mastery/c15/quiz.json",
+    "bytes": 18509
+  },
+  {
+    "path": "curriculum/mastery/diagrams/c15.mmd",
+    "bytes": 375
+  },
+  {
+    "path": "website/mastery/diagrams/c15.svg",
+    "bytes": 2067
+  },
+  {
+    "path": "website/mastery/c15.html",
+    "bytes": 23323
+  },
+  {
+    "path": "website/mastery/quizzes/c15.json",
+    "bytes": 18509
+  },
+  {
+    "path": "website/mastery/source/c15.md",
+    "bytes": 15963
+  },
+  {
+    "path": "curriculum/mastery/c16/notes.md",
+    "bytes": 15063
+  },
+  {
+    "path": "curriculum/mastery/c16/lab.md",
+    "bytes": 2878
+  },
+  {
+    "path": "curriculum/mastery/c16/quiz.json",
+    "bytes": 18643
+  },
+  {
+    "path": "curriculum/mastery/diagrams/c16.mmd",
+    "bytes": 458
+  },
+  {
+    "path": "website/mastery/diagrams/c16.svg",
+    "bytes": 2061
+  },
+  {
+    "path": "website/mastery/c16.html",
+    "bytes": 22575
+  },
+  {
+    "path": "website/mastery/quizzes/c16.json",
+    "bytes": 18643
+  },
+  {
+    "path": "website/mastery/source/c16.md",
+    "bytes": 15063
+  },
+  {
+    "path": "curriculum/mastery/c17/notes.md",
+    "bytes": 15690
+  },
+  {
+    "path": "curriculum/mastery/c17/lab.md",
+    "bytes": 2911
+  },
+  {
+    "path": "curriculum/mastery/c17/quiz.json",
+    "bytes": 18446
+  },
+  {
+    "path": "curriculum/mastery/diagrams/c17.mmd",
+    "bytes": 329
+  },
+  {
+    "path": "website/mastery/diagrams/c17.svg",
+    "bytes": 2077
+  },
+  {
+    "path": "website/mastery/c17.html",
+    "bytes": 23247
+  },
+  {
+    "path": "website/mastery/quizzes/c17.json",
+    "bytes": 18446
+  },
+  {
+    "path": "website/mastery/source/c17.md",
+    "bytes": 15690
+  },
+  {
+    "path": "curriculum/mastery/c18/notes.md",
+    "bytes": 15002
+  },
+  {
+    "path": "curriculum/mastery/c18/lab.md",
+    "bytes": 3029
+  },
+  {
+    "path": "curriculum/mastery/c18/quiz.json",
+    "bytes": 18400
+  },
+  {
+    "path": "curriculum/mastery/diagrams/c18.mmd",
+    "bytes": 267
+  },
+  {
+    "path": "website/mastery/diagrams/c18.svg",
+    "bytes": 2054
+  },
+  {
+    "path": "website/mastery/c18.html",
+    "bytes": 22578
+  },
+  {
+    "path": "website/mastery/quizzes/c18.json",
+    "bytes": 18400
+  },
+  {
+    "path": "website/mastery/source/c18.md",
+    "bytes": 15002
+  },
+  {
+    "path": "curriculum/mastery/c19/notes.md",
+    "bytes": 14997
+  },
+  {
+    "path": "curriculum/mastery/c19/lab.md",
+    "bytes": 3404
+  },
+  {
+    "path": "curriculum/mastery/c19/quiz.json",
+    "bytes": 18793
+  },
+  {
+    "path": "curriculum/mastery/diagrams/c19.mmd",
+    "bytes": 239
+  },
+  {
+    "path": "website/mastery/diagrams/c19.svg",
+    "bytes": 2422
+  },
+  {
+    "path": "website/mastery/c19.html",
+    "bytes": 22352
+  },
+  {
+    "path": "website/mastery/quizzes/c19.json",
+    "bytes": 18793
+  },
+  {
+    "path": "website/mastery/source/c19.md",
+    "bytes": 14997
+  },
+  {
+    "path": "curriculum/mastery/c20/notes.md",
+    "bytes": 14472
+  },
+  {
+    "path": "curriculum/mastery/c20/lab.md",
+    "bytes": 3346
+  },
+  {
+    "path": "curriculum/mastery/c20/quiz.json",
+    "bytes": 20810
+  },
+  {
+    "path": "curriculum/mastery/diagrams/c20.mmd",
+    "bytes": 299
+  },
+  {
+    "path": "website/mastery/diagrams/c20.svg",
+    "bytes": 2394
+  },
+  {
+    "path": "website/mastery/c20.html",
+    "bytes": 22140
+  },
+  {
+    "path": "website/mastery/quizzes/c20.json",
+    "bytes": 20810
+  },
+  {
+    "path": "website/mastery/source/c20.md",
+    "bytes": 14472
+  },
+  {
+    "path": "curriculum/mastery/c21/notes.md",
+    "bytes": 15033
+  },
+  {
+    "path": "curriculum/mastery/c21/lab.md",
+    "bytes": 3816
+  },
+  {
+    "path": "curriculum/mastery/c21/quiz.json",
+    "bytes": 18715
+  },
+  {
+    "path": "curriculum/mastery/diagrams/c21.mmd",
+    "bytes": 269
+  },
+  {
+    "path": "website/mastery/diagrams/c21.svg",
+    "bytes": 2400
+  },
+  {
+    "path": "website/mastery/c21.html",
+    "bytes": 22727
+  },
+  {
+    "path": "website/mastery/quizzes/c21.json",
+    "bytes": 18715
+  },
+  {
+    "path": "website/mastery/source/c21.md",
+    "bytes": 15033
+  },
+  {
+    "path": "curriculum/mastery/c22/notes.md",
+    "bytes": 15750
+  },
+  {
+    "path": "curriculum/mastery/c22/lab.md",
+    "bytes": 2768
+  },
+  {
+    "path": "curriculum/mastery/c22/quiz.json",
+    "bytes": 19177
+  },
+  {
+    "path": "curriculum/mastery/diagrams/c22.mmd",
+    "bytes": 311
+  },
+  {
+    "path": "website/mastery/diagrams/c22.svg",
+    "bytes": 2314
+  },
+  {
+    "path": "website/mastery/c22.html",
+    "bytes": 23299
+  },
+  {
+    "path": "website/mastery/quizzes/c22.json",
+    "bytes": 19177
+  },
+  {
+    "path": "website/mastery/source/c22.md",
+    "bytes": 15750
+  },
+  {
+    "path": "curriculum/mastery/c23/notes.md",
+    "bytes": 15237
+  },
+  {
+    "path": "curriculum/mastery/c23/lab.md",
+    "bytes": 2597
+  },
+  {
+    "path": "curriculum/mastery/c23/quiz.json",
+    "bytes": 19003
+  },
+  {
+    "path": "curriculum/mastery/diagrams/c23.mmd",
+    "bytes": 271
+  },
+  {
+    "path": "website/mastery/diagrams/c23.svg",
+    "bytes": 2329
+  },
+  {
+    "path": "website/mastery/c23.html",
+    "bytes": 22540
+  },
+  {
+    "path": "website/mastery/quizzes/c23.json",
+    "bytes": 19003
+  },
+  {
+    "path": "website/mastery/source/c23.md",
+    "bytes": 15237
+  },
+  {
+    "path": "curriculum/mastery/c24/notes.md",
+    "bytes": 15916
+  },
+  {
+    "path": "curriculum/mastery/c24/lab.md",
+    "bytes": 2882
+  },
+  {
+    "path": "curriculum/mastery/c24/quiz.json",
+    "bytes": 18524
+  },
+  {
+    "path": "curriculum/mastery/diagrams/c24.mmd",
+    "bytes": 266
+  },
+  {
+    "path": "website/mastery/diagrams/c24.svg",
+    "bytes": 2329
+  },
+  {
+    "path": "website/mastery/c24.html",
+    "bytes": 22858
+  },
+  {
+    "path": "website/mastery/quizzes/c24.json",
+    "bytes": 18524
+  },
+  {
+    "path": "website/mastery/source/c24.md",
+    "bytes": 15916
+  },
+  {
+    "path": "assessments/gates/G2/G2-brief.md",
+    "bytes": 7871
+  },
+  {
+    "path": "assessments/gates/G2/G2-rubric.json",
+    "bytes": 850
+  },
+  {
+    "path": "assessments/gates/G3/G3-brief.md",
+    "bytes": 8156
+  },
+  {
+    "path": "assessments/gates/G3/G3-rubric.json",
+    "bytes": 769
+  },
+  {
+    "path": "assessments/gates/G4/G4-brief.md",
+    "bytes": 8018
+  },
+  {
+    "path": "assessments/gates/G4/G4-rubric.json",
+    "bytes": 807
+  },
+  {
+    "path": "assessments/gates/G5/G5-brief.md",
+    "bytes": 7652
+  },
+  {
+    "path": "assessments/gates/G5/G5-rubric.json",
+    "bytes": 804
+  },
+  {
+    "path": "assessments/gates/Capstone/Capstone-brief.md",
+    "bytes": 7127
+  },
+  {
+    "path": "assessments/gates/Capstone/Capstone-rubric.json",
+    "bytes": 889
   }
 ]

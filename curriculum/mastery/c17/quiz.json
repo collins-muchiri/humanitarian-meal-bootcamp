@@ -1,0 +1,348 @@
+{
+  "chapter_id": "c17",
+  "title": "Theory-Based and Participatory Evaluation",
+  "pass_mark_percent": 70,
+  "questions": [
+    {
+      "id": "c17-q01",
+      "type": "single",
+      "prompt": "Under which condition does the chapter say theory-based evaluation is the appropriate fit for Programme A?",
+      "options": [
+        {
+          "text": "When a credible counterfactual comparison is unavailable and the decision needs to know how and whether the claimed mechanism operated.",
+          "correct": true,
+          "why": "Theory-based evaluation tests the pathway and its links; it complements quasi-experimental estimates where comparisons are politically or practically unavailable.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "Whenever the budget is too small for any data collection.",
+          "correct": false,
+          "why": "Theory-based evaluation still requires serious evidence gathering; it saves design cost, not evidence work.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "When the programme wants to avoid any evaluation questions.",
+          "correct": false,
+          "why": "It increases scrutiny of the causal story rather than avoiding it; the ToC must survive falsifiable testing.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        },
+        {
+          "text": "Only after an impact evaluation has already produced an effect estimate.",
+          "correct": false,
+          "why": "Theory-based work can lead or accompany effect estimation; the DiD estimate of KES 1,510.69 gains meaning from mechanism evidence.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        }
+      ]
+    },
+    {
+      "id": "c17-q02",
+      "type": "single",
+      "prompt": "What does contribution analysis produce at its end, according to the chapter?",
+      "options": [
+        {
+          "text": "A revised contribution story stating how the programme plausibly contributed to the outcome alongside other factors, with remaining uncertainty named.",
+          "correct": true,
+          "why": "Contribution analysis assesses contribution rather than proof; rivals are tested and the story is revised to match the evidence.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "A certified statement that the programme caused the outcome.",
+          "correct": false,
+          "why": "Sole causation is exactly what contribution analysis declines to claim without a counterfactual design.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "A new logframe with fresh targets.",
+          "correct": false,
+          "why": "The output is an evidence-checked narrative, not a results-framework revision exercise.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "A statistical effect size with a confidence interval.",
+          "correct": false,
+          "why": "Effect sizes come from counterfactual designs; contribution analysis works the mechanism evidence instead.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        }
+      ]
+    },
+    {
+      "id": "c17-q03",
+      "type": "single",
+      "prompt": "In generic process tracing vocabulary, what is a hoop test?",
+      "options": [
+        {
+          "text": "Evidence that must be present if the mechanism operated; failing it badly damages the pathway claim, but passing it does not settle the matter.",
+          "correct": true,
+          "why": "The chapter defines hoop and smoking gun tests generically; a passed hoop supports but cannot alone confirm the mechanism.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "Evidence that strongly confirms the mechanism and is hard to explain otherwise.",
+          "correct": false,
+          "why": "That description fits a smoking gun; a hoop is necessary evidence, not decisive confirmation.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "Weak supporting evidence that neither confirms nor refutes the pathway.",
+          "correct": false,
+          "why": "That description fits a straw-in-the-wind; a hoop carries real weight when it fails.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "A statistical significance threshold applied to the outcome indicator.",
+          "correct": false,
+          "why": "Process tracing tests are case-record checks against theory predictions, not significance tests.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        }
+      ]
+    },
+    {
+      "id": "c17-q04",
+      "type": "multi",
+      "prompt": "Select every practice the chapter counts as genuine participatory evaluation in the MMT context.",
+      "options": [
+        {
+          "text": "Conservancy members choosing which plots are monitored for fairness of coverage.",
+          "correct": true,
+          "why": "Participation redistributes decisions about evidence, including what and who is measured.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Local-language sense-making sessions where women and mobile herders interpret transect results before management does.",
+          "correct": true,
+          "why": "Interpretation is a power decision; affected groups interpreting first changes whose account of results is treated as credible.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Recording disagreements rather than smoothing them into consensus.",
+          "correct": true,
+          "why": "Disagreement is evidence about priorities and power; consensus theatre erases it.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Inviting members to attend a presentation of finished findings.",
+          "correct": false,
+          "why": "Attendance at the end is information transfer, not participation in framing, collection or interpretation.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        }
+      ]
+    },
+    {
+      "id": "c17-q05",
+      "type": "single",
+      "prompt": "What is the first question a utilisation-focused evaluator asks?",
+      "options": [
+        {
+          "text": "Who are the primary intended users and what are their intended uses of the findings?",
+          "correct": true,
+          "why": "Utilisation-focused evaluation designs backwards from named users and uses; methods are chosen to serve them.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "Which survey instrument is cheapest to deploy at scale.",
+          "correct": false,
+          "why": "Cost efficiency matters later; starting with the tool is exactly the failure mode utilisation-focused design prevents.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "How many focus groups are statistically required for saturation.",
+          "correct": false,
+          "why": "Saturation guides qualitative sampling, not the primary framing question of a use-driven evaluation.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "Which DAC criterion the donor prefers to see reported.",
+          "correct": false,
+          "why": "Criteria organise questions; uses decide whether the evaluation is worth commissioning at all.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        }
+      ]
+    },
+    {
+      "id": "c17-q06",
+      "type": "single",
+      "prompt": "What does AfrEA's Made in Africa Evaluation movement challenge MMT's evaluation team to do?",
+      "options": [
+        {
+          "text": "Ground the evaluation in African contexts, histories, values and knowledge systems, and ask who governs interpretation of evidence.",
+          "correct": true,
+          "why": "The movement calls for evaluation rooted in African contexts and knowledge, including local ecological categories, languages and communal institutions.",
+          "source": "https://afrea.org/made-in-africa-evaluation-mae/"
+        },
+        {
+          "text": "Replace all quantitative monitoring with oral testimony.",
+          "correct": false,
+          "why": "The movement is not a rejection of methodological rigour; it asks whether methods capture what matters locally and whose knowledge counts.",
+          "source": "https://afrea.org/made-in-africa-evaluation-mae/"
+        },
+        {
+          "text": "Adopt the donor's indicator list verbatim to show alignment.",
+          "correct": false,
+          "why": "Reading the conservancies only through borrowed categories is what the movement challenges.",
+          "source": "https://afrea.org/made-in-africa-evaluation-mae/"
+        },
+        {
+          "text": "Recruit only international evaluators for independence.",
+          "correct": false,
+          "why": "Independence is about conflict management, not nationality; the movement strengthens African evaluation capacity instead.",
+          "source": "https://afrea.org/made-in-africa-evaluation-mae/"
+        }
+      ]
+    },
+    {
+      "id": "c17-q07",
+      "type": "predict-output",
+      "prompt": "In the six synthetic transcripts, a governance-trust theme appears in all 3 Swahili transcripts but only 1 of the 3 English transcripts. Predict the defensible interpretation.",
+      "options": [
+        {
+          "text": "A language-specific or group-specific pattern worth exploring with translation checks and further evidence, not proof of a population-level difference.",
+          "correct": true,
+          "why": "With six transcripts the finding is a signal to investigate; the chapter requires translation checks before treating cross-language differences as substantive.",
+          "source": "https://afrea.org/made-in-africa-evaluation-mae/"
+        },
+        {
+          "text": "Proof that Swahili-speaking members trust the programme more.",
+          "correct": false,
+          "why": "A theme frequency across three transcripts per language cannot establish a population-level trust difference.",
+          "source": "https://afrea.org/made-in-africa-evaluation-mae/"
+        },
+        {
+          "text": "The English transcripts are invalid and should be discarded.",
+          "correct": false,
+          "why": "Discarding evidence because it is inconvenient or mixed is selective reporting, not analysis.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "The theme should be dropped because it is not uniform across all six transcripts.",
+          "correct": false,
+          "why": "Non-uniform themes are exactly where interpretation, power and language questions live; uniformity is not the standard.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        }
+      ]
+    },
+    {
+      "id": "c17-q08",
+      "type": "single",
+      "prompt": "Which description matches the most significant change technique as the chapter presents it?",
+      "options": [
+        {
+          "text": "Collect stories of change, select the most significant through structured panel discussion, and document the reasons for each selection.",
+          "correct": true,
+          "why": "The technique surfaces what constituencies value; documented selection reasons are what make the output analysable rather than anecdotal.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "Report the single most impressive story in the donor report.",
+          "correct": false,
+          "why": "Without structured selection and documented reasons, a single story is anecdote and selection bias.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "A survey question asking respondents to rate change on a scale.",
+          "correct": false,
+          "why": "The technique is narrative and deliberative, not a rating scale item.",
+          "source": "https://afrea.org/made-in-africa-evaluation-mae/"
+        },
+        {
+          "text": "A method for verifying that stories are factually true.",
+          "correct": false,
+          "why": "The technique treats stories as valued accounts of change to be analysed, not as statements to adjudicate as true or false.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        }
+      ]
+    },
+    {
+      "id": "c17-q09",
+      "type": "single",
+      "prompt": "During contribution analysis, a colleague says: 'Outcome 2 rose, so the transparency work worked. No need to consider the county campaign.' What does the chapter require instead?",
+      "options": [
+        {
+          "text": "Record each rival explanation with the evidence that raises or lowers confidence in it, and revise the story accordingly.",
+          "correct": true,
+          "why": "Rival explanations are a formal step; dismissing them rhetorically turns the story into advocacy.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "Keep the rival in a footnote without assessing it.",
+          "correct": false,
+          "why": "An unassessed rival is decoration; the method requires evidence-based confidence judgements.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "Switch immediately to a randomised design to settle it.",
+          "correct": false,
+          "why": "Randomisation may be infeasible in this context; contribution analysis is precisely the disciplined alternative.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        },
+        {
+          "text": "Accept the colleague's claim because the outcome measure is official.",
+          "correct": false,
+          "why": "A monitored outcome moving toward target does not identify the cause; that is the gap contribution analysis addresses.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        }
+      ]
+    },
+    {
+      "id": "c17-q10",
+      "type": "multi",
+      "prompt": "Select every feature of a defensible contribution story.",
+      "options": [
+        {
+          "text": "The programme ToC and the tested pathway are stated explicitly.",
+          "correct": true,
+          "why": "The story is a test of a stated theory; without the pathway visible, no reader can check the reasoning.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "Evidence is mapped link by link, not only at the outcome end.",
+          "correct": true,
+          "why": "Assessing each link is what distinguishes contribution analysis from outcome celebration.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "Rival explanations are assessed and residual uncertainty is named.",
+          "correct": true,
+          "why": "The story claims contribution alongside other factors, with limits stated rather than hidden.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "The story asserts sole causation because the ToC was co-written with communities.",
+          "correct": false,
+          "why": "Participation improves legitimacy and question quality; it does not substitute for counterfactual reasoning.",
+          "source": "https://legalinstruments.oecd.org/public/doc/141/body-text.en.html"
+        }
+      ]
+    },
+    {
+      "id": "c17-q11",
+      "type": "predict-output",
+      "prompt": "A hoop test is specified: all 8 conservancies' minutes record at least one grazing-schedule decision citing plot data in the last two seasons. The case record shows revisions citing data in 5 of 8 conservancies, 2 citing elders' advice, and 1 with no minutes. Predict the defensible conclusion.",
+      "options": [
+        {
+          "text": "The mechanism is supported where records exist but unevenly, the record gap is itself a governance finding, and no causal claim is made about plot recovery.",
+          "correct": true,
+          "why": "A failed hoop weakens the pathway claim; honest reporting converts the gap into a finding rather than hiding it.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "The mechanism is confirmed because a majority of conservancies comply.",
+          "correct": false,
+          "why": "5 of 8 with 1 missing record does not pass the specified hoop, and passing a hoop would not confirm the mechanism anyway.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "The theory of change is fully refuted and should be abandoned.",
+          "correct": false,
+          "why": "A partially failed hoop weakens one link in one pathway; it does not refute the whole ToC.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "The missing minutes should be backfilled from memory to complete the record.",
+          "correct": false,
+          "why": "Fabricating records to pass a test corrupts the audit trail and would not survive evaluation quality assurance.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        }
+      ]
+    }
+  ]
+}

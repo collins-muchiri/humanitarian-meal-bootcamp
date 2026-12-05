@@ -1,0 +1,10 @@
+flowchart LR
+  P[Plan data and consent] --> C[Collect minimum needed]
+  C --> S[Store securely]
+  S --> A[Control access]
+  A --> U[Use and share safely]
+  U --> R[Retain per schedule]
+  R --> D[Delete or archive]
+  S -. breach .-> B[Contain, assess, notify]
+  U -. category 5 .-> F[Refer safely, never investigate]
+  F -. tracked as referred .-> U

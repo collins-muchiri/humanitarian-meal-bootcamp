@@ -1,0 +1,348 @@
+{
+  "chapter_id": "c13",
+  "title": "Monitoring Operations",
+  "pass_mark_percent": 70,
+  "questions": [
+    {
+      "id": "c13-q01",
+      "type": "single",
+      "prompt": "What turns a monitoring plan into monitoring operations?",
+      "options": [
+        {
+          "text": "A recurring calendar in which every data event has a date, an owner and a quality step.",
+          "correct": true,
+          "why": "The chapter's test is whether someone is accountable for noticing when a step fails; a calendar with owners passes that test.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "A shared belief that field teams will submit data on time.",
+          "correct": false,
+          "why": "Goodwill is not a routine; without dates and owners nobody is accountable when submissions slip.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "A dashboard purchased before the data flow is defined.",
+          "correct": false,
+          "why": "Tools come after the routine; a dashboard cannot create ownership or dates that the plan never assigned.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "A quarterly push to clean everything before the donor report.",
+          "correct": false,
+          "why": "End-of-quarter cleanups accept months of unverified data; the chapter puts QA at the point of entry.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c13-q02",
+      "type": "single",
+      "prompt": "Which statement best describes a back-check?",
+      "options": [
+        {
+          "text": "Re-contacting a sample of respondents or sites to confirm the visit happened and key answers hold.",
+          "correct": true,
+          "why": "This is the chapter's definition: an independent verification of a sample of collection events, documented like any QA step.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Reviewing yesterday's dashboard figures before a meeting.",
+          "correct": false,
+          "why": "That is routine review; a back-check reaches back to the original collection event and its respondent or site.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Correcting implausible values by hand in the database.",
+          "correct": false,
+          "why": "Hand correction without verification is an unlogged edit; verification of the original event is what a back-check provides.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "The donor's annual audit of all programme records.",
+          "correct": false,
+          "why": "An audit is an external review of the whole system; a back-check is an internal QA sample the team runs continuously.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c13-q03",
+      "type": "single",
+      "prompt": "In the wash_sensors stream, what is the correct operational treatment of quality_flag=fail rows?",
+      "options": [
+        {
+          "text": "Route them to the exception list, assign an owner, resolve or annotate them, and report the exclusions in the tracker.",
+          "correct": true,
+          "why": "Flags are routing instructions: fail rows stop being counted only through a documented exception, never by silent deletion.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Delete them permanently so the dashboard shows only clean data.",
+          "correct": false,
+          "why": "Deleting evidence to make a dashboard look better is falsification by omission; the 29 fail rows must remain visible.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Keep them in all headline calculations because every row deserves inclusion.",
+          "correct": false,
+          "why": "A fail flag means the record does not yet meet quality standards; including it unexamined is as misleading as deleting it.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Change the values until the flag flips to pass.",
+          "correct": false,
+          "why": "Editing data to flip its own quality flag is fabrication, the clearest violation of the chapter's rules.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        }
+      ]
+    },
+    {
+      "id": "c13-q04",
+      "type": "single",
+      "prompt": "What is the completeness check for the wash_sensors quarter?",
+      "options": [
+        {
+          "text": "Rows received against rows expected: 1,260 received against 1,260 expected from 14 boreholes over 90 days.",
+          "correct": true,
+          "why": "Completeness is always received versus expected under the design; here the expected count is 14 boreholes times 90 days from 1 July 2026 (simulation assumption).",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "The share of rows with quality_flag=pass.",
+          "correct": false,
+          "why": "That is the quality share, 91.1 percent here; completeness is a separate count about whether expected records arrived at all.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "The average daily yield across boreholes.",
+          "correct": false,
+          "why": "Yield is an outcome measure; it says nothing about whether the expected records arrived.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "The number of boreholes that never recorded a fail flag.",
+          "correct": false,
+          "why": "That mixes quality and completeness again; a borehole with no fails is not the same as a borehole with a full record.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c13-q05",
+      "type": "single",
+      "prompt": "In the plots_transects workflow, why must the 2026-dry threshold results not be compared directly with the 2027-wet results as if they were the same measure?",
+      "options": [
+        {
+          "text": "Because season confounds the comparison: grass cover responds to rains, so only like seasons are comparable without strong justification.",
+          "correct": true,
+          "why": "The worked example shows 4.2 percent per zone in the dry season and 27.1 percent for intervention plots in the wet season; comparing across seasons would attribute ecology to operations.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Because plots may change their identifiers between seasons.",
+          "correct": false,
+          "why": "Identifier stability is an operational check, but the trap in the numbers is the seasonal difference, not renaming.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Because the recovery threshold changes between seasons.",
+          "correct": false,
+          "why": "The threshold convention stays fixed: bare ground below 20 percent AND perennial grass at least 35 percent; the rainfall context is what changes.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Because scouts refuse to work in the wet season.",
+          "correct": false,
+          "why": "That is an invented operations problem; the actual reason in the chapter is seasonal ecology, which the tracker stores beside every record.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c13-q06",
+      "type": "multi",
+      "prompt": "Select every routine quality assurance practice for field data.",
+      "options": [
+        {
+          "text": "Validation rules applied on submission, such as percentages within 0 to 100 and downtime between 0 and 24 hours.",
+          "correct": true,
+          "why": "Rules at the point of entry are the cheapest QA; the chapter places them before any dashboard work.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Unannounced spot checks observing a sample of collection events against the protocol.",
+          "correct": true,
+          "why": "Spot checks verify process, for example that transects are laid and counted as the protocol requires.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Back-checks by a different team member on a sample of visits.",
+          "correct": true,
+          "why": "Independent re-contact confirms that visits happened and key answers hold.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Hand-fixing implausible transect percentages without recording who changed what.",
+          "correct": false,
+          "why": "Undocumented correction is an unlogged edit; investigation and logged correction are the required path.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c13-q07",
+      "type": "single",
+      "prompt": "Which sequence describes the chapter's exception management workflow?",
+      "options": [
+        {
+          "text": "Flag the record, assign an owner with a due date, resolve or annotate it, then update the tracker.",
+          "correct": true,
+          "why": "This is the four-step pattern; the dashboard then reports flagged and excluded rows instead of losing them.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Ignore the flag until quarter-end, then decide in bulk.",
+          "correct": false,
+          "why": "Bulk decisions at quarter-end mean data sat unverified for months and the dashboard deadline compresses judgement.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Delete the record, then mention the deletion in an email.",
+          "correct": false,
+          "why": "Evidence is never removed by email; resolution or annotation lives in the exception log with the record.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Send every exception to the donor before internal review.",
+          "correct": false,
+          "why": "Escalation follows internal ownership; external reporting comes through the agreed products, not ad hoc transmission.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c13-q08",
+      "type": "single",
+      "prompt": "A tracker shows 96 plot records for a season and calls the season complete. What is missing from that claim?",
+      "options": [
+        {
+          "text": "The expected count and the season context: completeness is 96 against an expected 96 within one season, stored beside season.",
+          "correct": true,
+          "why": "Completeness needs an expected denominator and comparability context; a bare count of 96 could conceal expectations of 192 rows across two seasons.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Nothing; 96 is always the complete number.",
+          "correct": false,
+          "why": "96 is the number of plots, but each plot is expected in both seasons, so 96 rows in a two-season workflow is only half the expected records.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "The names of the scouts, which must appear on the tracker.",
+          "correct": false,
+          "why": "Personal attribution on a public tracker is an accountability and privacy mistake, not a completeness requirement.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "The average bare ground percentage, which proves quality.",
+          "correct": false,
+          "why": "An average is a result, not a completeness statement; it cannot substitute for the received-versus-expected count.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c13-q09",
+      "type": "multi",
+      "prompt": "Select every honest element of the Programme B quarterly dashboard.",
+      "options": [
+        {
+          "text": "Flag shares with denominators: 1,148 pass, 83 review and 29 fail out of 1,260 sensor-days.",
+          "correct": true,
+          "why": "Every percentage carries its denominator, so readers can see the actual basis of the quarter's quality picture.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Exception names and owners: BH04 and BH05 with 12 non-pass days each, under a named follow-up owner.",
+          "correct": true,
+          "why": "The dashboard shows exceptions rather than hiding them, and accountability is visible through named ownership.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "The window stated as 1 July to 28 September 2026 and labelled a simulation assumption where invented.",
+          "correct": true,
+          "why": "Dates in this simulation are provisional assumptions and must be labelled as such rather than presented as verified facts.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Dropping the 112 non-pass rows and declaring the quarter fully clean.",
+          "correct": false,
+          "why": "Silently removing 8.9 percent of sensor-days misrepresents the quarter and violates the exception workflow.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        }
+      ]
+    },
+    {
+      "id": "c13-q10",
+      "type": "predict-output",
+      "prompt": "In the 90-day wash_sensors window there are 1,260 sensor-day rows: 1,148 pass, 83 review and 29 fail. What percentage of sensor-days are non-pass, and what denominator makes BH04's burden visible correctly if BH04 has 12 non-pass days?",
+      "options": [
+        {
+          "text": "8.9 percent non-pass of 1,260 sensor-days; BH04's 12 days are 12 of 1,260, about 1.0 percent of the quarter's sensor-days.",
+          "correct": true,
+          "why": "83 plus 29 equals 112 non-pass rows, and 112 of 1,260 is 8.9 percent; BH04's share uses the same 1,260 denominator, not a per-borehole base.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "6.6 percent non-pass; BH04 is 12 of 90 days.",
+          "correct": false,
+          "why": "6.6 percent counts only review rows, and 12 of 90 mixes a per-borehole base with a quarter-wide claim.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "2.3 percent non-pass; BH04 is 13.3 percent of all boreholes.",
+          "correct": false,
+          "why": "2.3 percent counts only fail rows, and 13.3 percent is one borehole's share of the borehole count, not of sensor-days.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "91.1 percent non-pass; BH04 is 12 of 12 exceptions.",
+          "correct": false,
+          "why": "91.1 percent is the pass share, the opposite of non-pass, and 12 of 12 treats BH04's rows as the whole exception list.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c13-q11",
+      "type": "single",
+      "prompt": "A monitoring contact surfaces a safeguarding concern about a staff member. What does the monitoring operations routine require?",
+      "options": [
+        {
+          "text": "Stop the monitoring workflow, follow the authorised survivor-centred referral pathway, and hand the matter to trained staff.",
+          "correct": true,
+          "why": "The chapter is explicit: sensitive concerns leave the monitoring workflow entirely and MEAL staff never investigate them.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Log it as an exception row and investigate it during the monthly review.",
+          "correct": false,
+          "why": "Safeguarding concerns are not data-quality exceptions; treating them as workflow items endangers the person who disclosed.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Question the household directly to confirm the details before escalating.",
+          "correct": false,
+          "why": "MEAL staff do not investigate safeguarding matters; direct questioning can retraumatise and contaminate the formal process.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Record it in the donor report so funders can decide.",
+          "correct": false,
+          "why": "Funder reporting is not the safeguarding response; the authorised internal pathway with trained staff comes first.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        }
+      ]
+    }
+  ]
+}

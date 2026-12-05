@@ -1,0 +1,13 @@
+flowchart TD
+  Q[State the decision question] --> R{Randomisation possible and ethical}
+  R -->|Yes| RE[Randomised design]
+  R -->|No| P{Credible comparison group}
+  P -->|Yes| T{Pre-trend data available}
+  T -->|Yes| D[Difference-in-differences]
+  T -->|No| C[Comparison group with caution]
+  P -->|No| B[Before-after is not causal]
+  RE --> A[Test assumptions and report limits]
+  D --> A
+  C --> A
+  B --> A
+  A --> L[Claim only what the design supports]

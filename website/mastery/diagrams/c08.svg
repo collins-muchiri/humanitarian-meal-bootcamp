@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" viewBox="0 0 1000 180">
+<title id="title">Qualitative and Participatory Methods conceptual diagram</title>
+<desc id="desc">A left-to-right sequence of connected concepts: Why and how, Method mix, Consent and groups, Translate and code, Triangulate and use.</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#475569"/></marker></defs>
+<rect x="40" y="55" width="160" height="62" rx="9" fill="#eef2ff" stroke="#334155" stroke-width="2"/>
+<text x="120" y="92" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#172554">Why and how</text>
+<line x1="202" y1="86" x2="227" y2="86" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="230" y="55" width="160" height="62" rx="9" fill="#eef2ff" stroke="#334155" stroke-width="2"/>
+<text x="310" y="92" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#172554">Method mix</text>
+<line x1="392" y1="86" x2="417" y2="86" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="420" y="55" width="160" height="62" rx="9" fill="#eef2ff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="92" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#172554">Consent, groups</text>
+<line x1="582" y1="86" x2="607" y2="86" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="610" y="55" width="160" height="62" rx="9" fill="#eef2ff" stroke="#334155" stroke-width="2"/>
+<text x="690" y="92" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#172554">Translate, code</text>
+<line x1="772" y1="86" x2="797" y2="86" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="800" y="55" width="160" height="62" rx="9" fill="#eef2ff" stroke="#334155" stroke-width="2"/>
+<text x="880" y="92" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#172554">Triangulate, use</text>
+</svg>

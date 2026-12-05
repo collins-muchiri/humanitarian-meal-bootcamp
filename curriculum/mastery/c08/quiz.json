@@ -1,0 +1,348 @@
+{
+  "chapter_id": "c08",
+  "title": "Qualitative and Participatory Methods",
+  "pass_mark_percent": 70,
+  "questions": [
+    {
+      "id": "c08-q01",
+      "type": "single",
+      "prompt": "MMT wants to understand why women in two conservancies say revenue decisions are unfair, even though meetings are held. Which approach fits this question best?",
+      "options": [
+        {
+          "text": "Separate focus group discussions with women, planned so committee members are not present.",
+          "correct": true,
+          "why": "The question asks for reasons and mechanisms, which a guided discussion in a safe composition can surface.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "A key informant interview with the conservancy committee chair.",
+          "correct": false,
+          "why": "A chair can describe decisions from an authority position but cannot speak for women who experience exclusion.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Adding more closed questions to the household survey.",
+          "correct": false,
+          "why": "Closed survey items count how many hold a view; they cannot explain why the view is held.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Reviewing the county revenue records.",
+          "correct": false,
+          "why": "Official records document transactions, not perceptions of fairness or the social dynamics behind them.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c08-q02",
+      "type": "single",
+      "prompt": "In the synthetic transcript fgd_01, participant P03 says women who manage household herds should be invited before routes are agreed, because a meeting after the decision is not participation. On the participation spectrum, what does an invitation after the decision represent?",
+      "options": [
+        {
+          "text": "Informing",
+          "correct": true,
+          "why": "People receive information about a decision already taken; they hold no influence over it.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Consulting",
+          "correct": false,
+          "why": "Consulting means views are actively sought before options are shaped, not reported to afterwards.",
+          "source": "https://www.gida-global.org/care"
+        },
+        {
+          "text": "Collaborating",
+          "correct": false,
+          "why": "Collaboration implies shared decision-making, which an after-the-fact meeting cannot provide.",
+          "source": "https://www.gida-global.org/care"
+        },
+        {
+          "text": "Shared control",
+          "correct": false,
+          "why": "Shared control means the community decides within agreed limits, which is far beyond a late invitation.",
+          "source": "https://www.gida-global.org/care"
+        }
+      ]
+    },
+    {
+      "id": "c08-q03",
+      "type": "single",
+      "prompt": "Why does the chapter treat group composition as a design decision rather than a logistics detail?",
+      "options": [
+        {
+          "text": "Power differences within a mixed group can silence women and junior herders, changing what the data can show.",
+          "correct": true,
+          "why": "Composition determines what can safely be said, so it shapes the credibility of everything collected.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Smaller groups make transcription cheaper.",
+          "correct": false,
+          "why": "Cost is a real constraint but it is not the reason composition is a design decision.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Mixed groups always produce more representative percentages.",
+          "correct": false,
+          "why": "Qualitative work is purposive; it does not estimate population percentages regardless of composition.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "Committee members are required witnesses for any valid discussion.",
+          "correct": false,
+          "why": "There is no such validity rule; their presence can suppress the very views the discussion seeks.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        }
+      ]
+    },
+    {
+      "id": "c08-q04",
+      "type": "single",
+      "prompt": "Which facilitator line is the best example of probing as defined in the chapter?",
+      "options": [
+        {
+          "text": "You said the notice was unclear. Can you walk us through the last one you saw and what you did with it?",
+          "correct": true,
+          "why": "It asks for a concrete experience, moving the participant from opinion to the event behind it.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "So you agree the plan is fair, correct?",
+          "correct": false,
+          "why": "This is a leading, closed question; it invites agreement instead of surfacing reasoning.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Would you rate transparency as good or bad?",
+          "correct": false,
+          "why": "A forced-choice item produces a count, which is the survey's job, not a probe's.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Do you have any final comments before we close?",
+          "correct": false,
+          "why": "It is a closing courtesy rather than a probe into a specific statement.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c08-q05",
+      "type": "multi",
+      "prompt": "Select every practice that strengthens the credibility of a qualitative finding.",
+      "options": [
+        {
+          "text": "Triangulating across focus groups, interviews and observation checklists.",
+          "correct": true,
+          "why": "Convergent evidence from independent methods makes a finding harder to dismiss.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "Recording the saturation judgement, including what remained consistent and what varied.",
+          "correct": true,
+          "why": "A stated stopping rule lets reviewers judge how far the evidence supports the conclusion.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "Reviewing translations against the original audio with two people.",
+          "correct": true,
+          "why": "Translation is interpretation, so a documented check protects meaning across languages.",
+          "source": "https://afrea.org/made-in-africa-evaluation-mae/"
+        },
+        {
+          "text": "Using a sample size formula so the discussions are statistically representative of all 8 conservancies.",
+          "correct": false,
+          "why": "Saturation is not a sampling formula, and purposive discussions cannot estimate population values.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c08-q06",
+      "type": "single",
+      "prompt": "What does saturation mean in this chapter?",
+      "options": [
+        {
+          "text": "A stopping rule: additional discussions produce few new themes, and the team records what stayed consistent.",
+          "correct": true,
+          "why": "This matches the definition and keeps saturation honest rather than decorative.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "The point at which every conservancy has been visited at least once.",
+          "correct": false,
+          "why": "Saturation concerns theme emergence, not geographic coverage quotas.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "A formula that fixes the number of participants per discussion.",
+          "correct": false,
+          "why": "No formula exists here; the chapter explicitly rejects the sample-size reading of saturation.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Proof that a finding applies to all pastoralist communities.",
+          "correct": false,
+          "why": "Saturation supports a stopping judgement for the set studied, never universal proof.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c08-q07",
+      "type": "single",
+      "prompt": "A colleague reports findings from one focus group as: 66 percent of members across all 8 conservancies distrust revenue postings. What is the core problem?",
+      "options": [
+        {
+          "text": "A purposive discussion cannot estimate a population percentage, and one group cannot stand for eight conservancies.",
+          "correct": true,
+          "why": "The claim converts depth evidence into a statistical estimate that the design cannot support.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "The percentage should have been rounded to the nearest whole number.",
+          "correct": false,
+          "why": "Precision formatting is not the issue; the number itself was never estimable from the design.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "The figure is wrong because the baseline is 34 percent, so distrust must be 34 percent.",
+          "correct": false,
+          "why": "The baseline measures those reporting transparency; it does not define distrust or validate the quote-based figure.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Nothing is wrong if the facilitator kept good notes.",
+          "correct": false,
+          "why": "Good notes protect the record of what was said, not the validity of a generalisation made from it.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        }
+      ]
+    },
+    {
+      "id": "c08-q08",
+      "type": "single",
+      "prompt": "The Swahili statement in fgd_04, ramani pekee haitoshi, is best rendered as a map alone is not enough. Why does the chapter require translation notes for choices like this?",
+      "options": [
+        {
+          "text": "Because translation is interpretation, and reviewers need to see the choices that shaped the meaning used in analysis.",
+          "correct": true,
+          "why": "Translation notes preserve the audit trail from original language to reported finding.",
+          "source": "https://afrea.org/made-in-africa-evaluation-mae/"
+        },
+        {
+          "text": "Because notes translate the transcript automatically for the database.",
+          "correct": false,
+          "why": "The protocol exists to document interpretive decisions, not to automate anything.",
+          "source": "https://afrea.org/made-in-africa-evaluation-mae/"
+        },
+        {
+          "text": "Because Swahili transcripts must be stored separately from English ones.",
+          "correct": false,
+          "why": "Storage location is a data management matter; translation notes concern meaning and traceability.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Because participants must approve every translated word before analysis.",
+          "correct": false,
+          "why": "Member reflection has its own role; the chapter does not require word-by-word participant approval.",
+          "source": "https://www.gida-global.org/care"
+        }
+      ]
+    },
+    {
+      "id": "c08-q09",
+      "type": "multi",
+      "prompt": "Select every element the chapter expects in a well-run focus group discussion.",
+      "options": [
+        {
+          "text": "A moderator guide ordered like a natural conversation, with open key questions.",
+          "correct": true,
+          "why": "The guide keeps the discussion focused while leaving room for unexpected issues.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "A dedicated note-taker recording non-verbal dynamics and a post-discussion summary.",
+          "correct": true,
+          "why": "The note-taker captures what the recording cannot, which feeds the audit trail.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Facilitation in the language participants prefer, with the guide translated and tested.",
+          "correct": true,
+          "why": "Language choice is a design decision that protects both quality and consent.",
+          "source": "https://afrea.org/made-in-africa-evaluation-mae/"
+        },
+        {
+          "text": "Letting the senior official present chair the discussion to save facilitation costs.",
+          "correct": false,
+          "why": "Handing the chair to a powerful figure reproduces the hierarchy the method must manage.",
+          "source": "https://www.gida-global.org/care"
+        }
+      ]
+    },
+    {
+      "id": "c08-q10",
+      "type": "predict-output",
+      "prompt": "MMT studies how exceptions to seasonal grazing plans are negotiated. Six discussions are held and the team logs new themes per discussion as: 8, 5, 3, 1, 0, 0. Based on the chapter's stopping rule, what is the correct saturation judgement?",
+      "options": [
+        {
+          "text": "Saturation is reached at discussion 5, because discussions 5 and 6 added no new themes; record the judgement and triangulate.",
+          "correct": true,
+          "why": "Two consecutive discussions with zero new themes fit the chapter's stopping rule, with the judgement logged in the audit trail.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "Saturation is reached at discussion 1, because 8 themes were already identified.",
+          "correct": false,
+          "why": "Discussions 2 to 4 kept adding themes, so collection had not yet thinned out.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "Saturation cannot be judged until a survey covers all 8 conservancies.",
+          "correct": false,
+          "why": "Saturation is judged from the pattern of new themes in the qualitative set, not from survey coverage.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "The 17 themes across 6 discussions can now be applied to all pastoralist communities.",
+          "correct": false,
+          "why": "Adding theme counts across discussions yields 17 for this set, but the finding remains bounded to those discussions.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c08-q11",
+      "type": "single",
+      "prompt": "MMT wants evidence that quarterly revenue postings are more than displayed paper. What does structured observation add that the perception survey cannot?",
+      "options": [
+        {
+          "text": "A checklist record of whether postings are displayed, dated, include amounts and are read out at meetings.",
+          "correct": true,
+          "why": "Observation documents actual practice, which tests the claim behind the posting requirement.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "It measures the percentage of members who report transparency.",
+          "correct": false,
+          "why": "That is the perception survey's Outcome 2 job, not observation's.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "It replaces the need for any discussion with members.",
+          "correct": false,
+          "why": "Observation shows what happens but cannot explain why members trust or distrust it.",
+          "source": "https://www.gida-global.org/care"
+        },
+        {
+          "text": "It proves the postings caused the rise toward the 75 percent target.",
+          "correct": false,
+          "why": "No observational checklist establishes causation; that requires an evaluation design.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    }
+  ]
+}

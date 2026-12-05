@@ -1,0 +1,354 @@
+{
+  "chapter_id": "c05",
+  "title": "Indicators",
+  "pass_mark_percent": 70,
+  "questions": [
+    {
+      "id": "c05-q01",
+      "type": "single",
+      "prompt": "Which set of tests must every MMT indicator pass before it is adopted?",
+      "options": [
+        {
+          "text": "Unit, numerator, denominator, baseline, target, source, frequency and owner.",
+          "correct": true,
+          "why": "These are the eight quality tests from the chapter; an indicator that misses any of them produces disputes at reporting time.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "A catchy name, a colour code and a dashboard tile.",
+          "correct": false,
+          "why": "Presentation choices do not define what is counted, from where, or who answers for the number.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "A target and a software licence.",
+          "correct": false,
+          "why": "A target without a formula, source and owner cannot be collected consistently or audited.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "A high ambition and a quarterly workshop.",
+          "correct": false,
+          "why": "Ambition is not measurement, and no workshop repairs an undefined denominator.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c05-q02",
+      "type": "single",
+      "prompt": "MMT reports that 47 of 120 trained scouts are certified. What is the denominator of this percentage?",
+      "options": [
+        {
+          "text": "The 120 trainees assessed.",
+          "correct": true,
+          "why": "The certification percentage divides certified trainees by everyone assessed, which is 47 out of 120.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "The 47 certified scouts.",
+          "correct": false,
+          "why": "That is the numerator; using it as the denominator would make the ratio circular.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "The 8 target conservancies.",
+          "correct": false,
+          "why": "Conservancies belong to Output 1.1, a different result, and are not the population behind this scout measure.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "The 64 MMT staff.",
+          "correct": false,
+          "why": "Staff are not the unit of analysis for a trainee certification indicator.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c05-q03",
+      "type": "single",
+      "prompt": "Which Programme A result is expressed as an absolute number rather than a percentage?",
+      "options": [
+        {
+          "text": "Conservancies with approved and enforced seasonal grazing plans, 0 to 8.",
+          "correct": true,
+          "why": "The programme works with a small known set of conservancies, so each one is a distinct countable achievement.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Monitored plots meeting the recovery threshold, 22% to 55%.",
+          "correct": false,
+          "why": "Plots are numerous, so this result is a share of a denominator rather than a bare count.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Members reporting transparent conservancy revenue distribution, 34% to 75%.",
+          "correct": false,
+          "why": "This outcome is a percentage of surveyed members and must always show its denominator.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "FCS acceptable, 41% to 60%.",
+          "correct": false,
+          "why": "This impact indicator is a proportion of households falling in the acceptable band.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c05-q04",
+      "type": "single",
+      "prompt": "Why does Output 1.2, certified scouts, act as a leading indicator for Outcome 1, plots meeting the recovery threshold?",
+      "options": [
+        {
+          "text": "Certified scouts collect credible plot observations before plot condition visibly changes, so their number moves first.",
+          "correct": true,
+          "why": "Capacity precedes the ecological signal it helps produce, which is exactly what a leading indicator does.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Certification changes rainfall patterns.",
+          "correct": false,
+          "why": "Rainfall is external context, not something a programme indicator drives.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "It replaces the recovery threshold measurement.",
+          "correct": false,
+          "why": "Leading indicators give early warning; they never substitute for the lagging outcome measurement itself.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "It is measured only after the outcome has changed.",
+          "correct": false,
+          "why": "That describes a lagging indicator, the opposite of the role Output 1.2 plays.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c05-q05",
+      "type": "single",
+      "prompt": "A conservancy improves its posting volume so the Output 2.1 count rises, but members still cannot read the postings and trust does not move. What is this an example of?",
+      "options": [
+        {
+          "text": "A Goodhart effect: the measure improves while the result it stands for does not.",
+          "correct": true,
+          "why": "The team optimised the measure instead of the underlying experience, which is the core warning of this chapter.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "A leading indicator doing its job.",
+          "correct": false,
+          "why": "A leading indicator is useful only while it still tracks the mechanism, not once it diverges from the result.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "A disaggregation error.",
+          "correct": false,
+          "why": "No group breakdown is involved; the problem is the measure losing touch with the result.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "An audit trail failure.",
+          "correct": false,
+          "why": "The numbers exist and are traceable; the failure is behavioural rather than documentary.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        }
+      ]
+    },
+    {
+      "id": "c05-q06",
+      "type": "multi",
+      "prompt": "Select every element a PIRS should fix before data collection begins.",
+      "options": [
+        {
+          "text": "The formula with unit, numerator, denominator and the exact decision rule.",
+          "correct": true,
+          "why": "The decision rule must be fixed so every office computes the same number the same way.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Baseline, targets by year, data source, frequency and owner.",
+          "correct": true,
+          "why": "These are the management fields that make the indicator governable and auditable.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "The disaggregation axes and the minimum cell size for public reporting.",
+          "correct": true,
+          "why": "Both must be fixed in advance so the source file carries the variables and small groups are protected.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Permission to redefine the indicator whenever results disappoint.",
+          "correct": false,
+          "why": "Definitions change only through a documented revision, because mid-year redefinition breaks comparability.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "The donor name alone, treated as sufficient documentation.",
+          "correct": false,
+          "why": "A donor name is not a definition; the PIRS must stand alone for any auditor or successor.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c05-q07",
+      "type": "single",
+      "prompt": "In the scouts_assessments simulation file, 57 trainees scored at least 80 and 90 attended at least 80 percent of sessions, yet only 47 are certified. Why?",
+      "options": [
+        {
+          "text": "Certification requires both a score of at least 80 and attendance of at least 80 percent, so 47 is the overlap, smaller than either component.",
+          "correct": true,
+          "why": "An AND-rule indicator counts only cases meeting every condition, which is the chapter's second worked example.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "The file contains duplicate trainees.",
+          "correct": false,
+          "why": "Each of the 120 trainees appears once; the gap comes from the rule, not duplication.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "The attendance threshold is actually 90 percent.",
+          "correct": false,
+          "why": "The rule is 80 percent attendance; the threshold value is not what shrinks the certified count.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Scores and attendance were collected in different years.",
+          "correct": false,
+          "why": "Both values come from the same assessment record, so timing is not the explanation.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c05-q08",
+      "type": "single",
+      "prompt": "A field team proposes computing Outcome 1 by counting plots with bare ground below 20 percent alone. What is wrong with this proposal?",
+      "options": [
+        {
+          "text": "The recovery threshold requires bare ground below 20 percent AND perennial grass cover of at least 35 percent, so dropping the second condition changes the definition.",
+          "correct": true,
+          "why": "Changing the rule breaks comparability with the baseline, the target and the approved 22% to 55% result.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Bare ground should be above 20 percent instead.",
+          "correct": false,
+          "why": "The convention sets bare ground below 20 percent; inverting it inverts the indicator.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Grass cover belongs to a different programme.",
+          "correct": false,
+          "why": "Perennial grass cover is half of the same threshold, not a separate concern.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Outcomes may never use percentages.",
+          "correct": false,
+          "why": "Outcome 1 is defined as a percentage of monitored plots; the form itself is legitimate.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c05-q09",
+      "type": "predict-output",
+      "prompt": "In one simulated season, 96 plots are monitored and 20 of them meet the full recovery threshold: bare ground below 20 percent AND perennial grass cover at least 35 percent. What is the Outcome 1 indicator value for that season?",
+      "options": [
+        {
+          "text": "20.8 percent.",
+          "correct": true,
+          "why": "20 divided by 96 is 0.208, so the indicator value is 20.8 percent with a denominator of 96 monitored plots.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "20 plots.",
+          "correct": false,
+          "why": "That is the numerator; the indicator is defined as a share of monitored plots, not a bare count.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "79.2 percent.",
+          "correct": false,
+          "why": "That is the complement, the share of plots not meeting the threshold.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "35 percent.",
+          "correct": false,
+          "why": "35 percent is part of the grass cover condition, not the value of the indicator.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c05-q10",
+      "type": "multi",
+      "prompt": "Select every practice that keeps indicators honest once they become targets.",
+      "options": [
+        {
+          "text": "Pair each indicator with an independent verification check, such as field spot checks against a sample of records.",
+          "correct": true,
+          "why": "Independent checks test whether the reported number reflects what actually happened.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Triangulate with a second source or method before believing a sudden jump.",
+          "correct": true,
+          "why": "A second measurement route makes gaming much harder to sustain.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Report the denominator and any missing data alongside every value.",
+          "correct": true,
+          "why": "Transparency about denominators and gaps exposes manipulation and honest weakness alike.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Reward staff solely on the reported indicator value.",
+          "correct": false,
+          "why": "Sole reward on the number invites exactly the gaming the chapter warns about.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c05-q11",
+      "type": "predict-output",
+      "prompt": "A scout trainee has attendance of 85 percent and a species identification score of 78. Under the MMT certification rule (score at least 80 AND attendance at least 80 percent), what is the correct certification status?",
+      "options": [
+        {
+          "text": "Not certified, because the score is below 80 even though attendance qualifies.",
+          "correct": true,
+          "why": "The rule is AND, so failing one condition is enough to fail certification.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Certified, because attendance of 85 percent clears its threshold.",
+          "correct": false,
+          "why": "Clearing attendance alone does not satisfy a two-condition rule.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Certified, because the average of 85 and 78 is 81.5.",
+          "correct": false,
+          "why": "The rule tests each condition separately; averaging values is not the defined decision rule.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Not certified, because attendance must be exactly 80 percent.",
+          "correct": false,
+          "why": "The condition is at least 80 percent, so 85 percent qualifies on that component.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    }
+  ]
+}

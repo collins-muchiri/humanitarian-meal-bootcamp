@@ -1,0 +1,348 @@
+{
+  "chapter_id": "c23",
+  "title": "MEAL Leadership and the Profession",
+  "pass_mark_percent": 70,
+  "questions": [
+    {
+      "id": "c23-q01",
+      "type": "single",
+      "prompt": "Which statement best describes influencing without authority?",
+      "options": [
+        {
+          "text": "Shaping decisions through evidence, decision forums and relationships when you hold no line authority over the decider.",
+          "correct": true,
+          "why": "This matches the chapter definition, where credibility, timing and forums substitute for command.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Escalating every disagreement directly to the executive director.",
+          "correct": false,
+          "why": "Escalation is a last resort defined by the charter's decision rights, not a routine influence strategy.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Withholding inconvenient findings until someone asks.",
+          "correct": false,
+          "why": "Suppressing evidence undermines the credibility that influence-without-authority depends on.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "Copying senior managers on every email to create pressure.",
+          "correct": false,
+          "why": "Mass copying substitutes noise for persuasion and erodes working relationships.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c23-q02",
+      "type": "single",
+      "prompt": "What anchors the priorities of MMT's MEAL system?",
+      "options": [
+        {
+          "text": "The information needs and decisions of the three grants, communities and management, agreed in the charter.",
+          "correct": true,
+          "why": "Strategy alignment starts from decisions and information needs across the portfolio, as the charter records them.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "The preferences of the largest donor alone.",
+          "correct": false,
+          "why": "Donor-shaped systems fragment the portfolio and neglect downward accountability obligations.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "The software the MEAL team knows best.",
+          "correct": false,
+          "why": "c01 and c22 both warn that systems designed around tools rather than decisions drift from purpose.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Whatever indicators are easiest to collect.",
+          "correct": false,
+          "why": "Convenience-driven measurement systematically omits the results that matter to communities and auditors.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c23-q03",
+      "type": "single",
+      "prompt": "What is the Programme A MEAL budget ceiling?",
+      "options": [
+        {
+          "text": "7 percent of the EUR 2.4 million grant, equal to EUR 168,000.",
+          "correct": true,
+          "why": "This is the canonical Programme A figure; leadership must plan within it, not around it.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "7 percent of EUR 168,000.",
+          "correct": false,
+          "why": "This double-discounts the ceiling; EUR 168,000 is already the 7 percent amount.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "EUR 2.4 million with no ceiling on MEAL spending.",
+          "correct": false,
+          "why": "The 7 percent ceiling is an explicit grant condition in the MMT scenario.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "A fixed EUR 64,000, set at one thousand per staff member.",
+          "correct": false,
+          "why": "Staff headcount does not determine the MEAL ceiling; the grant agreement does.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c23-q04",
+      "type": "predict-output",
+      "prompt": "The MEAL lead allocates the EUR 168,000 Programme A ceiling as 60 percent staff time, 25 percent surveys and evaluations, and 15 percent systems, training and learning. How much is available for surveys and evaluations?",
+      "options": [
+        {
+          "text": "EUR 42,000.",
+          "correct": true,
+          "why": "25 percent of EUR 168,000 is EUR 42,000, the worked example's surveys and evaluations share.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "EUR 100,800, the staff share.",
+          "correct": false,
+          "why": "EUR 100,800 is 60 percent of the ceiling and belongs to staff time, not to surveys and evaluations.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "EUR 25,200, the systems share.",
+          "correct": false,
+          "why": "EUR 25,200 is the 15 percent systems, training and learning share, not the 25 percent surveys share.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "EUR 168,000, the entire ceiling.",
+          "correct": false,
+          "why": "Spending the whole ceiling on one line ignores the other two allocation shares.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c23-q05",
+      "type": "multi",
+      "prompt": "Select every practice that protects evaluation independence.",
+      "options": [
+        {
+          "text": "Disclosing conflicts of interest before an evaluation.",
+          "correct": true,
+          "why": "Disclosure lets interested parties assess bias before findings arrive, a core independence safeguard.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "Agreeing ToR, methods and publication rights before fieldwork starts.",
+          "correct": true,
+          "why": "Securing these up front prevents later interference with questions, methods or reporting.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "Reporting findings and limitations even when they are inconvenient.",
+          "correct": true,
+          "why": "Independence is meaningless if uncomfortable evidence is edited away before it reaches decision-makers.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "Adjusting conclusions to match management expectations before an audit.",
+          "correct": false,
+          "why": "This is the exact integrity violation the chapter's audit scenario warns against.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        }
+      ]
+    },
+    {
+      "id": "c23-q06",
+      "type": "single",
+      "prompt": "What is a VOPE?",
+      "options": [
+        {
+          "text": "A voluntary organisation for professional evaluation that supports standards, learning and peer exchange.",
+          "correct": true,
+          "why": "This is the chapter and c01 definition; VOPEs are professional infrastructure for practitioners.",
+          "source": "https://afrea.org/made-in-africa-evaluation-mae/"
+        },
+        {
+          "text": "A donor compliance unit that audits grantees.",
+          "correct": false,
+          "why": "VOPEs are member associations, not audit functions of funders.",
+          "source": "https://afrea.org/made-in-africa-evaluation-mae/"
+        },
+        {
+          "text": "A statistical software package for evaluators.",
+          "correct": false,
+          "why": "The term describes an organisation, not a tool.",
+          "source": "https://afrea.org/made-in-africa-evaluation-mae/"
+        },
+        {
+          "text": "A mandatory government regulator of NGOs.",
+          "correct": false,
+          "why": "VOPEs are voluntary bodies; they do not hold statutory regulatory power.",
+          "source": "https://afrea.org/made-in-africa-evaluation-mae/"
+        }
+      ]
+    },
+    {
+      "id": "c23-q07",
+      "type": "single",
+      "prompt": "In this course, what role do the UNEG norms and standards play for MMT?",
+      "options": [
+        {
+          "text": "A reference point for independence, credibility and utility that MMT can paraphrase and adapt, checking exact wording at use time.",
+          "correct": true,
+          "why": "The chapter treats professional norms as adaptable references, with exact wording verified rather than quoted from memory.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "Binding Kenyan law that overrides grant agreements.",
+          "correct": false,
+          "why": "UNEG norms are professional standards for the UN system, not Kenyan statutes.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "A required software certification for MEAL officers.",
+          "correct": false,
+          "why": "They are norms and standards for evaluation practice, not an IT credential.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "A fixed list of indicator targets every NGO must meet.",
+          "correct": false,
+          "why": "Targets come from each programme's logframe, not from professional norms.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        }
+      ]
+    },
+    {
+      "id": "c23-q08",
+      "type": "multi",
+      "prompt": "Select every duty that belongs to ethical MEAL leadership.",
+      "options": [
+        {
+          "text": "Protecting staff and informants from retaliation.",
+          "correct": true,
+          "why": "Shielding people who produce or supply evidence is an explicit leadership duty in the chapter.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Speaking truth to power with evidence, especially before donor audits.",
+          "correct": true,
+          "why": "The audit scenario makes this the defining test of ethical leadership.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Modelling the safeguarding referral boundary and never investigating allegations.",
+          "correct": true,
+          "why": "Leaders must personally model receiving and referring concerns through authorised pathways.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Presenting activity counts as outcomes when funders press for results.",
+          "correct": false,
+          "why": "This misrepresents the results chain and is the practice the chapter's evidence brief exists to stop.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        }
+      ]
+    },
+    {
+      "id": "c23-q09",
+      "type": "single",
+      "prompt": "What best manages a MEAL team dispersed across Nairobi, Marsabit and Lodwar?",
+      "options": [
+        {
+          "text": "A supervision rhythm with clear decision rights, scheduled field presence and deliberate capacity building.",
+          "correct": true,
+          "why": "The chapter names rhythm, decision rights, field presence and capability building as the core of dispersed team management.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Waiting for quarterly reports to surface problems.",
+          "correct": false,
+          "why": "Quarterly cadence is too slow to support field staff or catch data-quality issues in time.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Centralising every decision in HQ to avoid field judgement.",
+          "correct": false,
+          "why": "Over-centralisation strips field ownership and slows response to local realities.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Removing supervision because experienced staff need none.",
+          "correct": false,
+          "why": "Supervision is support and quality assurance, not a symptom of distrust, and it protects integrity under pressure.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c23-q10",
+      "type": "predict-output",
+      "prompt": "In scouts_assessments, certification requires a species identification score of at least 80 AND attendance of at least 80 percent. A cohort has 120 trainees; 96 meet both conditions and 24 meet only one. How many count toward Output 1.2, scouts scoring at least 80 percent on the field competency test?",
+      "options": [
+        {
+          "text": "96.",
+          "correct": true,
+          "why": "Only trainees meeting both the score and attendance conditions count; 24 who meet just one do not qualify.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "120, because attendance can be waived.",
+          "correct": false,
+          "why": "The certification rule in the dataset is conjunctive; neither condition is waivable.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "108, counting half of the borderline trainees.",
+          "correct": false,
+          "why": "There is no partial credit in the rule; trainees either meet both conditions or they do not.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "24.",
+          "correct": false,
+          "why": "24 is the number who fail at least one condition, not the number certified.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c23-q11",
+      "type": "single",
+      "prompt": "Which artefact best demonstrates learning leadership at MMT?",
+      "options": [
+        {
+          "text": "A decision log showing the evidence reviewed, the decision owner and the grazing schedule change that followed.",
+          "correct": true,
+          "why": "Learning is demonstrated by evidence changing a real decision with an accountable owner, as c20 and this chapter define it.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "A workshop attendance sheet.",
+          "correct": false,
+          "why": "Attendance records events, not changed practice; c01 already rejected this as pseudo-learning.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "A dashboard nobody opens.",
+          "correct": false,
+          "why": "Unused dashboards evidence nothing about learning or decisions.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "A slogan about being a learning organisation.",
+          "correct": false,
+          "why": "Language without decision evidence is exactly what the decision log exists to avoid.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    }
+  ]
+}

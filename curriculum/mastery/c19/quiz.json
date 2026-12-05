@@ -1,0 +1,348 @@
+{
+  "chapter_id": "c19",
+  "title": "Accountability to Affected Populations",
+  "pass_mark_percent": 70,
+  "questions": [
+    {
+      "id": "c19-q01",
+      "type": "single",
+      "prompt": "Which statement best captures accountability as the CHS 2024 glossary defines it?",
+      "options": [
+        {
+          "text": "Using power responsibly and being accountable to stakeholders, primarily those affected by the exercise of power.",
+          "correct": true,
+          "why": "This is the working formulation the course uses from the CHS 2024 glossary, and it centres power rather than customer service.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Reporting performance against donor milestones every quarter.",
+          "correct": false,
+          "why": "This describes upward reporting only, which the chapter treats as the traditional direction that AAP deliberately complements with a downward line.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Answering every complaint within a fixed number of days.",
+          "correct": false,
+          "why": "Response times are one component of a system; they do not cover information provision, participation or who holds power over decisions.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Publishing all programme data in open formats.",
+          "correct": false,
+          "why": "Openness without protection of sensitive records and personal data breaches the c10 safeguards and does not itself transfer any influence to affected people.",
+          "source": "https://www.odpc.go.ke/"
+        }
+      ]
+    },
+    {
+      "id": "c19-q02",
+      "type": "single",
+      "prompt": "In the MMT simulation the 42 category 5 records in cfm_log are always status referred with no closed date. What must the quarterly dashboard show for these records?",
+      "options": [
+        {
+          "text": "Referral volumes with pathway acknowledgement, reported separately from closures.",
+          "correct": true,
+          "why": "The chapter rule is that a referral is not a closure, and the dashboard must make the referral pathway visible without exposing content.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Closure percentages, because the programme's responsibility ends once a record is referred.",
+          "correct": false,
+          "why": "Responsibility does not end at handover; the records carry no closed date and counting them as closed would be a data integrity breach.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Nothing, because sensitive records are excluded from all reporting.",
+          "correct": false,
+          "why": "Invisibility is not safety; the accountable response is restricted, aggregate reporting of referral volumes, not omission.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Reclassification as in_progress so the backlog looks smaller.",
+          "correct": false,
+          "why": "Manipulating status codes to flatter the backlog is falsification and would be surfaced by the donor audits.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c19-q03",
+      "type": "single",
+      "prompt": "Which definition of closure should MMT apply to routine feedback records?",
+      "options": [
+        {
+          "text": "The complainant received a response, the agreed action was completed and recorded, and the closure date is entered.",
+          "correct": true,
+          "why": "This matches the chapter definition, which requires both the external response and the internal record before a closure date may exist.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "A staff member has read the record and tagged it.",
+          "correct": false,
+          "why": "Reading is triage, not resolution; nothing has been communicated back to the person who raised the concern.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "The record has been open for more than 30 days.",
+          "correct": false,
+          "why": "Age is not outcome; ageing a record into closure abandons the complainant rather than responding to them.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "The category has been re-coded after a supervisory review.",
+          "correct": false,
+          "why": "Recoding may be legitimate data management, but it changes the description of the issue and does not close the loop with anyone.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c19-q04",
+      "type": "single",
+      "prompt": "A quarterly pack reports a 69.8 percent closure rate for cfm_log. How was this figure computed in the chapter worked example?",
+      "options": [
+        {
+          "text": "208 closed records divided by the 298 records that are not category 5.",
+          "correct": true,
+          "why": "The denominator excludes the 42 sensitive records because they cannot close, so the rate describes the routine caseload only.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "208 closed records divided by all 340 records.",
+          "correct": false,
+          "why": "That gives 61.2 percent and wrongly penalises the routine caseload with records that are prohibited from closing in this dataset.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "208 closed plus 42 referred, divided by 298.",
+          "correct": false,
+          "why": "This counts referrals as resolutions, exactly the conflation the chapter forbids, and the denominator is inconsistent with the numerator.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "298 routine records divided by 340 total records.",
+          "correct": false,
+          "why": "This computes the share of non-sensitive records, not a closure rate, and reports no response performance at all.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c19-q05",
+      "type": "multi",
+      "prompt": "Select every design feature that strengthens channel equity in MMT's feedback system.",
+      "options": [
+        {
+          "text": "Offering several channels so people with different means of access can reach the system.",
+          "correct": true,
+          "why": "Each channel has different access costs, so a mix is the baseline design answer for equity.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Reviewing who uses each channel by sex and age band every quarter.",
+          "correct": true,
+          "why": "Channel equity is checked with disaggregated use data; without it, equity is asserted rather than evidenced.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Providing at least one private route where sensitive concerns can be raised safely.",
+          "correct": true,
+          "why": "Public channels expose individuals to retaliation risks, so a private route is part of safe design.",
+          "source": "https://www.odpc.go.ke/"
+        },
+        {
+          "text": "Keeping only the suggestion box because it is the cheapest channel.",
+          "correct": false,
+          "why": "Cost alone ignores dialogue, context and who can actually write and deposit a note; the equity check would likely fail.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        }
+      ]
+    },
+    {
+      "id": "c19-q06",
+      "type": "multi",
+      "prompt": "Which practices keep category 5 handling safe at MMT?",
+      "options": [
+        {
+          "text": "Routing the record through the authorised survivor-centred referral pathway with minimum necessary information.",
+          "correct": true,
+          "why": "This is the chapter's safe referral rule: least information, authorised pathway, no MEAL investigation.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Withholding narratives from the routine tracker and restricting access to authorised personnel.",
+          "correct": true,
+          "why": "The synthetic log already withholds category 5 narratives, and access restriction is what makes the restriction meaningful.",
+          "source": "https://www.odpc.go.ke/"
+        },
+        {
+          "text": "Recording that a referral occurred while keeping sensitive detail out of MEAL products.",
+          "correct": true,
+          "why": "Aggregate visibility without content exposure is exactly how the dashboard treats the 42 category 5 records.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Asking the MEAL Officer to investigate the allegation to verify the facts first.",
+          "correct": false,
+          "why": "MEAL staff never investigate safeguarding allegations; investigation belongs to the authorised function on the referral pathway.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        }
+      ]
+    },
+    {
+      "id": "c19-q07",
+      "type": "single",
+      "prompt": "The community meeting channel shows the lowest closure rate at 49.3 percent. What is the most defensible first response?",
+      "options": [
+        {
+          "text": "Analyse why meeting-raised concerns stall and give every such record a named follow-up owner at triage.",
+          "correct": true,
+          "why": "The chapter attributes the gap to missing follow-up owners for publicly raised issues, so the fix targets the cause rather than the symptom.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Close the community meeting channel from next quarter.",
+          "correct": false,
+          "why": "Removing a channel because it is imperfect reduces access, and the chapter treats channel mix as a designed equity asset.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Reclassify meeting records as suggestion box records.",
+          "correct": false,
+          "why": "Falsifying the channel field destroys the very equity evidence the system depends on.",
+          "source": "https://www.odpc.go.ke/"
+        },
+        {
+          "text": "Announce a 100 percent closure target for the next quarter.",
+          "correct": false,
+          "why": "Targets without cause analysis invite gaming, including premature or fictional closures, which the chapter warns against.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c19-q08",
+      "type": "single",
+      "prompt": "What is the strongest accountability reason to disaggregate cfm_log use by sex and age band?",
+      "options": [
+        {
+          "text": "To check whether different groups can actually reach and use the channels, and act where gaps appear.",
+          "correct": true,
+          "why": "Disaggregation turns channel equity from an assumption into evidence that triggers corrective action with owners.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "To identify individual complainants so staff can visit them at home.",
+          "correct": false,
+          "why": "Disaggregation is aggregate analysis; identifying individuals for visits would breach confidentiality and could expose complainants.",
+          "source": "https://www.odpc.go.ke/"
+        },
+        {
+          "text": "To show the donor a colourful chart in the quarterly report.",
+          "correct": false,
+          "why": "Decoration without a decision is the vanity analysis the chapter explicitly rejects.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "To reduce the number of records the team must process.",
+          "correct": false,
+          "why": "Disaggregation adds analysis work; it never removes records or obligations from the log.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        }
+      ]
+    },
+    {
+      "id": "c19-q09",
+      "type": "single",
+      "prompt": "In the synthetic log, 25 of 340 records have sex recorded as Not stated. What should the quarterly pack do with this?",
+      "options": [
+        {
+          "text": "Report the 7.4 percent not-stated rate and investigate whether form design or low trust explains it.",
+          "correct": true,
+          "why": "The chapter treats the not-stated rate as a design and trust signal that deserves its own finding and commitment.",
+          "source": "https://www.odpc.go.ke/"
+        },
+        {
+          "text": "Redistribute the not-stated records across the known categories proportionally.",
+          "correct": false,
+          "why": "Imputation invents demographic facts that were never given, which corrupts the equity analysis.",
+          "source": "https://www.odpc.go.ke/"
+        },
+        {
+          "text": "Delete the not-stated records to keep the dataset clean.",
+          "correct": false,
+          "why": "Deleting records hides possible access barriers and shrinks the caseload without cause.",
+          "source": "https://www.odpc.go.ke/"
+        },
+        {
+          "text": "Count not-stated as female so the equity indicator looks stronger.",
+          "correct": false,
+          "why": "This fabricates the exact group difference the indicator is supposed to measure honestly.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        }
+      ]
+    },
+    {
+      "id": "c19-q10",
+      "type": "predict-output",
+      "prompt": "Across eleven months, cfm_log holds 340 records. The 42 category 5 records are all referred with no closed date. Of the remaining 298 routine records, 208 are closed and 90 are open or in progress. Compute the closure rate the chapter reports and explain the denominator.",
+      "options": [
+        {
+          "text": "69.8 percent: 208 closed of the 298 non-category-5 records.",
+          "correct": true,
+          "why": "Sensitive records cannot close, so they are excluded from the denominator, and no referral is counted as a closure.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "73.5 percent: 208 closed plus 42 referred, divided by 340.",
+          "correct": false,
+          "why": "This double error counts referrals as resolutions and mixes two denominators, inflating performance by roughly four points.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "87.6 percent: the 298 routine records counted as resolved against all 340.",
+          "correct": false,
+          "why": "It treats the 90 open and in-progress records as resolved, which contradicts their actual status.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "61.2 percent: 208 closed of all 340 records.",
+          "correct": false,
+          "why": "Using the full total as denominator silently blames the routine caseload for the 42 records that are prohibited from closing.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        }
+      ]
+    },
+    {
+      "id": "c19-q11",
+      "type": "single",
+      "prompt": "A farmer's category 2 complaint about undisplayed water point hours has been fixed at the borehole. Which artefact closes the loop?",
+      "options": [
+        {
+          "text": "A response to the farmer explaining the fix, a recorded closure date, and the fix included in the next community update.",
+          "correct": true,
+          "why": "Loop-closing needs the external response, the internal record and the aggregate communication, all three of which this option contains.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "A closed status in the tracker only.",
+          "correct": false,
+          "why": "A status change without a response to the complainant leaves the external half of the loop open.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "A mention in the donor report only.",
+          "correct": false,
+          "why": "Donor reporting is upward accountability; the farmer and community still do not know what changed.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "A public apology at the next meeting without recording the fix.",
+          "correct": false,
+          "why": "Communication without an internal record cannot be verified, audited or learned from later.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    }
+  ]
+}

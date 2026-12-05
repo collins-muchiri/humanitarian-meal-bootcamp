@@ -1,0 +1,348 @@
+{
+  "chapter_id": "c21",
+  "title": "Sector Playbooks and Biodiversity MRV",
+  "pass_mark_percent": 70,
+  "questions": [
+    {
+      "id": "c21-q01",
+      "type": "single",
+      "prompt": "What is a sector playbook in this course?",
+      "options": [
+        {
+          "text": "A curated, versioned set of practice notes, indicator menus, checklists and referral routes designed to be localised.",
+          "correct": true,
+          "why": "This matches the chapter definition, which stresses curation, versioning and localisation rather than a pile of files.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "A donor contract template reused across all grants.",
+          "correct": false,
+          "why": "Contract templates are compliance documents; a playbook carries tested technical practice and is localised per context.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "A summary of national law prepared by the MEAL team.",
+          "correct": false,
+          "why": "The chapter explicitly excludes legal guidance; policy specifics carry UNVERIFIED markers and are verified at their sources.",
+          "source": "https://www.kws.go.ke/"
+        },
+        {
+          "text": "A backup copy of every project dataset.",
+          "correct": false,
+          "why": "Backups store data; playbooks store practice, definitions and routes that make data collection and use transferable.",
+          "source": "https://www.kwca.or.ke/"
+        }
+      ]
+    },
+    {
+      "id": "c21-q02",
+      "type": "single",
+      "prompt": "Which statement about Programme A's recovery threshold is correct?",
+      "options": [
+        {
+          "text": "A plot qualifies when bare ground is below 20 percent AND perennial grass cover is at least 35 percent, and the threshold is a programme convention, not a universal standard.",
+          "correct": true,
+          "why": "Both conditions must hold, and the chapter requires every use to state that the threshold is an MMT convention with its own method.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "A plot qualifies when bare ground OR perennial grass cover crosses its mark.",
+          "correct": false,
+          "why": "The rule is conjunctive; a plot with 15 percent bare ground but 20 percent grass does not qualify.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "The threshold is an internationally certified ecological standard.",
+          "correct": false,
+          "why": "Presenting the convention as external law is precisely the failure the chapter's common-failures table names.",
+          "source": "https://www.cbd.int/"
+        },
+        {
+          "text": "The threshold applies only to comparison-zone plots.",
+          "correct": false,
+          "why": "The outcome measures monitored plots across the system, with zones used for disaggregated learning, not for exempting plots.",
+          "source": "https://www.kws.go.ke/"
+        }
+      ]
+    },
+    {
+      "id": "c21-q03",
+      "type": "single",
+      "prompt": "The 2027-wet season records 20 of 96 monitored plots meeting the recovery threshold. What must the MRV report state?",
+      "options": [
+        {
+          "text": "20.8 percent of that season's 96-plot denominator, with the season, method and verification routine named.",
+          "correct": true,
+          "why": "The chapter's rule is one season, one denominator, plus provenance and verification so an outsider can retrace the figure.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "10.4 percent, dividing the 20 plots by all 192 rows in the dataset.",
+          "correct": false,
+          "why": "Pooling both seasons halves the rate by inventing a denominator of plot-seasons that no outcome indicator uses.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "55 percent, the 2029 target, prorated for the season.",
+          "correct": false,
+          "why": "Prorating a target confuses the plan with the measurement; the reported value is what the plots show, not what the logframe hopes.",
+          "source": "https://www.oecd.org/dac/effectiveness/45827300.pdf"
+        },
+        {
+          "text": "100 percent confidence, because 20 plots is a sufficient sample.",
+          "correct": false,
+          "why": "All 96 monitored plots are the monitored population; the report gives a value with provenance, never a confidence boast.",
+          "source": "https://www.kws.go.ke/"
+        }
+      ]
+    },
+    {
+      "id": "c21-q04",
+      "type": "multi",
+      "prompt": "Select every field in plots_transects.csv that supports the Outcome 1 calculation.",
+      "options": [
+        {
+          "text": "bare_ground_pct",
+          "correct": true,
+          "why": "The threshold requires bare ground below 20 percent, so this field feeds the numerator test directly.",
+          "source": "https://www.cbd.int/"
+        },
+        {
+          "text": "perennial_grass_pct",
+          "correct": true,
+          "why": "The threshold also requires perennial grass cover of at least 35 percent, so this field is the second conjunctive condition.",
+          "source": "https://www.cbd.int/"
+        },
+        {
+          "text": "season",
+          "correct": true,
+          "why": "The indicator is reported per season with that season's denominator, so the season field prevents pooling errors.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "message_text",
+          "correct": false,
+          "why": "That field belongs to the cfm_log feedback dataset, not to plot monitoring, and it plays no role in the vegetation indicator.",
+          "source": "https://www.kwca.or.ke/"
+        }
+      ]
+    },
+    {
+      "id": "c21-q05",
+      "type": "single",
+      "prompt": "What is the certification rule in scouts_assessments.csv?",
+      "options": [
+        {
+          "text": "Certified only when species_identification_score is at least 80 AND attendance_pct is at least 80.",
+          "correct": true,
+          "why": "Both conditions must hold; the dataset encodes certified as yes only under this conjunction.",
+          "source": "https://www.kwca.or.ke/"
+        },
+        {
+          "text": "Certified when the score is at least 80 OR attendance is at least 80.",
+          "correct": false,
+          "why": "The disjunction would certify trainees who barely attended, which the dataset deliberately excludes.",
+          "source": "https://www.kwca.or.ke/"
+        },
+        {
+          "text": "Certified on the score alone, regardless of attendance.",
+          "correct": false,
+          "why": "Attendance is a competence condition for field monitoring reliability, not an optional extra.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Certified automatically once the training course ends.",
+          "correct": false,
+          "why": "Completion is not competence; the pipeline gates the monitoring workforce on measured score and attendance.",
+          "source": "https://www.kws.go.ke/"
+        }
+      ]
+    },
+    {
+      "id": "c21-q06",
+      "type": "single",
+      "prompt": "Of 120 trainees, 47 are certified, including 11 of the 30 female trainees. What implication does the chapter draw for MRV?",
+      "options": [
+        {
+          "text": "Certified capacity constrains field coverage this season, and the gender pattern needs monitoring and remediation before scaling.",
+          "correct": true,
+          "why": "The worked example treats certification as the capacity gate for plot measurement and as an equity indicator to monitor with denominators.",
+          "source": "https://www.kwca.or.ke/"
+        },
+        {
+          "text": "Female scouts are unqualified, so male scouts should collect all data.",
+          "correct": false,
+          "why": "The gap is small and the female cohort smaller; the chapter prescribes attendance support and preparation, not exclusion.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Certification proves data quality, so field spot checks can stop.",
+          "correct": false,
+          "why": "Certification is a gate within the QA chain; c13 spot checks and back-checks remain in force regardless.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "The Output 1.2 target of 120 certified scouts is already met.",
+          "correct": false,
+          "why": "47 of 120 is 39.2 percent; declaring the target met contradicts the certification counts the dataset records.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c21-q07",
+      "type": "single",
+      "prompt": "What does MRV add beyond repeated measurement?",
+      "options": [
+        {
+          "text": "Structured reporting with provenance and independent verification routines such as spot checks and back-checks.",
+          "correct": true,
+          "why": "The chapter defines MRV as measurement plus reporting plus verification, which is what makes results credible to outsiders.",
+          "source": "https://www.cbd.int/"
+        },
+        {
+          "text": "Extra indicators to fill the dashboard.",
+          "correct": false,
+          "why": "MRV is about the credibility of what is measured and reported, not about indicator volume.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "A legal guarantee of donor compliance.",
+          "correct": false,
+          "why": "MRV produces traceable evidence; it does not certify legal compliance, and legal specifics stay UNVERIFIED in this course.",
+          "source": "https://www.kws.go.ke/"
+        },
+        {
+          "text": "Automatic publication of all raw field data.",
+          "correct": false,
+          "why": "Publication follows data-sharing agreements and protection rules; openness without governance is a c10 failure.",
+          "source": "https://www.kwca.or.ke/"
+        }
+      ]
+    },
+    {
+      "id": "c21-q08",
+      "type": "multi",
+      "prompt": "Which rules govern writing about Kenyan biodiversity institutions in this course?",
+      "options": [
+        {
+          "text": "Describe KWS and KWCA roles generically and mark any specific mandate UNVERIFIED.",
+          "correct": true,
+          "why": "The chapter's discipline allows generic institutional descriptions but forbids specific claims without a checked source.",
+          "source": "https://www.kws.go.ke/"
+        },
+        {
+          "text": "Write verify current version at use time beside every policy-dependent claim.",
+          "correct": true,
+          "why": "Policy instruments and institutional guidance change, so the verify-current-version rule accompanies each UNVERIFIED marker.",
+          "source": "https://www.kwca.or.ke/"
+        },
+        {
+          "text": "Never invent statute clauses, thresholds or registration requirements.",
+          "correct": true,
+          "why": "Fabricated legal text is worse than an admitted gap because it can survive into donor reports and audits.",
+          "source": "https://www.kws.go.ke/"
+        },
+        {
+          "text": "Quote the national wildlife statute from memory when the deadline is near.",
+          "correct": false,
+          "why": "Reciting legal text from memory is exactly the invented-citation failure the chapter prohibits.",
+          "source": "https://www.kwca.or.ke/"
+        }
+      ]
+    },
+    {
+      "id": "c21-q09",
+      "type": "single",
+      "prompt": "A draft playbook note says: 'Certified scouts collect all plot data, so field QA is unnecessary.' What is the flaw?",
+      "options": [
+        {
+          "text": "Certification is a capacity gate, not a substitute for the spot checks and back-checks in the QA chain.",
+          "correct": true,
+          "why": "The chapter keeps certification and field QA as separate layers; competence at entry never guarantees measurement quality later.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Playbooks must not mention scouts at all.",
+          "correct": false,
+          "why": "Scouts are central to this playbook; the flaw is the claim about QA, not the mention of the workforce.",
+          "source": "https://www.kwca.or.ke/"
+        },
+        {
+          "text": "QA is only required for sensor data like the WASH boreholes.",
+          "correct": false,
+          "why": "Human-collected field data needs QA at least as much as sensor streams, which is why c13 built spot checks into monitoring routines.",
+          "source": "https://www.cbd.int/"
+        },
+        {
+          "text": "The claim is true during the wet season only.",
+          "correct": false,
+          "why": "QA requirements do not vary by season; both 2026-dry and 2027-wet records pass through the same chain.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c21-q10",
+      "type": "single",
+      "prompt": "Which link between biodiversity MRV and accountability belongs in the monitoring plan?",
+      "options": [
+        {
+          "text": "Community members can question or contest plot findings through the c19 feedback system, and responses return through conservancy reviews.",
+          "correct": true,
+          "why": "The chapter frames community-based monitoring as governance, with the CFM as the contestation route that keeps the system trusted.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Plot data replaces community feedback because measurements are objective.",
+          "correct": false,
+          "why": "Objective data does not remove the right to question definitions, access or interpretation; contestation is part of the loop.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Complaints about ecological findings are automatically category 5.",
+          "correct": false,
+          "why": "Category 5 is the sensitive referral category; ordinary disputes about findings are routine feedback records.",
+          "source": "https://www.kwca.or.ke/"
+        },
+        {
+          "text": "Scouts investigate complaints about grazing decisions.",
+          "correct": false,
+          "why": "Scouts collect ecological data; investigation of complaints stays with the authorised functions, never with MEAL or scouts.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        }
+      ]
+    },
+    {
+      "id": "c21-q11",
+      "type": "predict-output",
+      "prompt": "Plot A's record, drawn from 3 transects of 100 points, shows bare_ground_pct 18.4 and perennial_grass_pct 36.2. Plot B shows bare_ground_pct 22.0 and perennial_grass_pct 40.0. Apply the Programme A recovery threshold and decide which plot qualifies.",
+      "options": [
+        {
+          "text": "Plot A qualifies: 18.4 is below 20 and 36.2 is at least 35; Plot B fails because 22.0 is not below 20.",
+          "correct": true,
+          "why": "The threshold is conjunctive, so both conditions must hold in the same plot, and Plot B fails the bare-ground condition despite strong grass cover.",
+          "source": "https://www.cbd.int/"
+        },
+        {
+          "text": "Both qualify, because grass cover exceeds 35 percent in each plot.",
+          "correct": false,
+          "why": "Grass cover alone cannot qualify a plot; the bare-ground condition must also hold.",
+          "source": "https://www.cbd.int/"
+        },
+        {
+          "text": "Neither qualifies, because the two plots differ in bare ground.",
+          "correct": false,
+          "why": "Plots are assessed individually against the threshold; variation between plots is irrelevant to each one's own test.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Plot B qualifies, because 40.0 grass cover exceeds Plot A's 36.2.",
+          "correct": false,
+          "why": "The threshold compares each plot with fixed marks, not with other plots, and Plot B's 22.0 bare ground fails the rule.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    }
+  ]
+}

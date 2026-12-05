@@ -1,0 +1,348 @@
+{
+  "chapter_id": "c14",
+  "title": "Visualisation, Reporting and Use",
+  "pass_mark_percent": 70,
+  "questions": [
+    {
+      "id": "c14-q01",
+      "type": "single",
+      "prompt": "What is the first step in audience-first design?",
+      "options": [
+        {
+          "text": "Name the audience, the decision they must make, the forum and the owner before opening a charting tool.",
+          "correct": true,
+          "why": "The chapter requires the forum and decision to be fixed first; everything else, form and format, follows from them.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Pick the most visually striking chart from the template library.",
+          "correct": false,
+          "why": "Striking is not decision-ready; a chart that answers no named decision is decoration.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Combine every dataset into one mega-dashboard for all audiences.",
+          "correct": false,
+          "why": "MMT's four audiences need different decisions and different formats; one mega-product serves none of them well.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Choose the reporting software the donor prefers.",
+          "correct": false,
+          "why": "Software serves the routine; it cannot define the audience, the decision or the owner.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c14-q02",
+      "type": "single",
+      "prompt": "Which chart form fits the hh_panel DiD result for a management brief?",
+      "options": [
+        {
+          "text": "A point for the estimate with interval whiskers for the 95 percent CI and a labelled reference line at zero.",
+          "correct": true,
+          "why": "The decision-relevant question is whether values compatible with the data include zero; the interval plot answers that directly.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "A pie chart splitting households into treatment and comparison.",
+          "correct": false,
+          "why": "Arm shares are design facts, not results; a pie answers a question nobody is asking at the decision point.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "A tall bar from a truncated axis to dramatise the KES 1,510.69 gain.",
+          "correct": false,
+          "why": "Truncation exaggerates magnitude and hides the uncertainty, which is exactly what the honesty checks forbid.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "A stacked bar of the four cell means added on top of each other.",
+          "correct": false,
+          "why": "Stacking implies the components sum to a whole; arm means do not, and the double change disappears visually.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c14-q03",
+      "type": "single",
+      "prompt": "When is a truncated axis acceptable under the chapter's honesty rules?",
+      "options": [
+        {
+          "text": "When the visual encodes position rather than magnitude, and the truncation is visible and labelled.",
+          "correct": true,
+          "why": "Dot plots and interval plots encode position; there the truncation does not distort size, provided it is labelled.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Whenever the change is small and needs emphasis.",
+          "correct": false,
+          "why": "Manufacturing emphasis by cropping the axis is manipulation, the exact failure the rules target.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Never; all axes must start at zero in every chart type.",
+          "correct": false,
+          "why": "That overcorrects; position-based visuals such as interval plots legitimately do not start at zero when labelled.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Only for internal products that management trusts.",
+          "correct": false,
+          "why": "Honesty is not audience-dependent; internal trust makes disclosure easier, not optional.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        }
+      ]
+    },
+    {
+      "id": "c14-q04",
+      "type": "single",
+      "prompt": "A dashboard states '91.1 percent pass'. What must accompany it?",
+      "options": [
+        {
+          "text": "The numerator and denominator: 1,148 pass rows of 1,260 sensor-days, with review and fail shares shown too.",
+          "correct": true,
+          "why": "A percentage without its base cannot be checked; the companion shares reveal the 112 non-pass rows instead of hiding them.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "A footnote that the figure is approximately correct.",
+          "correct": false,
+          "why": "The problem is not precision of the percentage but the missing base that gives it meaning.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Nothing; 91.1 percent is self-explanatory on a dashboard.",
+          "correct": false,
+          "why": "Without the denominator readers cannot tell whether the base is 1,260 rows, 14 boreholes or something else.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "A badge marking the figure as donor-verified.",
+          "correct": false,
+          "why": "Verification labels do not fix a missing base, and invoking donor authority does not make a number checkable.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        }
+      ]
+    },
+    {
+      "id": "c14-q05",
+      "type": "single",
+      "prompt": "How is the Programme B quarterly dashboard deadline handled in products?",
+      "options": [
+        {
+          "text": "Within 15 calendar days of quarter-end, published as a PROVISIONAL simulation assumption wherever dates are stated.",
+          "correct": true,
+          "why": "The 15-day rule is part of the scenario, and invented schedules must be labelled provisional rather than presented as verified facts.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Whenever the data team finishes cleaning, with no stated date.",
+          "correct": false,
+          "why": "An undated obligation is unmanaged; the dashboard has a fixed rhythm that the routine must honour.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "At the end of the year alongside the annual report.",
+          "correct": false,
+          "why": "That matches neither the 15-day rule nor the quarterly rhythm the dashboard exists to serve.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Within 90 days of quarter-end, published as a verified contractual date.",
+          "correct": false,
+          "why": "The rule is 15 days, and unverified dates are labelled provisional, never verified.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c14-q06",
+      "type": "multi",
+      "prompt": "Select every element of a decision-ready two-page brief.",
+      "options": [
+        {
+          "text": "The recommendation and the named decision it supports.",
+          "correct": true,
+          "why": "A brief exists to move a decision; without a recommendation and its decision it is a summary, not a brief.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Uncertainty shown beside the key estimate, including the SE and interval.",
+          "correct": true,
+          "why": "The interval travels with the estimate in every product; the caption carries the HC1 robust SE of KES 233.02.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "Denominators and any exclusions stated in the text or captions.",
+          "correct": true,
+          "why": "Honesty checks require visible bases and visible exceptions; omissions change what decision-makers do.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "Ten dense charts to demonstrate analytical effort.",
+          "correct": false,
+          "why": "Volume is not decision-readiness; a brief carries the one chart that answers the question and its caveats.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c14-q07",
+      "type": "single",
+      "prompt": "What makes a dashboard a used product rather than a decoration?",
+      "options": [
+        {
+          "text": "It is bound to a recurring forum, a named decision owner and entries in the decision log.",
+          "correct": true,
+          "why": "The chapter's test is the decision log: a product with a forum and recorded decisions is in use; one without is retired.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "It updates automatically in real time.",
+          "correct": false,
+          "why": "Freshness is not use; a real-time view nobody acts on is still decoration.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "It contains as many indicators as possible.",
+          "correct": false,
+          "why": "Indicator volume buries the exceptions managers scan for; the MMT gauge dashboard failed for exactly this reason.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "It looks impressive when projected in board meetings.",
+          "correct": false,
+          "why": "Impressing is not deciding; use is measured by the decision log, not by audience applause.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c14-q08",
+      "type": "single",
+      "prompt": "Where do limitations belong in the donor report section?",
+      "options": [
+        {
+          "text": "Beside the results they qualify, with a short limitations note; not buried in an annex.",
+          "correct": true,
+          "why": "Placing limits next to results lets the funder weigh each claim correctly; annex burial hides them from the reading flow.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "Omitted, to keep the performance narrative strong.",
+          "correct": false,
+          "why": "Removing limitations misrepresents the evidence and would fail the honesty checks the chapter mandates.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "In a separate report published only if the donor asks.",
+          "correct": false,
+          "why": "Limitations are part of accountability, not an optional extra released on request.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        },
+        {
+          "text": "Only in the verbal briefing to the donor.",
+          "correct": false,
+          "why": "Oral caveats leave no record; the written report must carry them beside the results.",
+          "source": "https://www.unevaluation.org/2016-Norms-and-Standards"
+        }
+      ]
+    },
+    {
+      "id": "c14-q09",
+      "type": "multi",
+      "prompt": "Select every honest presentation of the hh_panel result in MMT products.",
+      "options": [
+        {
+          "text": "The DiD estimate of KES 1,510.69 shown with the interval KES 1,053.97 to KES 1,967.41 and the SE in the caption.",
+          "correct": true,
+          "why": "Estimate, interval and SE travel together; that is the reporting pattern the chapter and c11 require.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "The population and window stated: 400 households, two rounds, 200 per treatment by round cell.",
+          "correct": true,
+          "why": "Naming the population and window stops readers from projecting the result onto people and periods the design never covered.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "The parallel-trends assumption named in the caveat panel.",
+          "correct": true,
+          "why": "The claim holds only under that assumption, so the product must state it wherever the estimate appears.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "A headline that every household gained KES 1,510.69, with the interval left for the annex.",
+          "correct": false,
+          "why": "An average is not a uniform gain, and pushing the interval to an annex hides the precision the decision needs.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    },
+    {
+      "id": "c14-q10",
+      "type": "predict-output",
+      "prompt": "The Programme B dashboard reports 14 boreholes each with 90 sensor-days from 1 July to 28 September 2026 (simulation assumption). BH04 recorded 12 non-pass days and BH05 recorded 12; every other borehole recorded between 3 and 11. What share of the quarter's 1,260 sensor-days do these two boreholes' non-pass days represent?",
+      "options": [
+        {
+          "text": "24 of 1,260, about 1.9 percent of the quarter's sensor-days.",
+          "correct": true,
+          "why": "12 plus 12 equals 24 rows, and the quarter-wide denominator is 1,260 sensor-days, giving about 1.9 percent.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "24 of 90, about 26.7 percent of sensor-days.",
+          "correct": false,
+          "why": "90 is one borehole's day count, not the quarter's total; this denominator choice inflates the share by 14 times.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "12 of 90, about 13.3 percent of sensor-days.",
+          "correct": false,
+          "why": "This counts only one borehole and again uses the wrong base; both boreholes' 24 days are in scope.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        },
+        {
+          "text": "112 of 1,260, about 8.9 percent of sensor-days.",
+          "correct": false,
+          "why": "8.9 percent is the share of all non-pass rows across all boreholes, not the share attributable to BH04 and BH05.",
+          "source": "https://handbook.corehumanitarianstandard.org/en/chs/2024"
+        }
+      ]
+    },
+    {
+      "id": "c14-q11",
+      "type": "single",
+      "prompt": "What is a data use routine?",
+      "options": [
+        {
+          "text": "A scheduled forum where evidence is considered, a decision owner acts, and follow-up is recorded and checked.",
+          "correct": true,
+          "why": "This is the chapter's definition: the routine ties each product to a forum, a decision log entry and a follow-up check.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "The annual cleaning of archived datasets.",
+          "correct": false,
+          "why": "That is data management housekeeping; a use routine is about decisions, not storage hygiene.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "The rule that all data must be used at least once per grant.",
+          "correct": false,
+          "why": "Use is judged by recorded decisions, not by an artificial quota on datasets.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        },
+        {
+          "text": "A policy forbidding staff from seeing dashboards without approval.",
+          "correct": false,
+          "why": "Restricting access is a protection measure, not a use routine; it does not connect evidence to any decision.",
+          "source": "https://www.oecd.org/en/publications/development-co-operation-tips-tools-insights-practices_be69e0cf-en/managing-for-sustainable-development-results_8e326a5d-en.html"
+        }
+      ]
+    }
+  ]
+}

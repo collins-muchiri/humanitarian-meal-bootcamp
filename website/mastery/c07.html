@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102b2a">
+  <meta name="description" content="MEAL Mastery chapter c07: Quantitative Methods and Sampling.">
+  <title>Quantitative Methods and Sampling | MEAL Mastery</title>
+  <link rel="stylesheet" href="../assets/mastery.css">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+</head>
+<body class="mastery-page">
+  <a class="mastery-skip" href="#mastery-main">Skip to chapter content</a>
+  <div class="mastery-shell">
+    <aside class="mastery-sidebar" aria-label="MEAL Mastery chapter navigation">
+      <a class="mastery-brand" href="index.html">
+        <span class="mastery-brand-mark" aria-hidden="true">M</span>
+        <span><strong>MEAL Mastery</strong><small>From Basics to Masters</small></span>
+      </a>
+      <p class="mastery-side-label">CHAPTERS</p>
+      <nav class="mastery-chapter-nav" aria-label="All chapters">
+        <a class="mastery-sidebar-link" href="c01.html"><span>C01</span><span>What MEAL Is and Why It Exists</span></a>
+<a class="mastery-sidebar-link" href="c02.html"><span>C02</span><span>Programme Cycle and Aid Ecosystem</span></a>
+<a class="mastery-sidebar-link" href="c03.html"><span>C03</span><span>Results Chains and Logframes</span></a>
+<a class="mastery-sidebar-link" href="c04.html"><span>C04</span><span>Theory of Change</span></a>
+<a class="mastery-sidebar-link" href="c05.html"><span>C05</span><span>Indicators</span></a>
+<a class="mastery-sidebar-link" href="c06.html"><span>C06</span><span>Designing the MEAL System</span></a>
+<a class="mastery-sidebar-link" href="c07.html" aria-current="page"><span>C07</span><span>Quantitative Methods and Sampling</span></a>
+<a class="mastery-sidebar-link" href="c08.html"><span>C08</span><span>Qualitative and Participatory Methods</span></a>
+<a class="mastery-sidebar-link" href="c09.html"><span>C09</span><span>Digital Data Collection</span></a>
+<a class="mastery-sidebar-link" href="c10.html"><span>C10</span><span>Data Management, Ethics and Protection</span></a>
+<a class="mastery-sidebar-link" href="c11.html"><span>C11</span><span>Quantitative Analysis</span></a>
+<a class="mastery-sidebar-link" href="c12.html"><span>C12</span><span>Qualitative Analysis</span></a>
+<a class="mastery-sidebar-link" href="c13.html"><span>C13</span><span>Monitoring Operations</span></a>
+<a class="mastery-sidebar-link" href="c14.html"><span>C14</span><span>Visualisation, Reporting and Use</span></a>
+<a class="mastery-sidebar-link" href="c15.html"><span>C15</span><span>Evaluation Fundamentals and Management</span></a>
+<a class="mastery-sidebar-link" href="c16.html"><span>C16</span><span>Impact Evaluation and Causal Inference</span></a>
+<a class="mastery-sidebar-link" href="c17.html"><span>C17</span><span>Theory-Based and Participatory Evaluation</span></a>
+<a class="mastery-sidebar-link" href="c18.html"><span>C18</span><span>Economic Evaluation and Value for Money</span></a>
+<a class="mastery-sidebar-link" href="c19.html"><span>C19</span><span>Accountability to Affected Populations</span></a>
+<a class="mastery-sidebar-link" href="c20.html"><span>C20</span><span>Learning and Adaptive Management</span></a>
+<a class="mastery-sidebar-link" href="c21.html"><span>C21</span><span>Sector Playbooks and Biodiversity MRV</span></a>
+<a class="mastery-sidebar-link" href="c22.html"><span>C22</span><span>Digital and Advanced MEAL</span></a>
+<a class="mastery-sidebar-link" href="c23.html"><span>C23</span><span>MEAL Leadership and the Profession</span></a>
+<a class="mastery-sidebar-link" href="c24.html"><span>C24</span><span>Capstone: Full MEAL System Defence</span></a>
+      </nav>
+      <a class="mastery-return" href="../index.html#overview">Return to two-track hub</a>
+    </aside>
+    <div class="mastery-main-column">
+      <header class="mastery-topbar">
+        <div><span class="mastery-eyebrow">MMT SIMULATION</span><span class="mastery-slash"> / </span><span>Chapter c07</span></div>
+        <a href="index.html">Track overview</a>
+      </header>
+      <main id="mastery-main" class="mastery-content">
+        <div class="mastery-breadcrumb"><a href="index.html">MEAL Mastery</a><span>/</span><span>Chapter c07</span></div>
+        <header class="mastery-chapter-header">
+          <div class="mastery-badges"><span class="mastery-level">L1</span><span class="mastery-hours">12 learning hours</span><span class="mastery-time">10 min read</span></div>
+          <h1>Quantitative Methods and Sampling</h1>
+          <p class="mastery-verified">Source verification date recorded in chapter metadata: 2026-12-05</p>
+          <a class="mastery-download" href="source/c07.md" download>Download Markdown source</a>
+        </header>
+        <div class="mastery-reading-layout">
+          <article class="mastery-article">
+            <h1 id="c07-quantitative-methods-and-sampling">C07: Quantitative Methods and Sampling</h1>
+<h2 id="1-why-this-matters-mmt-scenario">1. Why this matters (MMT scenario)</h2>
+<p>Programme A's household evidence rests on numbers: income in KES, food consumption scores, the share of members reporting transparent revenue distribution moving from 34% to 75%. Those numbers are only as good as the way households were selected. Measure the roadside settlements because they are easy to reach, and the sample quietly excludes the mobile pastoralist households the programme most needs to understand. Measure income in a lean season at baseline and a harvest season at endline, and the "change" is mostly weather. The simulation panel hh_panel.csv carries 400 households over two rounds, 200 per treatment x round cell, and produces a recomputed difference-in-differences of KES 1,510.69. Whether that number deserves a management decision depends on the frame, the design, the precision and the bias risks covered in this chapter.</p>
+<h2 id="2-definitions">2. Definitions</h2>
+<ul>
+<li><strong>Population:</strong> Every unit about which the programme wants to make a statement, such as member households of Programme A conservancies.</li>
+<li><strong>Sampling frame:</strong> The concrete list or set from which the sample is actually drawn, which may cover the population imperfectly.</li>
+<li><strong>Probability sample:</strong> A sample in which every unit's chance of selection is known and non-zero.</li>
+<li><strong>Simple random sampling:</strong> Selection purely by chance from the whole frame, giving each unit an equal probability.</li>
+<li><strong>Systematic sampling:</strong> Selection at a fixed interval, such as every tenth household on a list, after a random start.</li>
+<li><strong>Stratified sampling:</strong> Dividing the frame into strata, such as county, sampling each separately, and combining the results.</li>
+<li><strong>Cluster sampling:</strong> Sampling groups, such as settlements, first and then units within them, trading precision for logistics.</li>
+<li><strong>Non-probability sample:</strong> A sample built on judgement or availability, such as purposive or convenience selection, which cannot support population percentage claims.</li>
+<li><strong>Design effect:</strong> The factor by which a design, usually clustering, inflates variance compared with simple random sampling of the same size.</li>
+<li><strong>Margin of error:</strong> The half-width of the confidence interval for an estimate, often reported as plus or minus percentage points.</li>
+<li><strong>Panel survey:</strong> Repeated measurement of the same units across rounds, as in the two-round household panel.</li>
+<li><strong>Attrition:</strong> The loss of panel units between rounds, which can bias change estimates if leavers differ from stayers.</li>
+</ul>
+<h2 id="3-core-theory">3. Core theory</h2>
+<h3 id="1-population-frame-and-sample">1. Population, frame and sample</h3>
+<p>Design starts by naming the population: for the household stream it is member households of the Programme A conservancies in Marsabit and Laikipia. The frame is the operational list you can actually sample from. In the simulation, hh_panel.csv is that frame: 400 stable household identifiers, T0000 to T0199 for treatment and C1000 to C1199 for comparison, each observed at baseline and endline, 200 households per treatment x round cell, split evenly between Marsabit and Laikipia. Frames carry coverage error: a conservancy membership list may omit households without fixed dwellings, newcomers and women headed households registered under a male relative. State who the frame includes and excludes, and claim results only for the frame, not an imagined wider population.</p>
+<h3 id="2-probability-designs-and-when-each-fits">2. Probability designs and when each fits</h3>
+<p>With a full frame, four probability designs are available. Simple random sampling is the reference for precision formulas, but it scatters fieldwork. Systematic sampling is quicker in the field: take every k-th household after a random start, first checking that the list has no repeating pattern the interval could mirror. Stratified sampling divides the frame, for example by county, conservancy or household head sex, samples each stratum, and guarantees that smaller groups are represented; it usually improves precision when strata differ. Cluster sampling selects settlements first and households within them: with 40 percent of target areas having unreliable connectivity, clusters cut travel and follow-up costs, but households in the same settlement resemble each other, which widens intervals through the design effect.</p>
+<h3 id="3-non-probability-designs-and-their-limits">3. Non-probability designs and their limits</h3>
+<p>Purposive, convenience and snowball samples select on judgement or availability. They are the right tools for depth: focus group discussions, key informant interviews and pretesting in c08 deliberately seek information-rich cases, not representativeness. The error is statistical cross-dressing: reporting a percentage from a convenience sample as if it described the population, for example a county-wide figure for members reporting transparent revenue distribution. The logframe's outcome and impact percentages, 22% to 55% of monitored plots and 34% to 75% of members, must rest on probability-based measurement with a documented frame and design, and any non-probability evidence must be labelled as indicative only.</p>
+<h3 id="4-sample-size-intuition-precision-and-the-design-effect">4. Sample size intuition, precision and the design effect</h3>
+<p>For a proportion near 50 percent at 95 percent confidence, the margin of error is about 1.96 times the square root of 0.25 divided by n. At n = 400 that is about 4.9 percentage points. Precision improves only with the square root of n: four times the sample buys roughly half the margin. Clustering worsens it: the design effect is 1 + (m - 1) x ICC, where m is the average cluster take and ICC the intra-cluster correlation, and the effective sample size is n divided by the design effect. With a design effect of 1.5, 400 households behave like about 267, and the margin widens to about 6.0 points. These are illustrative conventions, not software outputs; a real design states its assumptions, and analyses must respect sampling weights where they apply.</p>
+<h3 id="5-panels-and-attrition">5. Panels and attrition</h3>
+<p>The hh_panel file is a panel: the same 400 households at two rounds, 800 rows in total. Panels measure change inside households, which supports the difference-in-differences estimate in c11 and c16, and detect change with fewer rounds than repeated cross-sections. Their weakness is attrition. Households move, split or withdraw, and if departure relates to the outcome, the surviving panel drifts away from the population. Mitigation is procedural: record contact details and tracking consent at baseline, document the reason for every departure, compare leavers with stayers on baseline characteristics, and report the round-to-round retention rate alongside every change estimate.</p>
+<h3 id="6-bias-risks-in-mmt-field-conditions">6. Bias risks in MMT field conditions</h3>
+<p>Selection bias enters when access drives the sample: roadside settlements, households with phones, cooperators who like the programme. Non-response bias enters when the absent are systematically different: mobile herders following seasonal pasture are hardest to find precisely when their income patterns matter most. Seasonal timing distorts income_kes, which in pastoral livelihoods moves with rain and livestock sales, so both rounds must sit in comparable seasons. Enumerators can influence answers, and respondents may shade income or consumption toward what they think secures assistance. The defence is design plus documentation: state the risks in the plan, monitor response rates by stratum during fieldwork, and record every deviation.</p>
+<h3 id="7-power-as-a-concept">7. Power as a concept</h3>
+<p>Power is the probability that a design detects an effect of a stated size if that effect exists. It rises with sample size and with larger true effects, and falls with clustering and attrition. Reason about power without inventing software outputs for this course. The synthetic panel makes the intuition concrete: the recomputed difference-in-differences of KES 1,510.69 sits far from zero relative to its HC1 standard error of KES 233.02, roughly six and a half standard errors, so a difference of this size is easy to detect at this sample size. A programme that cares about smaller differences, or faces high variance and clustering, needs a larger sample, and that reasoning belongs in the design, not in the report.</p>
+<h2 id="4-worked-examples">4. Worked examples</h2>
+<p>Worked example 1: reading the panel and recomputing the estimate. hh_panel.csv has 400 households x 2 rounds = 800 rows. Mean income_kes by cell: treatment baseline KES 8,144.34, treatment endline KES 9,965.52, comparison baseline KES 8,317.77, comparison endline KES 8,628.27. The change is +KES 1,821.18 for treatment and +KES 310.50 for comparison; subtracting the comparison trend from the treatment trend gives a difference-in-differences of about KES 1,511, and the recomputed value from unrounded data is KES 1,510.69, with HC1 robust SE KES 233.02 and a 95 percent confidence interval of KES 1,053.97 to 1,967.41. Hand subtraction of rounded means can differ from the recomputed value by a rounding unit, a small but useful lesson in precision. Interpretation stays inside the design: treatment households' income rose about KES 1,511 more than comparison households' did, and the causal reading is c16's business.</p>
+<p>Worked example 2: precision arithmetic with a design effect. MMT wants county-level percentages from 400 households split 200 Marsabit and 200 Laikipia. For a proportion near 50 percent, the simple-random margin at 95 percent confidence is about 1.96 x sqrt(0.25/400) = about 4.9 percentage points, while a county stratum of 200 gives about 6.9 points. If fieldwork is clustered with a design effect of 1.5, the effective sample size falls to about 267 for the pooled 400, widening the pooled margin to about 6.0 points. The design choice is therefore explicit: clusters save the connectivity budget, strata protect county representation, and every saving is paid for in precision, which is reported rather than hidden.</p>
+<p>Worked example 3: stratified allocation. If the member population is roughly 70 percent Marsabit and 30 percent Laikipia, proportional allocation of 400 households gives about 280 and 120; equal allocation gives 200 and 200 with equally precise county estimates but needs weighting back when results are pooled. The plan must state its choice, and the analysis must follow it.</p>
+<h2 id="5-diagram">5. Diagram</h2>
+<p><img alt="Accessible conceptual diagram for Quantitative Methods and Sampling. The visual summarises the chapter framework; editable Mermaid source is in curriculum/mastery/diagrams/c07.mmd." src="diagrams/c07.svg" /></p>
+<pre><code class="language-mermaid">flowchart LR
+  P[Target population] --&gt; F[Sampling frame]
+  F --&gt; D[Choose design]
+  D --&gt; S[Draw sample]
+  S --&gt; R1[Round 1 baseline]
+  R1 --&gt; R2[Round 2 endline]
+  R2 --&gt; E[Estimate with precision]
+  E --&gt; C[Bias and power checks]
+  C --&gt; O[Report with limits]
+  A[Attrition and bias] -. threatens .-&gt; R2
+  W[Design effect and weights] -. adjust .-&gt; E
+</code></pre>
+<h2 id="6-common-failures">6. Common failures</h2>
+<table>
+<thead>
+<tr>
+<th>Symptom</th>
+<th>Cause</th>
+<th>Fix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Percentage claims from a convenience sample</td>
+<td>Non-probability selection was used for a population estimate.</td>
+<td>Reserve percentages for probability designs and label indicative evidence.</td>
+</tr>
+<tr>
+<td>The frame does not match the claim</td>
+<td>Mobile or unlisted households are missing from the list.</td>
+<td>Document frame coverage and restrict claims to the framed population.</td>
+</tr>
+<tr>
+<td>Change looks dramatic but is seasonal</td>
+<td>The rounds sat in different livelihoods seasons.</td>
+<td>Schedule comparable seasons for both rounds and record the timing.</td>
+</tr>
+<tr>
+<td>Attrition is silent in the report</td>
+<td>Leavers were dropped without documentation.</td>
+<td>Track, document and compare leavers with stayers, and report retention.</td>
+</tr>
+<tr>
+<td>Precision is quoted ignoring clustering</td>
+<td>The margin was computed as if simple random.</td>
+<td>Apply and report the design effect and the effective sample size.</td>
+</tr>
+<tr>
+<td>Sample size is decided by budget habit</td>
+<td>No precision or power reasoning was recorded.</td>
+<td>State assumptions, compute indicative margins and justify the trade-off.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="7-lab-brief">7. Lab brief</h2>
+<p>Design the sampling plan for an endline round of the MMT household panel. Define the target population and the sampling frame, choose and justify a probability design, compute an indicative sample size with stated assumptions for margin of error and design effect, allocate the sample across county strata and treatment arms, and write an attrition and bias mitigation plan. Test computability on the hh_panel simulation file (400 households, two rounds, columns household_id, treatment, endline, county, household_head_sex, income_kes) by reproducing the cell means and the recomputed difference-in-differences of KES 1,510.69, and present the estimate with its limitations.</p>
+<h2 id="8-ethics-and-safeguards">8. Ethics and safeguards</h2>
+<p>All examples and organisations in this course are fictional. Use synthetic data only. Sampling is an ethical act: who is included decides who is served, so designs must reach mobile households, women headed households and remote clusters rather than the nearest road. Participation requires informed consent, a clear statement of burden and a voluntary withdrawal route; household identifiers such as household_id stay inside the analysis file and never appear in published outputs. Report disaggregated results with denominators and minimum cell sizes so small groups are visible without being exposed. Seasonal timing and enumerator behaviour affect what people say, so train teams, document deviations and never press respondents for answers they cannot give. Do not claim causality beyond the strength of the design; the panel estimate is evidence, not proof.</p>
+<h2 id="9-checkpoint-and-next-step">9. Checkpoint and next step</h2>
+<ul>
+<li>[ ] I can distinguish population, frame and sample and defend each choice.</li>
+<li>[ ] I can produce the lab artefact and defend its assumptions.</li>
+<li>[ ] I can identify at least one limitation and explain how it affects a decision.</li>
+<li>[ ] I have checked the source links and recorded any version-sensitive requirements.</li>
+</ul>
+<p><strong>Next:</strong> c08. Complete the lab before moving on.</p>
+            <nav class="mastery-pagination" aria-label="Chapter navigation">
+              <a class="chapter-step" href="c06.html"><span>Previous</span><strong>Designing the MEAL System</strong></a>
+              <a class="chapter-step chapter-step-next" href="c08.html"><span>Next</span><strong>Qualitative and Participatory Methods</strong></a>
+            </nav>
+          </article>
+          <aside class="mastery-toc" aria-label="On this page">
+            <p>ON THIS PAGE</p>
+            <div class="toc">
+<ul>
+<li><a href="#c07-quantitative-methods-and-sampling">C07: Quantitative Methods and Sampling</a><ul>
+<li><a href="#1-why-this-matters-mmt-scenario">1. Why this matters (MMT scenario)</a></li>
+<li><a href="#2-definitions">2. Definitions</a></li>
+<li><a href="#3-core-theory">3. Core theory</a><ul>
+<li><a href="#1-population-frame-and-sample">1. Population, frame and sample</a></li>
+<li><a href="#2-probability-designs-and-when-each-fits">2. Probability designs and when each fits</a></li>
+<li><a href="#3-non-probability-designs-and-their-limits">3. Non-probability designs and their limits</a></li>
+<li><a href="#4-sample-size-intuition-precision-and-the-design-effect">4. Sample size intuition, precision and the design effect</a></li>
+<li><a href="#5-panels-and-attrition">5. Panels and attrition</a></li>
+<li><a href="#6-bias-risks-in-mmt-field-conditions">6. Bias risks in MMT field conditions</a></li>
+<li><a href="#7-power-as-a-concept">7. Power as a concept</a></li>
+</ul>
+</li>
+<li><a href="#4-worked-examples">4. Worked examples</a></li>
+<li><a href="#5-diagram">5. Diagram</a></li>
+<li><a href="#6-common-failures">6. Common failures</a></li>
+<li><a href="#7-lab-brief">7. Lab brief</a></li>
+<li><a href="#8-ethics-and-safeguards">8. Ethics and safeguards</a></li>
+<li><a href="#9-checkpoint-and-next-step">9. Checkpoint and next step</a></li>
+</ul>
+</li>
+</ul>
+</div>
+
+          </aside>
+        </div>
+      </main>
+      <footer class="mastery-footer"><span>MEAL Mastery is a fictional training simulation.</span><a href="https://github.com/collins-muchiri/humanitarian-meal-bootcamp">Source repository</a></footer>
+    </div>
+  </div>
+</body>
+</html>
