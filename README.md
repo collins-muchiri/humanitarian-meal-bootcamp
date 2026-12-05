@@ -31,6 +31,10 @@ Participants work as a MEAL unit supporting the fictional Project TUMAINI flood 
 
 Project TUMAINI is a fictional 12-week flood response supporting a planned 600 households across three fictional communities. All case details and datasets are synthetic.
 
+## Decision-first notes
+
+Use the [44 one-page decision-first notes](curriculum/DECISION_FIRST_NOTES.md) for both Project TUMAINI's 20-day boot camp and the 24-chapter MEAL Mastery track. Each note starts with a real synthetic training artefact, explains the decision in plain language, names a common wrong intuition and includes optional formalism. The cohort revision rule uses de-identified learner questions; the operational community feedback dataset is not treated as learner feedback.
+
 ## Start here
 
 1. Read the [Curriculum Master Index](curriculum/00_CURRICULUM_INDEX.md) and [Master Curriculum](curriculum/MASTER_CURRICULUM.md).
