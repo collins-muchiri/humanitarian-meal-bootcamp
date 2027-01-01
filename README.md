@@ -103,3 +103,9 @@ Issues and pull requests are welcome. Do not commit real personal data, credenti
 ## Licence
 
 Unless a licence is added, original training materials remain under the copyright of the repository owner. Third-party standards, datasets, logos and resources remain subject to their respective licences and terms.
+
+## Research and validation evidence
+
+- [Evidence-led case study](docs/EVIDENCE_CASE_STUDY.md): Executed read-only analysis of committed synthetic Project TUMAINI training datasets.
+- [Reproducible experiment](docs/evidence_experiment.py) and [improvement register](docs/improvement_register.csv).
+- Results are bounded to the documented experiment; production impact is not claimed.
