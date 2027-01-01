@@ -1,0 +1,4 @@
+id,indicator,baseline_date,baseline,proposed_target,next_action,status,commit_sha,retest_date,observed_retest,delta,reviewer,evidence_link
+"MEAL-01","Exact duplicate rows","2027-01-01","3 raw; 0 reference","0 in analysis copy; raw preserved","Repeat on each synthetic export","Open","","","","","","docs/EVIDENCE_CASE_STUDY.md"
+"MEAL-02","Unmatched assisted households","2027-01-01","0 of 81","Report all unmatched, investigate before release","Add unmatched fixture","Open","","","","","","docs/EVIDENCE_CASE_STUDY.md"
+"MEAL-03","Feedback response within agreed SLA","2027-01-01","Not measured","Set with programme team","Track response and closure timestamps","Open","","","","","","docs/EVIDENCE_CASE_STUDY.md"
